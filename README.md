@@ -17,6 +17,7 @@ npm run dev
 - `content/BrainQuest_Question_Bank_v1.json`: the 144-question starter bank (4 per stage per Kingdom).
 - `content/BrainQuest_Question_Bank_Expansion_1.json`: 54 extra verified questions (6 per Kingdom across all stages), same schema.
 - `content/BrainQuest_Question_Bank_Expansion_2.json`: 54 more verified questions (6 per Kingdom, weighted toward Hell and Nightmare), same schema.
+- `content/BrainQuest_Question_Bank_Expansion_3.json`: 54 more verified questions (6 per Kingdom: 1 Easy, 2 Hard, 2 Hell, 1 Nightmare), same schema.
 
 ## Verification & Content Pipeline
 

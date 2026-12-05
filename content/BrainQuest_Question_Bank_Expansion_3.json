@@ -1,0 +1,1837 @@
+{
+  "format": "brainquest.questionbank",
+  "schemaVersion": 1,
+  "bankVersion": "1.3.0",
+  "generatedFor": "BrainQuest PRD v3.2",
+  "date": "2026-12-05",
+  "notes": "Expansion pack 3: 54 more verified questions (6 per Kingdom: 1 Easy, 2 Hard, 2 Hell, 1 Nightmare). Same schema as the v1 starter bank. Text uses plain Unicode and contains no HTML.",
+  "kingdoms": {
+    "math": {
+      "stages": {
+        "easy": [
+          {
+            "id": "MATH-E-010",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "fractions.of_quantity",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A treasure chest holds 45 coins. You may take 3/5 of them. How many coins do you take?",
+            "answer": {
+              "value": 27,
+              "tolerance": 0,
+              "unit": "coins"
+            },
+            "hints": [
+              "Find 1/5 of 45 first, then multiply by 3."
+            ],
+            "explanation": "1/5 of 45 = 9, so 3/5 = 3 × 9 = 27 coins.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "MATH-H-008",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "statistics.mean",
+            "tier": 3,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "Find the average (mean) of 12, 15, 18, 21 and 24.",
+            "answer": {
+              "value": 18,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Mean = sum of values ÷ number of values."
+            ],
+            "explanation": "Sum = 90 and there are 5 values, so the mean is 90 ÷ 5 = 18.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "MATH-H-009",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "percentage.profit",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "A merchant buys a shield for ₹400 and sells it for ₹500. What is the profit percentage?",
+            "answer": {
+              "value": 25,
+              "tolerance": 0,
+              "unit": "%"
+            },
+            "hints": [
+              "Profit = selling price − cost price.",
+              "Profit % is always calculated on the COST price."
+            ],
+            "explanation": "Profit = ₹100, so Profit % = 100/400 × 100 = 25%.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Dividing by the selling price and answering 20%."
+          }
+        ],
+        "hell": [
+          {
+            "id": "MATH-HL-008",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 9,
+            "topic": "coordinate.distance",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Find the distance between the points (1, 2) and (4, 6).",
+            "answer": {
+              "value": 5,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]."
+            ],
+            "explanation": "√[(4 − 1)² + (6 − 2)²] = √(9 + 16) = √25 = 5.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "MATH-HL-009",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 10,
+            "topic": "probability.two_dice",
+            "tier": 6,
+            "format": "FRACTION",
+            "difficulty": "confusing",
+            "prompt": "Two fair six-sided dice are rolled. What is the probability that the sum is 7? (Give a simplified fraction.)",
+            "answer": {
+              "value": "1/6",
+              "mustSimplify": true
+            },
+            "hints": [
+              "There are 6 × 6 = 36 equally likely outcomes.",
+              "List the pairs that add to 7: (1, 6), (2, 5), …"
+            ],
+            "explanation": "There are 6 favourable pairs: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). P = 6/36 = 1/6.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "MATH-NM-010",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "pnc.stars_and_bars",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many solutions does x + y + z = 10 have, where x, y and z are non-negative integers?",
+            "answer": {
+              "value": 66,
+              "tolerance": 0,
+              "unit": "solutions"
+            },
+            "hints": [
+              "Think of 10 stars split into 3 groups by 2 bars.",
+              "The number of arrangements of 10 stars and 2 bars is ¹²C₂.",
+              "¹²C₂ = 12 × 11 ÷ 2."
+            ],
+            "explanation": "By stars and bars, the count is ⁽¹⁰⁺²⁾C₂ = ¹²C₂ = 66.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Using ⁹C₂ = 36, which counts only POSITIVE integer solutions."
+          }
+        ]
+      }
+    },
+    "phys": {
+      "stages": {
+        "easy": [
+          {
+            "id": "PHYS-E-009",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "sound.medium",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Through which of these can sound NOT travel?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Water"
+              },
+              {
+                "id": "B",
+                "text": "Steel"
+              },
+              {
+                "id": "C",
+                "text": "Air"
+              },
+              {
+                "id": "D",
+                "text": "Vacuum"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "Sound needs particles to vibrate."
+            ],
+            "explanation": "Sound is a mechanical wave and needs a medium. It cannot travel through a vacuum, which is why space is silent.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "PHYS-H-008",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "matter.density",
+            "tier": 3,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A metal block has a mass of 600 g and a volume of 200 cm³. What is its density in g/cm³?",
+            "answer": {
+              "value": 3,
+              "tolerance": 0,
+              "unit": "g/cm³"
+            },
+            "hints": [
+              "Density = mass ÷ volume."
+            ],
+            "explanation": "600 ÷ 200 = 3 g/cm³.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "PHYS-H-009",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 10,
+            "topic": "heat.specific_heat",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "How much heat (in kJ) is needed to raise the temperature of 2 kg of water by 10 °C? (Specific heat of water = 4200 J/kg°C)",
+            "answer": {
+              "value": 84,
+              "tolerance": 0,
+              "unit": "kJ"
+            },
+            "hints": [
+              "Use Q = m × c × ΔT.",
+              "Convert joules to kilojoules at the end."
+            ],
+            "explanation": "Q = 2 × 4200 × 10 = 84 000 J = 84 kJ.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "PHYS-HL-008",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "optics.mirror_formula",
+            "tier": 7,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "An object is placed 30 cm in front of a concave mirror of focal length 10 cm. How far from the mirror (in cm) is the image formed?",
+            "answer": {
+              "value": 15,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            "hints": [
+              "Use the mirror formula 1/v + 1/u = 1/f with the sign convention: u = −30 cm, f = −10 cm.",
+              "1/v = 1/f − 1/u = −1/10 + 1/30."
+            ],
+            "explanation": "1/v = −3/30 + 1/30 = −2/30, so v = −15 cm: a real image 15 cm in front of the mirror.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Ignoring signs: 1/10 + 1/30 gives 7.5 cm."
+          },
+          {
+            "id": "PHYS-HL-009",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "oscillations.springs_parallel",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "Two identical springs, each with k = 200 N/m, are connected side by side (in parallel) and hold a 2 kg mass at rest (g = 10 m/s²). By how many centimetres do they stretch?",
+            "answer": {
+              "value": 5,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            "hints": [
+              "Springs in parallel add: k_eq = k₁ + k₂.",
+              "At rest, k_eq × x = mg."
+            ],
+            "explanation": "k_eq = 400 N/m and mg = 20 N, so x = 20/400 = 0.05 m = 5 cm.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Treating them as springs in series (k_eq = 100 N/m) and getting 20 cm."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "PHYS-NM-009",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "wave_optics.ydse",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "In Young's double-slit experiment, light of wavelength 600 nm passes through slits 0.3 mm apart, and the screen is 1 m away. Find the fringe width in millimetres.",
+            "answer": {
+              "value": 2,
+              "tolerance": 0,
+              "unit": "mm"
+            },
+            "hints": [
+              "Fringe width β = λD/d.",
+              "Convert everything to metres: λ = 600 × 10⁻⁹ m and d = 0.3 × 10⁻³ m.",
+              "β = (600 × 10⁻⁹ × 1)/(0.3 × 10⁻³)."
+            ],
+            "explanation": "β = 6 × 10⁻⁷ / 3 × 10⁻⁴ = 2 × 10⁻³ m = 2 mm.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ]
+      }
+    },
+    "chem": {
+      "stages": {
+        "easy": [
+          {
+            "id": "CHEM-E-008",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "periodic.alkali_metals",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which of these is an alkali metal (Group 1)?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Calcium"
+              },
+              {
+                "id": "B",
+                "text": "Potassium"
+              },
+              {
+                "id": "C",
+                "text": "Aluminium"
+              },
+              {
+                "id": "D",
+                "text": "Iron"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [],
+            "explanation": "Potassium is in Group 1 with lithium and sodium. Calcium is an alkaline earth metal (Group 2); aluminium and iron are not in Group 1.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "CHEM-H-008",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "formulae.atom_count",
+            "tier": 3,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "How many atoms in total are there in one molecule of sulfuric acid, H₂SO₄?",
+            "answer": {
+              "value": 7,
+              "tolerance": 0,
+              "unit": "atoms"
+            },
+            "hints": [
+              "Add up the subscripts: H, S and O."
+            ],
+            "explanation": "2 H + 1 S + 4 O = 7 atoms.",
+            "needs": []
+          },
+          {
+            "id": "CHEM-H-009",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "mole.percent_composition",
+            "tier": 5,
+            "format": "DECIMAL2",
+            "difficulty": "moderate",
+            "prompt": "What is the percentage by mass of carbon in carbon dioxide, CO₂? (C = 12, O = 16) Give your answer to 2 decimal places.",
+            "answer": {
+              "value": 27.27,
+              "tolerance": 0.01,
+              "unit": "%"
+            },
+            "hints": [
+              "Molar mass of CO₂ = 12 + 2 × 16 = 44 g/mol.",
+              "% C = 12/44 × 100."
+            ],
+            "explanation": "12/44 × 100 = 27.27%.",
+            "needs": [
+              "paper",
+              "calculator"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "CHEM-HL-008",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "gases.molar_volume",
+            "tier": 5,
+            "format": "DECIMAL2",
+            "difficulty": "moderate",
+            "prompt": "What volume (in litres) do 2 moles of an ideal gas occupy at STP? (Take the molar volume at STP as 22.4 L/mol.)",
+            "answer": {
+              "value": 44.8,
+              "tolerance": 0.01,
+              "unit": "L"
+            },
+            "hints": [
+              "Volume = moles × molar volume."
+            ],
+            "explanation": "2 × 22.4 = 44.80 L.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "CHEM-HL-009",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "solutions.dilution",
+            "tier": 6,
+            "format": "DECIMAL2",
+            "difficulty": "confusing",
+            "prompt": "100 mL of a 2.0 M NaOH solution is diluted with water to a total volume of 500 mL. What is the new molarity?",
+            "answer": {
+              "value": 0.4,
+              "tolerance": 0.01,
+              "unit": "M"
+            },
+            "hints": [
+              "The moles of solute stay the same when you add water.",
+              "Use M₁V₁ = M₂V₂."
+            ],
+            "explanation": "2.0 × 100 = M₂ × 500, so M₂ = 0.40 M.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Using 400 mL (the water added) instead of the final 500 mL volume, giving 0.50 M."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CHEM-NM-009",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "isomerism.structural",
+            "tier": 7,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many structural (chain) isomers does pentane, C₅H₁₂, have?",
+            "answer": {
+              "value": 3,
+              "tolerance": 0,
+              "unit": "isomers"
+            },
+            "hints": [
+              "Start with the straight chain: n-pentane.",
+              "Shorten the main chain to 4 carbons and attach one CH₃ group.",
+              "Shorten it to 3 carbons and attach two CH₃ groups to the middle carbon."
+            ],
+            "explanation": "n-pentane, 2-methylbutane (isopentane) and 2,2-dimethylpropane (neopentane): 3 isomers.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Counting 3-methylbutane as new; it is just 2-methylbutane numbered from the other end."
+          }
+        ]
+      }
+    },
+    "bio": {
+      "stages": {
+        "easy": [
+          {
+            "id": "BIO-E-008",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "plants.leaf",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which part of a plant makes most of its food by photosynthesis?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Root"
+              },
+              {
+                "id": "B",
+                "text": "Stem"
+              },
+              {
+                "id": "C",
+                "text": "Leaf"
+              },
+              {
+                "id": "D",
+                "text": "Flower"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [],
+            "explanation": "Leaves contain the most chlorophyll and are the main site of photosynthesis.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "BIO-H-008",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "human.blood_groups",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which ABO blood group is known as the universal DONOR?",
+            "options": [
+              {
+                "id": "A",
+                "text": "A"
+              },
+              {
+                "id": "B",
+                "text": "B"
+              },
+              {
+                "id": "C",
+                "text": "AB"
+              },
+              {
+                "id": "D",
+                "text": "O"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "The donor's red cells must have no A or B antigens on them."
+            ],
+            "explanation": "Group O red cells carry neither A nor B antigens, so they can be given to any ABO group. AB is the universal recipient.",
+            "needs": [],
+            "trap": "Choosing AB, which is the universal RECIPIENT."
+          },
+          {
+            "id": "BIO-H-009",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "human.hormones",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which organ produces the hormone insulin?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Pancreas"
+              },
+              {
+                "id": "B",
+                "text": "Liver"
+              },
+              {
+                "id": "C",
+                "text": "Thyroid"
+              },
+              {
+                "id": "D",
+                "text": "Adrenal gland"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Its β-cells sit in the islets of Langerhans."
+            ],
+            "explanation": "Insulin is made by the β-cells of the islets of Langerhans in the pancreas. It lowers blood sugar.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "BIO-HL-008",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "excretion.nephron",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "In which part of the nephron does ultrafiltration of blood take place?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Glomerulus"
+              },
+              {
+                "id": "B",
+                "text": "Loop of Henle"
+              },
+              {
+                "id": "C",
+                "text": "Collecting duct"
+              },
+              {
+                "id": "D",
+                "text": "Distal convoluted tubule"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Ultrafiltration needs a knot of capillaries under high pressure.",
+              "It happens at the very start of the nephron, inside Bowman's capsule."
+            ],
+            "explanation": "Ultrafiltration occurs in the glomerulus inside Bowman's capsule. The loop of Henle and the collecting duct mainly reabsorb water and salts.",
+            "needs": []
+          },
+          {
+            "id": "BIO-HL-009",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "human.skeleton",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "How many bones are there in a typical adult human skeleton?",
+            "answer": {
+              "value": 206,
+              "tolerance": 0,
+              "unit": "bones"
+            },
+            "hints": [
+              "A newborn has around 300; many fuse as we grow."
+            ],
+            "explanation": "A typical adult has 206 bones, because several bones fuse during growth.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "BIO-NM-009",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "cell.mitochondria_features",
+            "tier": 8,
+            "format": "MULTI",
+            "difficulty": "hard",
+            "prompt": "Which statements about mitochondria are correct? (Select ALL that apply.)",
+            "options": [
+              {
+                "id": "A",
+                "text": "They contain their own DNA"
+              },
+              {
+                "id": "B",
+                "text": "They contain 70S ribosomes"
+              },
+              {
+                "id": "C",
+                "text": "They are bounded by a single membrane"
+              },
+              {
+                "id": "D",
+                "text": "The Krebs cycle takes place in their matrix"
+              }
+            ],
+            "answer": {
+              "correct": [
+                "A",
+                "B",
+                "D"
+              ]
+            },
+            "hints": [
+              "Think about the endosymbiotic theory: mitochondria were once free-living bacteria.",
+              "Bacteria have their own circular DNA and 70S ribosomes.",
+              "Count the membranes, and remember where the Krebs cycle runs."
+            ],
+            "explanation": "A ✓ they have their own circular DNA. B ✓ they have 70S ribosomes. C ✗ they have TWO membranes (outer and inner). D ✓ the Krebs cycle runs in the matrix.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "eng": {
+      "stages": {
+        "easy": [
+          {
+            "id": "ENG-E-008",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "nouns.plurals",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the plural of 'mouse' (the animal)?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Mouses"
+              },
+              {
+                "id": "B",
+                "text": "Mice"
+              },
+              {
+                "id": "C",
+                "text": "Mousen"
+              },
+              {
+                "id": "D",
+                "text": "Meese"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [],
+            "explanation": "'Mouse' has an irregular plural: 'mice'.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "ENG-H-008",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "grammar.its_its",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Choose the correct word: 'The dragon spread ___ wings and flew away.'",
+            "options": [
+              {
+                "id": "A",
+                "text": "its"
+              },
+              {
+                "id": "B",
+                "text": "it's"
+              },
+              {
+                "id": "C",
+                "text": "its'"
+              },
+              {
+                "id": "D",
+                "text": "it is"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "'It's' always means 'it is' or 'it has'."
+            ],
+            "explanation": "'Its' (no apostrophe) shows possession: its wings. 'It's' means 'it is'.",
+            "needs": []
+          },
+          {
+            "id": "ENG-H-009",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "vocabulary.antonyms",
+            "tier": 3,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which word is the opposite of 'scarce'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Rare"
+              },
+              {
+                "id": "B",
+                "text": "Limited"
+              },
+              {
+                "id": "C",
+                "text": "Abundant"
+              },
+              {
+                "id": "D",
+                "text": "Meagre"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "'Scarce' means in short supply."
+            ],
+            "explanation": "'Scarce' means rare or in short supply, so its opposite is 'abundant'.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "ENG-HL-008",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "figures_of_speech.personification",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Identify the figure of speech: 'The wind whispered secrets through the trees.'",
+            "options": [
+              {
+                "id": "A",
+                "text": "Simile"
+              },
+              {
+                "id": "B",
+                "text": "Metaphor"
+              },
+              {
+                "id": "C",
+                "text": "Hyperbole"
+              },
+              {
+                "id": "D",
+                "text": "Personification"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "Can wind really whisper? Who normally whispers?",
+              "A human action is given to something that is not human."
+            ],
+            "explanation": "Giving the human action of whispering to the wind is personification.",
+            "needs": [],
+            "trap": "Choosing metaphor; personification is a special case and the more exact answer."
+          },
+          {
+            "id": "ENG-HL-009",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "vocabulary.one_word",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Choose the one word for: 'An abnormal fear of heights.'",
+            "options": [
+              {
+                "id": "A",
+                "text": "Claustrophobia"
+              },
+              {
+                "id": "B",
+                "text": "Acrophobia"
+              },
+              {
+                "id": "C",
+                "text": "Hydrophobia"
+              },
+              {
+                "id": "D",
+                "text": "Agoraphobia"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "'Acro-' means high or topmost."
+            ],
+            "explanation": "Acrophobia is the fear of heights. Claustrophobia is the fear of enclosed spaces, and hydrophobia is the fear of water.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "ENG-NM-010",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "text_completion.double",
+            "tier": 9,
+            "format": "TEXT_COMPLETION",
+            "difficulty": "hard",
+            "prompt": "Although the critic was famous for her (i) ___ reviews, her verdict on the debut novel was surprisingly (ii) ___, praising nearly every chapter.",
+            "blanks": [
+              {
+                "id": "b1",
+                "options": [
+                  "acerbic",
+                  "generous",
+                  "indifferent"
+                ]
+              },
+              {
+                "id": "b2",
+                "options": [
+                  "scathing",
+                  "laudatory",
+                  "brief"
+                ]
+              }
+            ],
+            "answer": {
+              "correct": {
+                "b1": "acerbic",
+                "b2": "laudatory"
+              }
+            },
+            "hints": [
+              "'Although' signals a contrast between the two blanks.",
+              "'Praising nearly every chapter' tells you what blank (ii) must mean.",
+              "So blank (i) must mean the opposite: harsh or biting."
+            ],
+            "explanation": "The contrast word 'although' and the clue 'praising nearly every chapter' make (ii) 'laudatory' (full of praise), so (i) must be its opposite, 'acerbic' (sharp and harsh).",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "geo": {
+      "stages": {
+        "easy": [
+          {
+            "id": "GEO-E-008",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "capitals.oceania",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the capital of Australia?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Sydney"
+              },
+              {
+                "id": "B",
+                "text": "Melbourne"
+              },
+              {
+                "id": "C",
+                "text": "Canberra"
+              },
+              {
+                "id": "D",
+                "text": "Perth"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "It is not the largest city."
+            ],
+            "explanation": "Canberra is Australia's capital. Sydney and Melbourne are larger cities but not the capital.",
+            "needs": [],
+            "trap": "Choosing Sydney, Australia's largest city."
+          }
+        ],
+        "hard": [
+          {
+            "id": "GEO-H-008",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "rivers.kosi",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which river is known as the 'Sorrow of Bihar' because of its frequent floods?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Gandak"
+              },
+              {
+                "id": "B",
+                "text": "Kosi"
+              },
+              {
+                "id": "C",
+                "text": "Son"
+              },
+              {
+                "id": "D",
+                "text": "Damodar"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "It often changes its course after flowing down from Nepal."
+            ],
+            "explanation": "The Kosi is called the 'Sorrow of Bihar' for its floods and shifting course. (The Damodar was called the 'Sorrow of Bengal'.)",
+            "needs": [],
+            "trap": "Choosing the Damodar, the 'Sorrow of Bengal'."
+          },
+          {
+            "id": "GEO-H-009",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "india.deserts",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which of these regions of India is a COLD desert?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Ladakh"
+              },
+              {
+                "id": "B",
+                "text": "Thar"
+              },
+              {
+                "id": "C",
+                "text": "Rann of Kutch"
+              },
+              {
+                "id": "D",
+                "text": "Deccan Plateau"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Think of a high-altitude region in the rain shadow of the Himalayas."
+            ],
+            "explanation": "Ladakh is a high-altitude cold desert. The Thar Desert in Rajasthan is a hot desert.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "GEO-HL-008",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "instruments.weather",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which instrument is used to measure atmospheric pressure?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Thermometer"
+              },
+              {
+                "id": "B",
+                "text": "Hygrometer"
+              },
+              {
+                "id": "C",
+                "text": "Anemometer"
+              },
+              {
+                "id": "D",
+                "text": "Barometer"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "Its name comes from the Greek 'baros', meaning weight."
+            ],
+            "explanation": "A barometer measures air pressure. A thermometer measures temperature, a hygrometer humidity and an anemometer wind speed.",
+            "needs": []
+          },
+          {
+            "id": "GEO-HL-009",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "earth.date_line",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "The International Date Line roughly follows which meridian?",
+            "options": [
+              {
+                "id": "A",
+                "text": "0°"
+              },
+              {
+                "id": "B",
+                "text": "90° E"
+              },
+              {
+                "id": "C",
+                "text": "180°"
+              },
+              {
+                "id": "D",
+                "text": "82°30′ E"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "It lies on the opposite side of the Earth from the Prime Meridian.",
+              "The Prime Meridian is 0°."
+            ],
+            "explanation": "The International Date Line roughly follows the 180° meridian, bending around some islands so that countries keep one date.",
+            "needs": [],
+            "trap": "Choosing 0°, which is the Prime Meridian at Greenwich."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "GEO-NM-009",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "polity.parliament_officers",
+            "tier": 8,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "Consider the following statements:",
+            "statements": [
+              {
+                "id": "1",
+                "text": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha."
+              },
+              {
+                "id": "2",
+                "text": "The Speaker of the Lok Sabha is elected by the members of both Houses of Parliament."
+              }
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "1 only"
+              },
+              {
+                "id": "B",
+                "text": "2 only"
+              },
+              {
+                "id": "C",
+                "text": "Both 1 and 2"
+              },
+              {
+                "id": "D",
+                "text": "Neither 1 nor 2"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "The Vice-President presides over one House of Parliament.",
+              "The Speaker is chosen by the House over which they preside."
+            ],
+            "explanation": "Statement 1 is correct: the Vice-President is the ex-officio Chairman of the Rajya Sabha (Article 64). Statement 2 is wrong: the Speaker is elected by the members of the Lok Sabha only (Article 93).",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "cyber": {
+      "stages": {
+        "easy": [
+          {
+            "id": "CYBER-E-008",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "web.url",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What does URL stand for?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Uniform Resource Locator"
+              },
+              {
+                "id": "B",
+                "text": "Universal Routing Link"
+              },
+              {
+                "id": "C",
+                "text": "User Request Line"
+              },
+              {
+                "id": "D",
+                "text": "Unified Remote Login"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [],
+            "explanation": "URL means Uniform Resource Locator: the address of a resource on the web.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "CYBER-H-008",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "number_systems.dec_to_bin",
+            "tier": 4,
+            "format": "TEXT",
+            "difficulty": "moderate",
+            "prompt": "Convert the decimal number 100 into binary.",
+            "answer": {
+              "accepted": [
+                "1100100"
+              ],
+              "display": "1100100"
+            },
+            "hints": [
+              "Find the largest powers of 2 that fit: 64, 32, 16, 8, 4, 2, 1.",
+              "100 = 64 + 32 + 4."
+            ],
+            "explanation": "100 = 64 + 32 + 4 = 1·64 + 1·32 + 0·16 + 0·8 + 1·4 + 0·2 + 0·1 = 1100100₂.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "CYBER-H-009",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "data_structures.queue",
+            "tier": 3,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which data structure follows the FIFO (First In, First Out) principle?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Stack"
+              },
+              {
+                "id": "B",
+                "text": "Queue"
+              },
+              {
+                "id": "C",
+                "text": "Tree"
+              },
+              {
+                "id": "D",
+                "text": "Graph"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "Think of people waiting in line at a ticket counter."
+            ],
+            "explanation": "A queue removes items in the order they were added (FIFO). A stack is LIFO.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "CYBER-HL-008",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 9,
+            "topic": "security.ddos",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "An attack floods a website with traffic from thousands of hijacked computers so that real users cannot reach it. What is this called?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Phishing"
+              },
+              {
+                "id": "B",
+                "text": "SQL injection"
+              },
+              {
+                "id": "C",
+                "text": "DDoS attack"
+              },
+              {
+                "id": "D",
+                "text": "Man-in-the-middle attack"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "The traffic comes from many places at once."
+            ],
+            "explanation": "This is a Distributed Denial of Service (DDoS) attack: many machines (often a botnet) overwhelm the target.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-HL-009",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 2,
+            "topic": "data.bits_values",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "How many different values can be represented using 10 bits?",
+            "answer": {
+              "value": 1024,
+              "tolerance": 0,
+              "unit": "values"
+            },
+            "hints": [
+              "Each bit doubles the number of possible patterns: 2ⁿ."
+            ],
+            "explanation": "2¹⁰ = 1024 different values (0 to 1023).",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CYBER-NM-009",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 6,
+            "topic": "data_structures.hashing",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "A hash table has 7 slots (0–6), uses h(k) = k mod 7 and resolves collisions by linear probing. The keys 10, 17 and 24 are inserted in that order. At which slot index does 24 end up?",
+            "answer": {
+              "value": 5,
+              "tolerance": 0,
+              "unit": "slot"
+            },
+            "hints": [
+              "Compute h(k) for each key: all three give the same slot.",
+              "Linear probing tries the next slot (wrapping round) until it finds an empty one.",
+              "10 goes to slot 3, then 17 must move on."
+            ],
+            "explanation": "10 mod 7 = 3 → slot 3. 17 mod 7 = 3 is taken → slot 4. 24 mod 7 = 3, slots 3 and 4 are taken → slot 5.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 3, the home slot, and forgetting the collisions."
+          }
+        ]
+      }
+    },
+    "hist": {
+      "stages": {
+        "easy": [
+          {
+            "id": "HIST-E-008",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "modern_india.presidents",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Who was the first President of India?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Jawaharlal Nehru"
+              },
+              {
+                "id": "B",
+                "text": "Dr Rajendra Prasad"
+              },
+              {
+                "id": "C",
+                "text": "Dr S. Radhakrishnan"
+              },
+              {
+                "id": "D",
+                "text": "Dr B. R. Ambedkar"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [],
+            "explanation": "Dr Rajendra Prasad was the first President of India (1950–1962).",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "HIST-H-008",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "medieval.sikh_gurus",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which Sikh Guru founded the Khalsa in 1699?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Guru Nanak"
+              },
+              {
+                "id": "B",
+                "text": "Guru Arjan Dev"
+              },
+              {
+                "id": "C",
+                "text": "Guru Tegh Bahadur"
+              },
+              {
+                "id": "D",
+                "text": "Guru Gobind Singh"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "He was the tenth Sikh Guru."
+            ],
+            "explanation": "Guru Gobind Singh, the tenth Guru, founded the Khalsa at Anandpur Sahib in 1699.",
+            "needs": []
+          },
+          {
+            "id": "HIST-H-009",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "national_movement.inc_founding",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "In which year was the Indian National Congress founded?",
+            "answer": {
+              "value": 1885,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Its first session was held in Bombay under W. C. Bonnerjee."
+            ],
+            "explanation": "The INC was founded in December 1885; its first session was held in Bombay.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "HIST-HL-008",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "colonial.curzon",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Who was the Viceroy of India when Bengal was partitioned in 1905?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Lord Curzon"
+              },
+              {
+                "id": "B",
+                "text": "Lord Minto"
+              },
+              {
+                "id": "C",
+                "text": "Lord Ripon"
+              },
+              {
+                "id": "D",
+                "text": "Lord Hardinge"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "His decision sparked the Swadeshi Movement."
+            ],
+            "explanation": "Lord Curzon partitioned Bengal in 1905, which sparked the Swadeshi Movement. The partition was annulled in 1911 under Lord Hardinge.",
+            "needs": []
+          },
+          {
+            "id": "HIST-HL-009",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "harappan.lothal",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which Harappan site in Gujarat is famous for its dockyard?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Dholavira"
+              },
+              {
+                "id": "B",
+                "text": "Kalibangan"
+              },
+              {
+                "id": "C",
+                "text": "Lothal"
+              },
+              {
+                "id": "D",
+                "text": "Rakhigarhi"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "It lies near the Gulf of Khambhat.",
+              "Dholavira is also in Gujarat, but it is known for its water reservoirs."
+            ],
+            "explanation": "Lothal had a brick dockyard linked to an old course of the Sabarmati river, showing sea trade.",
+            "needs": [],
+            "trap": "Choosing Dholavira, the other well-known Gujarat site, famous for water management."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "HIST-NM-010",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "reform.organisations",
+            "tier": 8,
+            "format": "MATCH",
+            "difficulty": "hard",
+            "prompt": "Match each leader with the organisation they founded.",
+            "left": [
+              {
+                "id": "L1",
+                "text": "Raja Ram Mohan Roy"
+              },
+              {
+                "id": "L2",
+                "text": "Jyotiba Phule"
+              },
+              {
+                "id": "L3",
+                "text": "Swami Vivekananda"
+              },
+              {
+                "id": "L4",
+                "text": "Subhas Chandra Bose"
+              }
+            ],
+            "right": [
+              {
+                "id": "R1",
+                "text": "Satyashodhak Samaj"
+              },
+              {
+                "id": "R2",
+                "text": "Forward Bloc"
+              },
+              {
+                "id": "R3",
+                "text": "Brahmo Samaj"
+              },
+              {
+                "id": "R4",
+                "text": "Ramakrishna Mission"
+              }
+            ],
+            "answer": {
+              "pairs": {
+                "L1": "R3",
+                "L2": "R1",
+                "L3": "R4",
+                "L4": "R2"
+              }
+            },
+            "hints": [
+              "Raja Ram Mohan Roy founded his Samaj in 1828.",
+              "Jyotiba Phule's Samaj worked for the rights of lower castes.",
+              "Subhas Chandra Bose founded his party in 1939 after leaving the Congress presidency."
+            ],
+            "explanation": "Raja Ram Mohan Roy → Brahmo Samaj; Jyotiba Phule → Satyashodhak Samaj; Swami Vivekananda → Ramakrishna Mission; Subhas Chandra Bose → Forward Bloc.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "logic": {
+      "stages": {
+        "easy": [
+          {
+            "id": "LOGIC-E-008",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "series.letters",
+            "tier": 2,
+            "format": "TEXT",
+            "difficulty": "simple",
+            "prompt": "Find the next letter: Z, X, V, T, ___",
+            "answer": {
+              "accepted": [
+                "R"
+              ],
+              "display": "R"
+            },
+            "hints": [
+              "Count how many letters are skipped each time, going backwards."
+            ],
+            "explanation": "The letters go back by 2 each time: Z, X, V, T, R.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "LOGIC-H-008",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "speed.train_pole",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A train moving at 72 km/h passes a pole in 10 seconds. How long is the train (in metres)?",
+            "answer": {
+              "value": 200,
+              "tolerance": 0,
+              "unit": "m"
+            },
+            "hints": [
+              "Convert km/h to m/s by multiplying by 5/18.",
+              "To pass a pole, the train must travel its own length."
+            ],
+            "explanation": "72 × 5/18 = 20 m/s. Length = 20 × 10 = 200 m.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "LOGIC-H-009",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "clocks.mirror",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "A clock seen in a mirror appears to show 3:15. What is the actual time?",
+            "options": [
+              {
+                "id": "A",
+                "text": "9:45"
+              },
+              {
+                "id": "B",
+                "text": "8:45"
+              },
+              {
+                "id": "C",
+                "text": "9:15"
+              },
+              {
+                "id": "D",
+                "text": "3:45"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "For a mirror image, actual time = 11:60 − mirror time.",
+              "11:60 − 3:15 = ?"
+            ],
+            "explanation": "11:60 − 3:15 = 8:45.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "LOGIC-HL-008",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "ranking.position",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "In a row of students, Rohan is 12th from the front and 18th from the back. How many students are in the row?",
+            "answer": {
+              "value": 29,
+              "tolerance": 0,
+              "unit": "students"
+            },
+            "hints": [
+              "Adding 12 and 18 counts Rohan twice.",
+              "Total = front rank + back rank − 1."
+            ],
+            "explanation": "12 + 18 − 1 = 29 students.",
+            "needs": [],
+            "trap": "Answering 30 and counting Rohan twice."
+          },
+          {
+            "id": "LOGIC-HL-009",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "blood_relations.puzzle",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Pointing to a boy, Riya says, 'He is the son of my grandfather's only son.' How is the boy related to Riya?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Brother"
+              },
+              {
+                "id": "B",
+                "text": "Cousin"
+              },
+              {
+                "id": "C",
+                "text": "Nephew"
+              },
+              {
+                "id": "D",
+                "text": "Uncle"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Riya's grandfather's only son must be Riya's father.",
+              "So the boy is the son of Riya's father."
+            ],
+            "explanation": "The grandfather's only son is Riya's father, and his son is Riya's brother.",
+            "needs": [],
+            "trap": "Choosing cousin; with only one son, there is no uncle whose son could be a cousin."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "LOGIC-NM-009",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "counting.rectangles_grid",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many rectangles (squares included) are there in a 3 × 3 grid of equal squares?",
+            "answer": {
+              "value": 36,
+              "tolerance": 0,
+              "unit": "rectangles"
+            },
+            "hints": [
+              "A rectangle is fixed by choosing 2 of the vertical lines and 2 of the horizontal lines.",
+              "A 3 × 3 grid has 4 vertical and 4 horizontal lines.",
+              "⁴C₂ × ⁴C₂ = ?"
+            ],
+            "explanation": "⁴C₂ × ⁴C₂ = 6 × 6 = 36 rectangles.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Counting only the 14 squares."
+          }
+        ]
+      }
+    }
+  }
+}

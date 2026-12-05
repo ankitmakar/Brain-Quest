@@ -70,7 +70,7 @@ describe('AT-25 & AT-31: Golden Question Bank (144 Starter + Supplemental)', () 
   });
 
   it('Loads the expansion packs with at least one question per Kingdom and Stage', () => {
-    expect(EXPANSION_ITEMS.length).toBe(108);
+    expect(EXPANSION_ITEMS.length).toBe(162);
     const cells = new Set(EXPANSION_ITEMS.map((q) => `${q.kingdom}:${q.stage}`));
     expect(cells.size).toBe(36);
   });
