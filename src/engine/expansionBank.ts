@@ -1,4 +1,5 @@
 import rawExpansion1 from '../../content/BrainQuest_Question_Bank_Expansion_1.json';
+import rawExpansion2 from '../../content/BrainQuest_Question_Bank_Expansion_2.json';
 import { loadBank } from './starterBank';
 import type { QuestionItem } from './types';
 
@@ -7,4 +8,7 @@ import type { QuestionItem } from './types';
  * v1 starter bank. Kept in separate files so the golden 144-question starter
  * bank stays unchanged.
  */
-export const EXPANSION_ITEMS: readonly QuestionItem[] = loadBank(rawExpansion1);
+export const EXPANSION_ITEMS: readonly QuestionItem[] = [
+  ...loadBank(rawExpansion1),
+  ...loadBank(rawExpansion2),
+];

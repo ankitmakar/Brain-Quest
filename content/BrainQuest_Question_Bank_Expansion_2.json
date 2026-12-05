@@ -1,0 +1,1820 @@
+{
+  "format": "brainquest.questionbank",
+  "schemaVersion": 1,
+  "bankVersion": "1.2.0",
+  "generatedFor": "BrainQuest PRD v3.2",
+  "date": "2026-12-05",
+  "notes": "Expansion pack 2: 54 more verified questions (6 per Kingdom, weighted toward Hell and Nightmare). Same schema as the v1 starter bank. Text uses plain Unicode and contains no HTML.",
+  "kingdoms": {
+    "math": {
+      "stages": {
+        "easy": [
+          {
+            "id": "MATH-E-009",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "arithmetic.bodmas",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Find the value of 7 × 8 − 6 ÷ 2.",
+            "answer": {
+              "value": 53,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Do multiplication and division before subtraction (BODMAS)."
+            ],
+            "explanation": "7 × 8 = 56 and 6 ÷ 2 = 3, so 56 − 3 = 53.",
+            "needs": [],
+            "trap": "Working left to right: (56 − 6) ÷ 2 = 25."
+          }
+        ],
+        "hard": [
+          {
+            "id": "MATH-H-007",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "mensuration.circle_area",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A circular arena has a radius of 7 m. What is its area in square metres? (Take π = 22/7.)",
+            "answer": {
+              "value": 154,
+              "tolerance": 0,
+              "unit": "m²"
+            },
+            "hints": [
+              "Area of a circle = πr².",
+              "22/7 × 7 × 7 — cancel the 7 first."
+            ],
+            "explanation": "Area = 22/7 × 7 × 7 = 22 × 7 = 154 m².",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "MATH-HL-006",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "logarithms.basic",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "moderate",
+            "prompt": "Find the value of log₂ 64 + log₃ 81.",
+            "answer": {
+              "value": 10,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Ask: 2 to what power gives 64? 3 to what power gives 81?"
+            ],
+            "explanation": "2⁶ = 64 so log₂ 64 = 6, and 3⁴ = 81 so log₃ 81 = 4. Total = 10.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "MATH-HL-007",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "pnc.diagonals",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "confusing",
+            "prompt": "How many diagonals does a regular decagon (10-sided polygon) have?",
+            "answer": {
+              "value": 35,
+              "tolerance": 0,
+              "unit": "diagonals"
+            },
+            "hints": [
+              "Each pair of vertices gives a line segment: ¹⁰C₂ of them.",
+              "The 10 sides are not diagonals, so subtract them."
+            ],
+            "explanation": "¹⁰C₂ − 10 = 45 − 10 = 35. (Formula: n(n − 3)/2 = 10 × 7 / 2 = 35.)",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 45 and counting the sides as diagonals."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "MATH-NM-008",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "numbers.divisor_count",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many positive divisors does 360 have?",
+            "answer": {
+              "value": 24,
+              "tolerance": 0,
+              "unit": "divisors"
+            },
+            "hints": [
+              "Write 360 as a product of prime powers.",
+              "360 = 2³ × 3² × 5.",
+              "If n = p^a × q^b × r^c, the number of divisors is (a + 1)(b + 1)(c + 1)."
+            ],
+            "explanation": "360 = 2³ × 3² × 5¹, so the count is (3 + 1)(2 + 1)(1 + 1) = 4 × 3 × 2 = 24.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "MATH-NM-009",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "integrals.by_parts",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "Evaluate ∫₀¹ x eˣ dx.",
+            "answer": {
+              "value": 1,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Use integration by parts with u = x and dv = eˣ dx.",
+              "∫ x eˣ dx = x eˣ − ∫ eˣ dx = x eˣ − eˣ.",
+              "Evaluate (x − 1)eˣ from 0 to 1."
+            ],
+            "explanation": "[(x − 1)eˣ]₀¹ = (0 × e) − (−1 × 1) = 1.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ]
+      }
+    },
+    "phys": {
+      "stages": {
+        "easy": [
+          {
+            "id": "PHYS-E-008",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 3,
+            "topic": "units.energy",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the SI unit of energy?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Newton"
+              },
+              {
+                "id": "B",
+                "text": "Joule"
+              },
+              {
+                "id": "C",
+                "text": "Watt"
+              },
+              {
+                "id": "D",
+                "text": "Volt"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [],
+            "explanation": "Energy (and work) is measured in joules (J). The newton is force, the watt is power and the volt is potential difference.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "PHYS-H-007",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "optics.lens_power",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A convex lens has a focal length of 25 cm. What is its power in dioptres?",
+            "answer": {
+              "value": 4,
+              "tolerance": 0,
+              "unit": "D"
+            },
+            "hints": [
+              "Power P = 1/f, with f in METRES.",
+              "25 cm = 0.25 m."
+            ],
+            "explanation": "P = 1/0.25 = +4 D (positive for a converging lens).",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Using f in centimetres: 1/25 = 0.04."
+          }
+        ],
+        "hell": [
+          {
+            "id": "PHYS-HL-006",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "kinematics.vertical_throw",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "A ball is thrown straight up at 30 m/s (g = 10 m/s², no air resistance). After how many seconds does it return to the thrower's hand?",
+            "answer": {
+              "value": 6,
+              "tolerance": 0,
+              "unit": "s"
+            },
+            "hints": [
+              "Time to reach the top: v = u − gt with v = 0.",
+              "The fall back down takes the same time as the climb."
+            ],
+            "explanation": "Time up = 30/10 = 3 s, and the time down is also 3 s, so the total is 6 s.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 3 s, which is only the time to reach the top."
+          },
+          {
+            "id": "PHYS-HL-007",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "momentum.ke_relation",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "moderate",
+            "prompt": "The momentum of a body is doubled while its mass stays the same. By what factor does its kinetic energy increase?",
+            "answer": {
+              "value": 4,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "KE = p²/(2m)."
+            ],
+            "explanation": "KE ∝ p² when m is fixed, so doubling p multiplies KE by 2² = 4.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "PHYS-NM-007",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 6,
+            "topic": "capacitors.series",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "Capacitors of 3 µF and 6 µF are connected in series across a 90 V supply. What is the potential difference (in volts) across the 3 µF capacitor?",
+            "answer": {
+              "value": 60,
+              "tolerance": 0,
+              "unit": "V"
+            },
+            "hints": [
+              "In series, both capacitors carry the SAME charge.",
+              "C_eq = (3 × 6)/(3 + 6) = 2 µF, so Q = 2 µF × 90 V = 180 µC.",
+              "V = Q/C for each capacitor."
+            ],
+            "explanation": "Q = 180 µC. V₃ = 180/3 = 60 V and V₆ = 180/6 = 30 V (60 + 30 = 90 ✓).",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Thinking the smaller capacitor takes the smaller voltage (30 V); in series it is the opposite."
+          },
+          {
+            "id": "PHYS-NM-008",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 3,
+            "topic": "energy.incline",
+            "tier": 7,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "A block starts from rest at the top of a frictionless incline that is 10 m long and inclined at 30° to the horizontal (g = 10 m/s²). What is its speed (in m/s) at the bottom?",
+            "answer": {
+              "value": 10,
+              "tolerance": 0,
+              "unit": "m/s"
+            },
+            "hints": [
+              "Find the vertical height: h = L sin 30°.",
+              "h = 10 × ½ = 5 m.",
+              "With no friction, mgh = ½mv²."
+            ],
+            "explanation": "v² = 2gh = 2 × 10 × 5 = 100, so v = 10 m/s.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Using the slope length 10 m as the height, giving v = √200."
+          }
+        ]
+      }
+    },
+    "chem": {
+      "stages": {
+        "easy": [
+          {
+            "id": "CHEM-E-007",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 6,
+            "topic": "reactions.metal_acid",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which gas is given off when zinc reacts with dilute hydrochloric acid?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Oxygen"
+              },
+              {
+                "id": "B",
+                "text": "Chlorine"
+              },
+              {
+                "id": "C",
+                "text": "Hydrogen"
+              },
+              {
+                "id": "D",
+                "text": "Carbon dioxide"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "It burns with a 'pop' sound when tested with a lit splint."
+            ],
+            "explanation": "Zn + 2HCl → ZnCl₂ + H₂. The gas is hydrogen.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "CHEM-H-007",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 1,
+            "topic": "atom.ions",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Sodium has atomic number 11. How many electrons does a sodium ion, Na⁺, have?",
+            "answer": {
+              "value": 10,
+              "tolerance": 0,
+              "unit": "electrons"
+            },
+            "hints": [
+              "A neutral atom has as many electrons as protons.",
+              "The + charge means one electron has been lost."
+            ],
+            "explanation": "Na has 11 electrons; Na⁺ has lost one, so it has 10.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "CHEM-HL-006",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "mole.avogadro",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "How many molecules are present in 0.5 mol of water? (Nₐ = 6.022 × 10²³ mol⁻¹)",
+            "options": [
+              {
+                "id": "A",
+                "text": "6.022 × 10²³"
+              },
+              {
+                "id": "B",
+                "text": "3.011 × 10²³"
+              },
+              {
+                "id": "C",
+                "text": "1.2044 × 10²⁴"
+              },
+              {
+                "id": "D",
+                "text": "3.011 × 10²²"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "Number of molecules = moles × Avogadro's number."
+            ],
+            "explanation": "0.5 × 6.022 × 10²³ = 3.011 × 10²³ molecules.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "CHEM-HL-007",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "formulae.empirical",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "What is the empirical formula of glucose, C₆H₁₂O₆?",
+            "options": [
+              {
+                "id": "A",
+                "text": "CH₂O"
+              },
+              {
+                "id": "B",
+                "text": "C₆H₁₂O₆"
+              },
+              {
+                "id": "C",
+                "text": "C₃H₆O₃"
+              },
+              {
+                "id": "D",
+                "text": "CHO"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "The empirical formula is the simplest whole-number ratio of atoms.",
+              "Divide every subscript by their highest common factor."
+            ],
+            "explanation": "C : H : O = 6 : 12 : 6 = 1 : 2 : 1, so the empirical formula is CH₂O.",
+            "needs": [],
+            "trap": "Giving the molecular formula C₆H₁₂O₆ instead of the simplest ratio."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CHEM-NM-007",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 3,
+            "topic": "bonding.sigma_pi",
+            "tier": 7,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many σ (sigma) bonds are there in a molecule of ethene, C₂H₄?",
+            "answer": {
+              "value": 5,
+              "tolerance": 0,
+              "unit": "bonds"
+            },
+            "hints": [
+              "Draw the structure: H₂C=CH₂.",
+              "Every single bond is one σ bond.",
+              "A double bond is one σ bond plus one π bond."
+            ],
+            "explanation": "4 C–H σ bonds + 1 σ bond inside the C=C = 5 σ bonds (and 1 π bond).",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Counting the C=C as two σ bonds and answering 6."
+          },
+          {
+            "id": "CHEM-NM-008",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 3,
+            "topic": "bonding.mot_bond_order",
+            "tier": 9,
+            "format": "DECIMAL2",
+            "difficulty": "hard",
+            "prompt": "Using molecular orbital theory, what is the bond order of the superoxide ion, O₂⁻?",
+            "answer": {
+              "value": 1.5,
+              "tolerance": 0.01,
+              "unit": ""
+            },
+            "hints": [
+              "O₂⁻ has 17 electrons.",
+              "O₂ has 10 bonding and 6 antibonding electrons (bond order 2).",
+              "The extra electron enters an antibonding π* orbital.",
+              "Bond order = (bonding − antibonding)/2."
+            ],
+            "explanation": "O₂⁻: 10 bonding and 7 antibonding electrons, so bond order = (10 − 7)/2 = 1.50.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Adding the extra electron to a bonding orbital and getting 2.5."
+          }
+        ]
+      }
+    },
+    "bio": {
+      "stages": {
+        "easy": [
+          {
+            "id": "BIO-E-007",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "plants.transport",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which plant tissue carries water from the roots up to the leaves?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Xylem"
+              },
+              {
+                "id": "B",
+                "text": "Phloem"
+              },
+              {
+                "id": "C",
+                "text": "Epidermis"
+              },
+              {
+                "id": "D",
+                "text": "Cambium"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Phloem carries food; the other tissue carries water."
+            ],
+            "explanation": "Xylem carries water and minerals upward. Phloem carries food made in the leaves.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "BIO-H-007",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "nutrition.vitamins",
+            "tier": 3,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "A deficiency of which vitamin causes scurvy (bleeding gums)?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Vitamin A"
+              },
+              {
+                "id": "B",
+                "text": "Vitamin B₁"
+              },
+              {
+                "id": "C",
+                "text": "Vitamin C"
+              },
+              {
+                "id": "D",
+                "text": "Vitamin D"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "Sailors once prevented it by eating citrus fruits."
+            ],
+            "explanation": "Scurvy is caused by a lack of vitamin C (ascorbic acid), found in citrus fruits.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "BIO-HL-006",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "human.digestion_bile",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which organ PRODUCES bile in the human body?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Gall bladder"
+              },
+              {
+                "id": "B",
+                "text": "Liver"
+              },
+              {
+                "id": "C",
+                "text": "Pancreas"
+              },
+              {
+                "id": "D",
+                "text": "Small intestine"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "Be careful: the question asks where bile is made, not where it is stored.",
+              "The gall bladder only stores and concentrates bile."
+            ],
+            "explanation": "Bile is produced by the liver and stored in the gall bladder.",
+            "needs": [],
+            "trap": "Choosing the gall bladder, which stores bile but does not make it."
+          },
+          {
+            "id": "BIO-HL-007",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "respiration.glycolysis",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "What is the NET gain of ATP molecules from glycolysis of one glucose molecule?",
+            "answer": {
+              "value": 2,
+              "tolerance": 0,
+              "unit": "ATP"
+            },
+            "hints": [
+              "Glycolysis uses 2 ATP in its first phase and makes 4 ATP later."
+            ],
+            "explanation": "4 ATP are produced and 2 are used, so the net gain is 2 ATP (plus 2 NADH).",
+            "needs": [],
+            "trap": "Answering 4, the gross yield."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "BIO-NM-007",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "genetics.blood_groups",
+            "tier": 8,
+            "format": "FRACTION",
+            "difficulty": "hard",
+            "prompt": "A father with blood group A (genotype IᴬI°) and a mother with blood group B (genotype IᴮI°) have a child. What is the probability that the child has blood group O? (Give a simplified fraction.)",
+            "answer": {
+              "value": "1/4",
+              "mustSimplify": true
+            },
+            "hints": [
+              "Blood group O needs the genotype I°I°.",
+              "Each parent passes on I° with probability 1/2.",
+              "Multiply the two probabilities."
+            ],
+            "explanation": "P(I°I°) = 1/2 × 1/2 = 1/4. (The four outcomes are AB, A, B and O, each 1/4.)",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "BIO-NM-008",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 5,
+            "topic": "molecular.meselson_stahl",
+            "tier": 9,
+            "format": "NUMERIC",
+            "difficulty": "hard",
+            "prompt": "E. coli grown for many generations in ¹⁵N medium is moved to ¹⁴N medium. After TWO rounds of replication, what percentage of DNA molecules are hybrid (one ¹⁵N strand and one ¹⁴N strand)?",
+            "answer": {
+              "value": 50,
+              "tolerance": 0,
+              "unit": "%"
+            },
+            "hints": [
+              "DNA replication is semi-conservative: each new molecule keeps one old strand.",
+              "After 1 round: 2 molecules, both hybrid.",
+              "After 2 rounds: 4 molecules; only the two original ¹⁵N strands are still present."
+            ],
+            "explanation": "After two rounds there are 4 molecules: 2 hybrid (¹⁵N/¹⁴N) and 2 light (¹⁴N/¹⁴N), so 50% are hybrid.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 100%, which is true only after the first round."
+          }
+        ]
+      }
+    },
+    "eng": {
+      "stages": {
+        "easy": [
+          {
+            "id": "ENG-E-007",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 5,
+            "topic": "vocabulary.synonyms",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which word is closest in meaning to 'happy'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Gloomy"
+              },
+              {
+                "id": "B",
+                "text": "Angry"
+              },
+              {
+                "id": "C",
+                "text": "Miserable"
+              },
+              {
+                "id": "D",
+                "text": "Joyful"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [],
+            "explanation": "'Joyful' means full of happiness. 'Gloomy' and 'miserable' are opposites.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "ENG-H-007",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "grammar.agreement",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which sentence is grammatically correct?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He don't like coffee."
+              },
+              {
+                "id": "B",
+                "text": "He doesn't like coffee."
+              },
+              {
+                "id": "C",
+                "text": "He not like coffee."
+              },
+              {
+                "id": "D",
+                "text": "He doesn't likes coffee."
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "A singular subject ('he') needs 'does', not 'do'."
+            ],
+            "explanation": "With a third-person singular subject we use 'doesn't': He doesn't like coffee.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "ENG-HL-006",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "idioms.meaning",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "What does the idiom 'a blessing in disguise' mean?",
+            "options": [
+              {
+                "id": "A",
+                "text": "A gift that is wrapped nicely"
+              },
+              {
+                "id": "B",
+                "text": "A person who hides their kindness"
+              },
+              {
+                "id": "C",
+                "text": "A misfortune that turns out to be good"
+              },
+              {
+                "id": "D",
+                "text": "A hidden danger"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "Think of something that seems bad at first."
+            ],
+            "explanation": "'A blessing in disguise' is something that looks unfortunate at first but turns out to be good.",
+            "needs": []
+          },
+          {
+            "id": "ENG-HL-007",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "text_completion.single",
+            "tier": 7,
+            "format": "TEXT_COMPLETION",
+            "difficulty": "confusing",
+            "prompt": "The evidence was so (i) ___ that even the most hardened sceptics on the panel were convinced.",
+            "blanks": [
+              {
+                "id": "b1",
+                "options": [
+                  "flimsy",
+                  "compelling",
+                  "ambiguous",
+                  "scant"
+                ]
+              }
+            ],
+            "answer": {
+              "correct": {
+                "b1": "compelling"
+              }
+            },
+            "hints": [
+              "The clause after 'so … that' describes the RESULT.",
+              "Convincing sceptics needs very strong evidence."
+            ],
+            "explanation": "'Compelling' (strongly convincing) explains why even sceptics were persuaded. 'Flimsy', 'ambiguous' and 'scant' would leave them unconvinced.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "ENG-NM-008",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "vocabulary.advanced",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which word is closest in meaning to 'ephemeral'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Fleeting"
+              },
+              {
+                "id": "B",
+                "text": "Eternal"
+              },
+              {
+                "id": "C",
+                "text": "Ethereal"
+              },
+              {
+                "id": "D",
+                "text": "Enormous"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Mayflies, which live for only a day, are often called ephemeral.",
+              "Look for a word about time, not about size or beauty."
+            ],
+            "explanation": "'Ephemeral' means lasting a very short time, so 'fleeting' is closest. 'Eternal' is its opposite.",
+            "needs": [],
+            "trap": "Confusing it with 'ethereal' (delicate, heavenly), which sounds similar."
+          },
+          {
+            "id": "ENG-NM-009",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 5,
+            "topic": "analogies.professions",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Complete the analogy — Ornithologist : Birds :: Entomologist : ?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Words"
+              },
+              {
+                "id": "B",
+                "text": "Fossils"
+              },
+              {
+                "id": "C",
+                "text": "Insects"
+              },
+              {
+                "id": "D",
+                "text": "Fish"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "An ornithologist is a scientist who studies birds.",
+              "Don't confuse entomology with etymology."
+            ],
+            "explanation": "An entomologist studies insects. (An etymologist studies word origins.)",
+            "needs": [],
+            "trap": "Choosing 'Words' by mixing up entomology with etymology."
+          }
+        ]
+      }
+    },
+    "geo": {
+      "stages": {
+        "easy": [
+          {
+            "id": "GEO-E-007",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "continents.smallest",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which is the smallest continent by area?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Europe"
+              },
+              {
+                "id": "B",
+                "text": "Australia"
+              },
+              {
+                "id": "C",
+                "text": "Antarctica"
+              },
+              {
+                "id": "D",
+                "text": "South America"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [],
+            "explanation": "Australia (often grouped as Oceania) is the smallest continent.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "GEO-H-007",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "india.states_area",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which is the largest Indian state by area?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Rajasthan"
+              },
+              {
+                "id": "B",
+                "text": "Madhya Pradesh"
+              },
+              {
+                "id": "C",
+                "text": "Maharashtra"
+              },
+              {
+                "id": "D",
+                "text": "Uttar Pradesh"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Much of it is covered by the Thar Desert."
+            ],
+            "explanation": "Rajasthan is the largest state by area (about 3.42 lakh km²), followed by Madhya Pradesh and Maharashtra.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "GEO-HL-006",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "atmosphere.layers",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "In which layer of the atmosphere is most of the ozone layer found?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Troposphere"
+              },
+              {
+                "id": "B",
+                "text": "Mesosphere"
+              },
+              {
+                "id": "C",
+                "text": "Stratosphere"
+              },
+              {
+                "id": "D",
+                "text": "Thermosphere"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "It is the layer just above the one where weather happens."
+            ],
+            "explanation": "Most ozone lies in the stratosphere, about 15–35 km above the surface. Weather happens in the troposphere below it.",
+            "needs": []
+          },
+          {
+            "id": "GEO-HL-007",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "straits.india",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "The Palk Strait separates India from which country?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Maldives"
+              },
+              {
+                "id": "B",
+                "text": "Myanmar"
+              },
+              {
+                "id": "C",
+                "text": "Bangladesh"
+              },
+              {
+                "id": "D",
+                "text": "Sri Lanka"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "It lies between Tamil Nadu and an island nation to the south-east."
+            ],
+            "explanation": "The Palk Strait lies between Tamil Nadu and the northern tip of Sri Lanka.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "GEO-NM-007",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "india.latitudes_longitudes",
+            "tier": 8,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "Consider the following statements:",
+            "statements": [
+              {
+                "id": "1",
+                "text": "The Tropic of Cancer passes through Mizoram."
+              },
+              {
+                "id": "2",
+                "text": "India's Standard Meridian (82°30′E) passes through Rajasthan."
+              }
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "1 only"
+              },
+              {
+                "id": "B",
+                "text": "2 only"
+              },
+              {
+                "id": "C",
+                "text": "Both 1 and 2"
+              },
+              {
+                "id": "D",
+                "text": "Neither 1 nor 2"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "The Tropic of Cancer crosses eight Indian states, from Gujarat to Mizoram.",
+              "The Standard Meridian (82°30′E) runs through Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha and Andhra Pradesh."
+            ],
+            "explanation": "Statement 1 is correct: the Tropic of Cancer passes through Mizoram. Statement 2 is wrong: 82°30′E lies far east of Rajasthan, which ends at about 78°E.",
+            "needs": []
+          },
+          {
+            "id": "GEO-NM-008",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "polity.finance_commission",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which Article of the Indian Constitution provides for the Finance Commission?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Article 280"
+              },
+              {
+                "id": "B",
+                "text": "Article 324"
+              },
+              {
+                "id": "C",
+                "text": "Article 356"
+              },
+              {
+                "id": "D",
+                "text": "Article 370"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "It is in Part XII of the Constitution, which deals with finance.",
+              "Article 324 is about the Election Commission."
+            ],
+            "explanation": "Article 280 provides for the Finance Commission. Article 324 covers the Election Commission and Article 356 covers President's Rule.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "cyber": {
+      "stages": {
+        "easy": [
+          {
+            "id": "CYBER-E-007",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "hardware.io",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which of these is an INPUT device?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Monitor"
+              },
+              {
+                "id": "B",
+                "text": "Printer"
+              },
+              {
+                "id": "C",
+                "text": "Keyboard"
+              },
+              {
+                "id": "D",
+                "text": "Speaker"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [],
+            "explanation": "A keyboard sends data into the computer. Monitors, printers and speakers are output devices.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "CYBER-H-007",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "number_systems.bin_to_dec",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Convert the binary number 11111111 into decimal.",
+            "answer": {
+              "value": 255,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Eight 1s: add 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1, or use 2⁸ − 1."
+            ],
+            "explanation": "11111111₂ = 2⁸ − 1 = 255.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "CYBER-HL-006",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "algorithms.sorting",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which sorting algorithm has a WORST-case time complexity of O(n log n)?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Quicksort"
+              },
+              {
+                "id": "B",
+                "text": "Merge sort"
+              },
+              {
+                "id": "C",
+                "text": "Bubble sort"
+              },
+              {
+                "id": "D",
+                "text": "Insertion sort"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "Quicksort is O(n log n) on average but can degrade on bad pivots.",
+              "Look for the algorithm that always splits the array into equal halves."
+            ],
+            "explanation": "Merge sort is always O(n log n). Quicksort's worst case is O(n²); bubble and insertion sort are O(n²).",
+            "needs": [],
+            "trap": "Choosing quicksort, whose AVERAGE (not worst) case is O(n log n)."
+          },
+          {
+            "id": "CYBER-HL-007",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "networks.osi",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "At which layer of the OSI model does a router mainly operate?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Physical layer"
+              },
+              {
+                "id": "B",
+                "text": "Data Link layer"
+              },
+              {
+                "id": "C",
+                "text": "Network layer"
+              },
+              {
+                "id": "D",
+                "text": "Transport layer"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "Routers forward packets using IP addresses."
+            ],
+            "explanation": "Routers work at Layer 3, the Network layer, using IP addresses. Switches work mainly at Layer 2 (Data Link).",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CYBER-NM-007",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "data_structures.bst_count",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many structurally different binary search trees can be built from 4 distinct keys?",
+            "answer": {
+              "value": 14,
+              "tolerance": 0,
+              "unit": "trees"
+            },
+            "hints": [
+              "Try each key as the root; the smaller keys go left and the larger keys go right.",
+              "Let T(n) be the count: T(0) = 1, T(1) = 1, T(2) = 2, T(3) = 5.",
+              "T(4) = T(0)T(3) + T(1)T(2) + T(2)T(1) + T(3)T(0)."
+            ],
+            "explanation": "T(4) = 5 + 2 + 2 + 5 = 14, which is the 4th Catalan number.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 4! = 24 and counting orderings instead of tree shapes."
+          },
+          {
+            "id": "CYBER-NM-008",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "cryptography.euclid_gcd",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "Using the Euclidean algorithm, find gcd(1071, 462).",
+            "answer": {
+              "value": 21,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "gcd(a, b) = gcd(b, a mod b).",
+              "1071 = 2 × 462 + 147.",
+              "462 = 3 × 147 + 21."
+            ],
+            "explanation": "1071 = 2 × 462 + 147 → 462 = 3 × 147 + 21 → 147 = 7 × 21 + 0, so gcd = 21.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ]
+      }
+    },
+    "hist": {
+      "stages": {
+        "easy": [
+          {
+            "id": "HIST-E-007",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "modern_india.national_symbols",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Who wrote India's national anthem, 'Jana Gana Mana'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Rabindranath Tagore"
+              },
+              {
+                "id": "B",
+                "text": "Bankim Chandra Chatterjee"
+              },
+              {
+                "id": "C",
+                "text": "Sarojini Naidu"
+              },
+              {
+                "id": "D",
+                "text": "Muhammad Iqbal"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [],
+            "explanation": "Rabindranath Tagore wrote 'Jana Gana Mana'. Bankim Chandra Chatterjee wrote the national song 'Vande Mataram'.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "HIST-H-007",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "mughals.akbar",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which Mughal emperor started the Din-i-Ilahi?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Babur"
+              },
+              {
+                "id": "B",
+                "text": "Humayun"
+              },
+              {
+                "id": "C",
+                "text": "Akbar"
+              },
+              {
+                "id": "D",
+                "text": "Aurangzeb"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "He also built Fatehpur Sikri and held debates in the Ibadat Khana."
+            ],
+            "explanation": "Akbar started the Din-i-Ilahi in 1582, drawing ideas from several religions.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "HIST-HL-006",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "constitution.commencement",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "In which year did the Constitution of India come into force?",
+            "answer": {
+              "value": 1950,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "It came into force on 26 January, now celebrated as Republic Day."
+            ],
+            "explanation": "It was adopted on 26 November 1949 and came into force on 26 January 1950.",
+            "needs": [],
+            "trap": "Answering 1949, the year it was adopted."
+          },
+          {
+            "id": "HIST-HL-007",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "national_movement.inc_presidents",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Who was the first woman to become President of the Indian National Congress?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Sarojini Naidu"
+              },
+              {
+                "id": "B",
+                "text": "Annie Besant"
+              },
+              {
+                "id": "C",
+                "text": "Vijaya Lakshmi Pandit"
+              },
+              {
+                "id": "D",
+                "text": "Indira Gandhi"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "She was also a leader of the Home Rule League and presided in 1917.",
+              "The first INDIAN-born woman president came later, in 1925."
+            ],
+            "explanation": "Annie Besant presided over the Calcutta session in 1917. Sarojini Naidu became the first Indian woman president in 1925.",
+            "needs": [],
+            "trap": "Choosing Sarojini Naidu, the first INDIAN woman president (1925)."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "HIST-NM-008",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "national_movement.commissions",
+            "tier": 8,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "Consider the following statements:",
+            "statements": [
+              {
+                "id": "1",
+                "text": "The Simon Commission that arrived in India in 1928 had no Indian member."
+              },
+              {
+                "id": "2",
+                "text": "The Cripps Mission came to India in 1942."
+              }
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "1 only"
+              },
+              {
+                "id": "B",
+                "text": "2 only"
+              },
+              {
+                "id": "C",
+                "text": "Both 1 and 2"
+              },
+              {
+                "id": "D",
+                "text": "Neither 1 nor 2"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "Indians protested the Simon Commission with the slogan 'Simon, Go Back'.",
+              "The Cripps Mission came during the Second World War."
+            ],
+            "explanation": "Both are correct. The Simon Commission (arrived 1928) had only British members, and the Cripps Mission came to India in March 1942.",
+            "needs": []
+          },
+          {
+            "id": "HIST-NM-009",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 10,
+            "topic": "world.revolutions_chronology",
+            "tier": 9,
+            "format": "ORDER",
+            "difficulty": "hard",
+            "prompt": "Arrange these world events in chronological order (earliest first).",
+            "items": [
+              {
+                "id": "c",
+                "text": "Unification of Germany"
+              },
+              {
+                "id": "a",
+                "text": "American Declaration of Independence"
+              },
+              {
+                "id": "d",
+                "text": "Russian Revolution"
+              },
+              {
+                "id": "b",
+                "text": "French Revolution"
+              }
+            ],
+            "answer": {
+              "sequence": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            },
+            "hints": [
+              "The American Declaration of Independence came first, during the 18th century.",
+              "The French Revolution began in 1789.",
+              "Germany was unified in 1871, and the Russian Revolution came during the First World War."
+            ],
+            "explanation": "American Declaration of Independence (1776) → French Revolution (1789) → Unification of Germany (1871) → Russian Revolution (1917).",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "logic": {
+      "stages": {
+        "easy": [
+          {
+            "id": "LOGIC-E-007",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "series.arithmetic",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "Find the next number: 7, 11, 15, 19, 23, ___",
+            "answer": {
+              "value": 27,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Find the difference between neighbouring terms."
+            ],
+            "explanation": "The numbers go up by 4 each time, so the next is 23 + 4 = 27.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "LOGIC-H-007",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "coding_decoding.reverse",
+            "tier": 4,
+            "format": "TEXT",
+            "difficulty": "moderate",
+            "prompt": "In a code, APPLE is written as ELPPA. How is MANGO written in the same code?",
+            "answer": {
+              "accepted": [
+                "OGNAM"
+              ],
+              "display": "OGNAM"
+            },
+            "hints": [
+              "Look at how the letters of APPLE are rearranged."
+            ],
+            "explanation": "The code simply reverses the word: MANGO → OGNAM.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "LOGIC-HL-006",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "ages.linear",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A is 3 years older than B. The sum of their ages is 27. How old is A?",
+            "answer": {
+              "value": 15,
+              "tolerance": 0,
+              "unit": "years"
+            },
+            "hints": [
+              "Let B = x, so A = x + 3.",
+              "x + (x + 3) = 27."
+            ],
+            "explanation": "2x + 3 = 27 → x = 12, so B is 12 and A is 15.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "LOGIC-HL-007",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "syllogisms.some_all",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Statements: Some pens are books. All books are tables.  Conclusions: (I) Some pens are tables. (II) All tables are pens.  Which conclusion(s) follow?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Only I follows"
+              },
+              {
+                "id": "B",
+                "text": "Only II follows"
+              },
+              {
+                "id": "C",
+                "text": "Both I and II follow"
+              },
+              {
+                "id": "D",
+                "text": "Neither I nor II follows"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Draw a Venn diagram: the books circle sits inside the tables circle.",
+              "The pens that are books must also be tables."
+            ],
+            "explanation": "The pens that are books are inside 'tables', so I follows. Nothing says every table is a pen, so II does not follow.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "LOGIC-NM-007",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "counting.digit_sum",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many three-digit numbers have digits that add up to exactly 5?",
+            "answer": {
+              "value": 15,
+              "tolerance": 0,
+              "unit": "numbers"
+            },
+            "hints": [
+              "The hundreds digit must be at least 1.",
+              "Count by hundreds digit: if it is h, the other two digits add to 5 − h.",
+              "Two digits adding to k can be chosen in k + 1 ways (for k ≤ 9)."
+            ],
+            "explanation": "h = 1 → 5 ways, h = 2 → 4, h = 3 → 3, h = 4 → 2, h = 5 → 1. Total = 5 + 4 + 3 + 2 + 1 = 15.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Allowing a leading 0 and counting 21."
+          },
+          {
+            "id": "LOGIC-NM-008",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "clocks.overlaps",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many times do the hour and minute hands of a clock exactly overlap in one full day (24 hours)?",
+            "answer": {
+              "value": 22,
+              "tolerance": 0,
+              "unit": "times"
+            },
+            "hints": [
+              "The minute hand gains a full lap on the hour hand roughly every 65 5/11 minutes.",
+              "In 12 hours the hands overlap 11 times, not 12.",
+              "Between 11 and 1 o'clock there is only one overlap, at 12:00."
+            ],
+            "explanation": "The hands meet every 12/11 hours, so 11 times in 12 hours and 22 times in 24 hours.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 24 by assuming one overlap every hour."
+          }
+        ]
+      }
+    }
+  }
+}
