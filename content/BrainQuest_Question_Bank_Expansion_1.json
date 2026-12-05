@@ -1,0 +1,1819 @@
+{
+  "format": "brainquest.questionbank",
+  "schemaVersion": 1,
+  "bankVersion": "1.1.0",
+  "generatedFor": "BrainQuest PRD v3.2",
+  "date": "2026-12-05",
+  "notes": "Expansion pack 1: 54 more verified questions (6 per Kingdom across all four stages). Same schema as the v1 starter bank. Text uses plain Unicode and contains no HTML.",
+  "kingdoms": {
+    "math": {
+      "stages": {
+        "easy": [
+          {
+            "id": "MATH-E-007",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "numbers.lcm",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "Two lighthouse beacons flash every 12 seconds and every 18 seconds. They flash together now. After how many seconds will they next flash together?",
+            "answer": {
+              "value": 36,
+              "tolerance": 0,
+              "unit": "seconds"
+            },
+            "hints": [
+              "Find the LCM (lowest common multiple) of 12 and 18."
+            ],
+            "explanation": "12 = 2² × 3 and 18 = 2 × 3², so LCM = 2² × 3² = 36 seconds.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "MATH-E-008",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 6,
+            "topic": "mensuration.perimeter",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A rectangular garden is 15 m long and 8 m wide. How many metres of fence are needed to go all the way around it?",
+            "answer": {
+              "value": 46,
+              "tolerance": 0,
+              "unit": "m"
+            },
+            "hints": [
+              "Perimeter of a rectangle = 2 × (length + width)."
+            ],
+            "explanation": "2 × (15 + 8) = 2 × 23 = 46 m.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hard": [
+          {
+            "id": "MATH-H-005",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "interest.simple",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A guild deposits ₹5000 at a simple interest rate of 8% per year. How much interest (in ₹) does it earn in 3 years?",
+            "answer": {
+              "value": 1200,
+              "tolerance": 0,
+              "unit": "₹"
+            },
+            "hints": [
+              "Simple interest = P × R × T ÷ 100.",
+              "P = 5000, R = 8 and T = 3."
+            ],
+            "explanation": "SI = 5000 × 8 × 3 ÷ 100 = 1200. The guild earns ₹1200.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "MATH-H-006",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "geometry.pythagoras",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A 13 m ladder leans against a vertical wall. Its foot is 5 m from the wall. How high up the wall (in metres) does the ladder reach?",
+            "answer": {
+              "value": 12,
+              "tolerance": 0,
+              "unit": "m"
+            },
+            "hints": [
+              "The ladder, wall and ground form a right-angled triangle; the ladder is the hypotenuse.",
+              "height² = 13² − 5²."
+            ],
+            "explanation": "height² = 169 − 25 = 144, so height = 12 m.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "MATH-HL-005",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "sequences.ap_sum",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Find the sum of the first 20 terms of the arithmetic progression 3, 7, 11, 15, …",
+            "answer": {
+              "value": 820,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Here a = 3 and d = 4.",
+              "Use Sₙ = n/2 × [2a + (n − 1)d]."
+            ],
+            "explanation": "S₂₀ = 20/2 × [2 × 3 + 19 × 4] = 10 × (6 + 76) = 820.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "MATH-NM-007",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "binomial.coefficient",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "Find the coefficient of x³ in the expansion of (1 + 2x)⁶.",
+            "answer": {
+              "value": 160,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "The general term is Tᵣ₊₁ = ⁶Cᵣ (2x)ʳ.",
+              "For x³ you need r = 3.",
+              "⁶C₃ = 20 and 2³ = 8."
+            ],
+            "explanation": "T₄ = ⁶C₃ × 2³ × x³ = 20 × 8 × x³, so the coefficient is 160.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Forgetting to raise the 2 to the power 3 and answering 20 or 40."
+          }
+        ]
+      }
+    },
+    "phys": {
+      "stages": {
+        "easy": [
+          {
+            "id": "PHYS-E-006",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "gravity.weight",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A robot has a mass of 6 kg. What is its weight on Earth in newtons? (Take g = 10 m/s².)",
+            "answer": {
+              "value": 60,
+              "tolerance": 0,
+              "unit": "N"
+            },
+            "hints": [
+              "Weight = mass × g."
+            ],
+            "explanation": "W = m × g = 6 × 10 = 60 N.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "PHYS-E-007",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "light.spectrum",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which colour of visible light has the LONGEST wavelength?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Red"
+              },
+              {
+                "id": "B",
+                "text": "Green"
+              },
+              {
+                "id": "C",
+                "text": "Blue"
+              },
+              {
+                "id": "D",
+                "text": "Violet"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Think of the order of colours in a rainbow (VIBGYOR)."
+            ],
+            "explanation": "Red light has the longest wavelength (about 700 nm) and violet the shortest.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "PHYS-H-005",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "circuits.ohm",
+            "tier": 3,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A 12 V battery is connected across a 4 Ω resistor. What current flows (in amperes)?",
+            "answer": {
+              "value": 3,
+              "tolerance": 0,
+              "unit": "A"
+            },
+            "hints": [
+              "Ohm's law: V = I × R."
+            ],
+            "explanation": "I = V ÷ R = 12 ÷ 4 = 3 A.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "PHYS-H-006",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "energy.power",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "A crane lifts a 50 kg crate steadily through a height of 4 m in 10 s (g = 10 m/s²). What is its useful power output (in watts)?",
+            "answer": {
+              "value": 200,
+              "tolerance": 0,
+              "unit": "W"
+            },
+            "hints": [
+              "Work done = increase in potential energy = mgh.",
+              "Power = work ÷ time."
+            ],
+            "explanation": "W = 50 × 10 × 4 = 2000 J. P = 2000 ÷ 10 = 200 W.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Using the mass instead of the weight: 50 × 4 ÷ 10 = 20."
+          }
+        ],
+        "hell": [
+          {
+            "id": "PHYS-HL-005",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "kinematics.free_fall",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A stone is dropped from rest from the top of a 45 m tower (g = 10 m/s², no air resistance). How long (in seconds) does it take to reach the ground?",
+            "answer": {
+              "value": 3,
+              "tolerance": 0,
+              "unit": "s"
+            },
+            "hints": [
+              "Use s = ut + ½gt² with u = 0.",
+              "45 = 5t²."
+            ],
+            "explanation": "45 = ½ × 10 × t², so t² = 9 and t = 3 s.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "PHYS-NM-006",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "collisions.elastic_1d",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "A 2 kg ball moving at 6 m/s collides head-on and perfectly elastically with a 1 kg ball at rest. Find the speed (in m/s) of the 1 kg ball just after the collision.",
+            "answer": {
+              "value": 8,
+              "tolerance": 0,
+              "unit": "m/s"
+            },
+            "hints": [
+              "Both momentum and kinetic energy are conserved.",
+              "For a 1-D elastic collision with m₂ at rest: v₂ = 2m₁u₁ / (m₁ + m₂).",
+              "v₂ = 2 × 2 × 6 / 3."
+            ],
+            "explanation": "v₂ = (2 × 2 × 6)/(2 + 1) = 8 m/s. (The 2 kg ball continues at (2 − 1)/(2 + 1) × 6 = 2 m/s. Check: 12 = 2×2 + 1×8 ✓, 36 = ½·2·4 + ½·1·64 ✓.)",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Assuming the speed is simply passed on (6 m/s), which is only true for equal masses."
+          }
+        ]
+      }
+    },
+    "chem": {
+      "stages": {
+        "easy": [
+          {
+            "id": "CHEM-E-005",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "symbols.elements",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the chemical symbol for sodium?",
+            "options": [
+              {
+                "id": "A",
+                "text": "S"
+              },
+              {
+                "id": "B",
+                "text": "So"
+              },
+              {
+                "id": "C",
+                "text": "Na"
+              },
+              {
+                "id": "D",
+                "text": "Sd"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "The symbol comes from its Latin name, natrium."
+            ],
+            "explanation": "Sodium's symbol is Na, from the Latin 'natrium'. S is sulfur and So is not an element symbol.",
+            "needs": []
+          },
+          {
+            "id": "CHEM-E-006",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 3,
+            "topic": "changes.physical_chemical",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which of these is a PHYSICAL change?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Burning paper"
+              },
+              {
+                "id": "B",
+                "text": "Melting ice"
+              },
+              {
+                "id": "C",
+                "text": "Rusting of iron"
+              },
+              {
+                "id": "D",
+                "text": "Cooking an egg"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "In a physical change no new substance is formed."
+            ],
+            "explanation": "Melting ice only changes the state of water, so it is a physical change. Burning, rusting and cooking all form new substances.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "CHEM-H-005",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "mole.moles_from_mass",
+            "tier": 3,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "How many moles of water are there in 36 g of H₂O? (H = 1, O = 16)",
+            "answer": {
+              "value": 2,
+              "tolerance": 0,
+              "unit": "mol"
+            },
+            "hints": [
+              "Moles = mass ÷ molar mass, and the molar mass of H₂O is 18 g/mol."
+            ],
+            "explanation": "36 ÷ 18 = 2 mol.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "CHEM-H-006",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "redox.oxidation_state",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "What is the oxidation state of manganese in potassium permanganate, KMnO₄?",
+            "options": [
+              {
+                "id": "A",
+                "text": "+2"
+              },
+              {
+                "id": "B",
+                "text": "+4"
+              },
+              {
+                "id": "C",
+                "text": "+6"
+              },
+              {
+                "id": "D",
+                "text": "+7"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "K is +1 and each O is −2.",
+              "The sum of oxidation states in a neutral compound is 0."
+            ],
+            "explanation": "(+1) + x + 4(−2) = 0, so x = +7.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "CHEM-HL-005",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "acids_bases.ph_strong",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "What is the pH of a 0.001 M solution of hydrochloric acid (a strong acid) at 25 °C?",
+            "answer": {
+              "value": 3,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "HCl ionises completely, so [H⁺] = 0.001 M = 10⁻³ M.",
+              "pH = −log[H⁺]."
+            ],
+            "explanation": "[H⁺] = 10⁻³ M, so pH = −log(10⁻³) = 3.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CHEM-NM-006",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "coordination.cft",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many unpaired electrons are present in the complex ion [Fe(CN)₆]³⁻?",
+            "answer": {
+              "value": 1,
+              "tolerance": 0,
+              "unit": "electrons"
+            },
+            "hints": [
+              "Find the oxidation state of Fe: x + 6(−1) = −3, so Fe is +3.",
+              "Fe³⁺ has a 3d⁵ configuration.",
+              "CN⁻ is a strong-field ligand, so the complex is low-spin.",
+              "Put all five electrons into the t₂g set before using e_g."
+            ],
+            "explanation": "Fe³⁺ = d⁵, low-spin: t₂g⁵ e_g⁰ → 1 unpaired electron (μ ≈ 1.73 BM).",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Treating it as high-spin (5 unpaired), which is true for [FeF₆]³⁻, not the cyanide complex."
+          }
+        ]
+      }
+    },
+    "bio": {
+      "stages": {
+        "easy": [
+          {
+            "id": "BIO-E-005",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "human.blood",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which blood cells mainly help the body fight infections?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Red blood cells"
+              },
+              {
+                "id": "B",
+                "text": "White blood cells"
+              },
+              {
+                "id": "C",
+                "text": "Platelets"
+              },
+              {
+                "id": "D",
+                "text": "Plasma"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [],
+            "explanation": "White blood cells (leucocytes) defend the body against germs. Red blood cells carry oxygen and platelets help blood clot.",
+            "needs": []
+          },
+          {
+            "id": "BIO-E-006",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 3,
+            "topic": "human.organs",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which is the largest organ of the human body?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Liver"
+              },
+              {
+                "id": "B",
+                "text": "Brain"
+              },
+              {
+                "id": "C",
+                "text": "Lungs"
+              },
+              {
+                "id": "D",
+                "text": "Skin"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "It covers the whole body from the outside."
+            ],
+            "explanation": "The skin is the largest organ by area and weight. The liver is the largest internal organ.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "BIO-H-005",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "human.digestion",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which enzyme in saliva begins the digestion of starch in the mouth?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Salivary amylase"
+              },
+              {
+                "id": "B",
+                "text": "Pepsin"
+              },
+              {
+                "id": "C",
+                "text": "Lipase"
+              },
+              {
+                "id": "D",
+                "text": "Trypsin"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Starch is a carbohydrate; look for the enzyme that breaks down carbohydrates."
+            ],
+            "explanation": "Salivary amylase (ptyalin) breaks starch down into maltose. Pepsin digests proteins and lipase digests fats.",
+            "needs": []
+          },
+          {
+            "id": "BIO-H-006",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 1,
+            "topic": "organisation.levels",
+            "tier": 4,
+            "format": "ORDER",
+            "difficulty": "moderate",
+            "prompt": "Arrange the levels of organisation in a multicellular organism from the simplest to the most complex.",
+            "items": [
+              {
+                "id": "c",
+                "text": "Organ"
+              },
+              {
+                "id": "a",
+                "text": "Cell"
+              },
+              {
+                "id": "e",
+                "text": "Organism"
+              },
+              {
+                "id": "b",
+                "text": "Tissue"
+              },
+              {
+                "id": "d",
+                "text": "Organ system"
+              }
+            ],
+            "answer": {
+              "sequence": [
+                "a",
+                "b",
+                "c",
+                "d",
+                "e"
+              ]
+            },
+            "hints": [
+              "Groups of similar cells make a tissue.",
+              "Different tissues work together to make an organ."
+            ],
+            "explanation": "Cell → Tissue → Organ → Organ system → Organism.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "BIO-HL-005",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "molecular.genetic_code",
+            "tier": 7,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "The genetic code has 64 codons. How many of them code for amino acids?",
+            "answer": {
+              "value": 61,
+              "tolerance": 0,
+              "unit": "codons"
+            },
+            "hints": [
+              "Some codons do not code for any amino acid.",
+              "UAA, UAG and UGA are stop codons."
+            ],
+            "explanation": "64 − 3 stop codons = 61 sense codons. (AUG codes for methionine and also acts as the start codon, so it is counted among the 61.)",
+            "needs": [],
+            "trap": "Subtracting the start codon AUG as well and answering 60."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "BIO-NM-006",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "genetics.trihybrid",
+            "tier": 8,
+            "format": "FRACTION",
+            "difficulty": "hard",
+            "prompt": "In the cross AaBbCc × AaBbCc (three independently assorting genes), what fraction of the offspring will have the genotype AABBCC? (Give a simplified fraction.)",
+            "answer": {
+              "value": "1/64",
+              "mustSimplify": true
+            },
+            "hints": [
+              "Treat each gene separately.",
+              "For Aa × Aa, P(AA) = 1/4.",
+              "Multiply the three independent probabilities."
+            ],
+            "explanation": "P(AA) × P(BB) × P(CC) = 1/4 × 1/4 × 1/4 = 1/64.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Using the phenotype probability 3/4 (dominant trait) instead of the genotype probability 1/4."
+          }
+        ]
+      }
+    },
+    "eng": {
+      "stages": {
+        "easy": [
+          {
+            "id": "ENG-E-005",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 5,
+            "topic": "vocabulary.antonyms",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which word is the opposite of 'ancient'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Old"
+              },
+              {
+                "id": "B",
+                "text": "Historic"
+              },
+              {
+                "id": "C",
+                "text": "Modern"
+              },
+              {
+                "id": "D",
+                "text": "Antique"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [],
+            "explanation": "'Ancient' means very old, so its opposite is 'modern'.",
+            "needs": []
+          },
+          {
+            "id": "ENG-E-006",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 3,
+            "topic": "articles.a_an",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Choose the correct article: 'He is ___ honest man.'",
+            "options": [
+              {
+                "id": "A",
+                "text": "a"
+              },
+              {
+                "id": "B",
+                "text": "an"
+              },
+              {
+                "id": "C",
+                "text": "the"
+              },
+              {
+                "id": "D",
+                "text": "no article"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "Listen to the first SOUND of 'honest': the h is silent."
+            ],
+            "explanation": "'Honest' begins with a vowel sound (on-est), so we use 'an'.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "ENG-H-005",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "prepositions.adjective",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Choose the correct preposition: 'Priya is very good ___ mathematics.'",
+            "options": [
+              {
+                "id": "A",
+                "text": "at"
+              },
+              {
+                "id": "B",
+                "text": "in"
+              },
+              {
+                "id": "C",
+                "text": "on"
+              },
+              {
+                "id": "D",
+                "text": "with"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "The fixed phrase is 'good ___ (a subject or skill)'."
+            ],
+            "explanation": "We say 'good at' a subject or skill: 'good at mathematics'.",
+            "needs": []
+          },
+          {
+            "id": "ENG-H-006",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "speech.reported",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Change into reported speech: He said, \"I am tired.\"",
+            "options": [
+              {
+                "id": "A",
+                "text": "He said that I am tired."
+              },
+              {
+                "id": "B",
+                "text": "He said that he is tired."
+              },
+              {
+                "id": "C",
+                "text": "He said that I was tired."
+              },
+              {
+                "id": "D",
+                "text": "He said that he was tired."
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "When the reporting verb is in the past ('said'), the tense moves one step back.",
+              "'I' changes to 'he' to match the speaker."
+            ],
+            "explanation": "Present 'am' becomes past 'was' and 'I' becomes 'he': He said that he was tired.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "ENG-HL-005",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "vocabulary.one_word",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Choose the one word for: 'A person who can speak many languages.'",
+            "options": [
+              {
+                "id": "A",
+                "text": "Linguist"
+              },
+              {
+                "id": "B",
+                "text": "Translator"
+              },
+              {
+                "id": "C",
+                "text": "Polyglot"
+              },
+              {
+                "id": "D",
+                "text": "Philanthropist"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "'Poly' means many."
+            ],
+            "explanation": "A polyglot speaks several languages. A linguist studies language, a translator converts text, and a philanthropist helps others.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "ENG-NM-007",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "vocabulary.advanced",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which word is closest in meaning to 'laconic'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Verbose"
+              },
+              {
+                "id": "B",
+                "text": "Terse"
+              },
+              {
+                "id": "C",
+                "text": "Cheerful"
+              },
+              {
+                "id": "D",
+                "text": "Lazy"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "Laconia was the region of ancient Sparta, famous for very short replies.",
+              "Think of someone who uses very few words."
+            ],
+            "explanation": "'Laconic' means using very few words, so 'terse' is the closest. 'Verbose' is its opposite.",
+            "needs": [],
+            "trap": "Confusing 'laconic' with 'lazy' or 'lackadaisical' because they sound alike."
+          }
+        ]
+      }
+    },
+    "geo": {
+      "stages": {
+        "easy": [
+          {
+            "id": "GEO-E-005",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "continents.largest",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which is the largest continent by area?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Asia"
+              },
+              {
+                "id": "B",
+                "text": "Africa"
+              },
+              {
+                "id": "C",
+                "text": "North America"
+              },
+              {
+                "id": "D",
+                "text": "Europe"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [],
+            "explanation": "Asia is the largest continent, covering about 30% of Earth's land area.",
+            "needs": []
+          },
+          {
+            "id": "GEO-E-006",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 8,
+            "topic": "space.planets",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which planet is known as the 'Red Planet'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Venus"
+              },
+              {
+                "id": "B",
+                "text": "Jupiter"
+              },
+              {
+                "id": "C",
+                "text": "Mars"
+              },
+              {
+                "id": "D",
+                "text": "Mercury"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "Its surface is rich in iron oxide (rust)."
+            ],
+            "explanation": "Mars looks red because of iron oxide dust on its surface.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "GEO-H-005",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "india.boundaries",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which boundary line, drawn at Partition in 1947, marked the border between India and Pakistan?",
+            "options": [
+              {
+                "id": "A",
+                "text": "McMahon Line"
+              },
+              {
+                "id": "B",
+                "text": "Radcliffe Line"
+              },
+              {
+                "id": "C",
+                "text": "Durand Line"
+              },
+              {
+                "id": "D",
+                "text": "Maginot Line"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "It is named after the British lawyer who chaired the boundary commissions."
+            ],
+            "explanation": "The Radcliffe Line, drawn by Sir Cyril Radcliffe, divided India and Pakistan in 1947. The McMahon Line is the India–China line in the east and the Durand Line is the Afghanistan–Pakistan border.",
+            "needs": []
+          },
+          {
+            "id": "GEO-H-006",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "india.states",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which Indian state is known as the 'Land of the Rising Sun'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Assam"
+              },
+              {
+                "id": "B",
+                "text": "Sikkim"
+              },
+              {
+                "id": "C",
+                "text": "Nagaland"
+              },
+              {
+                "id": "D",
+                "text": "Arunachal Pradesh"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "It is the easternmost state of India."
+            ],
+            "explanation": "Arunachal Pradesh is India's easternmost state, so it receives the first sunrise in the country.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "GEO-HL-005",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "deserts.largest",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which is the largest HOT desert in the world?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Sahara"
+              },
+              {
+                "id": "B",
+                "text": "Arabian Desert"
+              },
+              {
+                "id": "C",
+                "text": "Gobi"
+              },
+              {
+                "id": "D",
+                "text": "Kalahari"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "Antarctica is the largest desert overall, but it is a cold desert.",
+              "Look for the desert that covers much of North Africa."
+            ],
+            "explanation": "The Sahara (about 9 million km²) is the largest hot desert. Antarctica and the Arctic are larger, but they are cold deserts.",
+            "needs": [],
+            "trap": "Remembering 'largest desert = Antarctica' and ignoring the word HOT."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "GEO-NM-006",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "polity.rajya_sabha",
+            "tier": 8,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "With reference to the Rajya Sabha, consider the following statements:",
+            "statements": [
+              {
+                "id": "1",
+                "text": "The Rajya Sabha is a permanent body and is not subject to dissolution."
+              },
+              {
+                "id": "2",
+                "text": "As nearly as possible, one-third of its members retire every second year."
+              }
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "1 only"
+              },
+              {
+                "id": "B",
+                "text": "2 only"
+              },
+              {
+                "id": "C",
+                "text": "Both 1 and 2"
+              },
+              {
+                "id": "D",
+                "text": "Neither 1 nor 2"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [
+              "Unlike the Lok Sabha, the Rajya Sabha is never dissolved.",
+              "Members have six-year terms, and retirements are staggered."
+            ],
+            "explanation": "Both statements are correct. Under Article 83(1) the Rajya Sabha is a permanent body, and about one-third of its members retire every second year.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "cyber": {
+      "stages": {
+        "easy": [
+          {
+            "id": "CYBER-E-005",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "hardware.memory",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What does RAM stand for?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Read Access Memory"
+              },
+              {
+                "id": "B",
+                "text": "Random Access Memory"
+              },
+              {
+                "id": "C",
+                "text": "Rapid Application Module"
+              },
+              {
+                "id": "D",
+                "text": "Remote Access Machine"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [],
+            "explanation": "RAM is Random Access Memory: fast, temporary working memory that is cleared when power is switched off.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-E-006",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 8,
+            "topic": "security.phishing",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "You get an email saying 'Your account will be locked! Click this link and enter your password now.' What kind of attack is this most likely to be?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Phishing"
+              },
+              {
+                "id": "B",
+                "text": "Firewall"
+              },
+              {
+                "id": "C",
+                "text": "Encryption"
+              },
+              {
+                "id": "D",
+                "text": "Compression"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "The attacker is 'fishing' for your login details."
+            ],
+            "explanation": "This is phishing: a fake message that creates urgency to trick you into giving away your password. Never enter credentials through links in unexpected emails.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "CYBER-H-005",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "number_systems.hex_to_dec",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Convert the hexadecimal number 2F into decimal.",
+            "answer": {
+              "value": 47,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "In hex, F = 15.",
+              "2F = 2 × 16 + 15."
+            ],
+            "explanation": "2 × 16 + 15 = 32 + 15 = 47.",
+            "needs": [
+              "paper"
+            ]
+          },
+          {
+            "id": "CYBER-H-006",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "ports.well_known",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "What is the default TCP port number for SSH (Secure Shell)?",
+            "answer": {
+              "value": 22,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "It is just below Telnet's port 23."
+            ],
+            "explanation": "SSH listens on TCP port 22 by default. (FTP uses 21, Telnet 23 and HTTPS 443.)",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "CYBER-HL-005",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "data_structures.binary_tree",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "confusing",
+            "prompt": "What is the MAXIMUM number of nodes in a binary tree of height 4? (A tree with only the root has height 0.)",
+            "answer": {
+              "value": 31,
+              "tolerance": 0,
+              "unit": "nodes"
+            },
+            "hints": [
+              "A full level k holds at most 2ᵏ nodes.",
+              "Levels 0 to 4 hold 1 + 2 + 4 + 8 + 16 nodes."
+            ],
+            "explanation": "Maximum nodes = 2^(h + 1) − 1 = 2⁵ − 1 = 31.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Using 2ʰ − 1 = 15, which treats the root as height 1."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CYBER-NM-006",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "cryptography.modular_arithmetic",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "Modular arithmetic is the heart of public-key cryptography. Find the remainder when 7²²² is divided by 10 (i.e. the last digit of 7²²²).",
+            "answer": {
+              "value": 9,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Look at the last digits of 7¹, 7², 7³, 7⁴, ...",
+              "The last digits repeat in a cycle of 4: 7, 9, 3, 1.",
+              "Find 222 mod 4."
+            ],
+            "explanation": "222 = 4 × 55 + 2, so 7²²² ends in the same digit as 7² = 49. Remainder = 9.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ]
+      }
+    },
+    "hist": {
+      "stages": {
+        "easy": [
+          {
+            "id": "HIST-E-005",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "modern_india.leaders",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Who is popularly called the 'Father of the Nation' in India?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Jawaharlal Nehru"
+              },
+              {
+                "id": "B",
+                "text": "Sardar Vallabhbhai Patel"
+              },
+              {
+                "id": "C",
+                "text": "Mahatma Gandhi"
+              },
+              {
+                "id": "D",
+                "text": "Subhas Chandra Bose"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [],
+            "explanation": "Mahatma Gandhi is honoured as the Father of the Nation for leading India's non-violent freedom struggle.",
+            "needs": []
+          },
+          {
+            "id": "HIST-E-006",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "ancient.mauryas",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which Mauryan emperor gave up war and embraced Buddhism after the Kalinga War?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Ashoka"
+              },
+              {
+                "id": "B",
+                "text": "Chandragupta Maurya"
+              },
+              {
+                "id": "C",
+                "text": "Bindusara"
+              },
+              {
+                "id": "D",
+                "text": "Harsha"
+              }
+            ],
+            "answer": {
+              "correct": "A"
+            },
+            "hints": [
+              "His lion capital at Sarnath is India's national emblem."
+            ],
+            "explanation": "Ashoka was so moved by the bloodshed at Kalinga (around 261 BCE) that he turned to Buddhism and spread the message of dhamma.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "HIST-H-005",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "national_movement.dandi",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "In which year did Mahatma Gandhi lead the Dandi (Salt) March?",
+            "answer": {
+              "value": 1930,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "It launched the Civil Disobedience Movement."
+            ],
+            "explanation": "The Dandi March ran from 12 March to 6 April 1930 and began the Civil Disobedience Movement.",
+            "needs": []
+          },
+          {
+            "id": "HIST-H-006",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "medieval.panipat",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "The First Battle of Panipat (1526) was fought between which two rulers?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Akbar and Hemu"
+              },
+              {
+                "id": "B",
+                "text": "Babur and Ibrahim Lodi"
+              },
+              {
+                "id": "C",
+                "text": "Babur and Rana Sanga"
+              },
+              {
+                "id": "D",
+                "text": "Ahmad Shah Abdali and the Marathas"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "This battle founded the Mughal Empire in India.",
+              "The losing ruler was the last Sultan of the Lodi dynasty."
+            ],
+            "explanation": "Babur defeated Ibrahim Lodi at Panipat in 1526 and founded the Mughal Empire.",
+            "needs": [],
+            "trap": "Mixing it up with Khanwa (1527, Babur vs Rana Sanga), the Second Battle (1556, Akbar vs Hemu) or the Third Battle (1761, Abdali vs Marathas)."
+          }
+        ],
+        "hell": [
+          {
+            "id": "HIST-HL-005",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "national_movement.chronology",
+            "tier": 7,
+            "format": "ORDER",
+            "difficulty": "confusing",
+            "prompt": "Arrange these events of India's freedom struggle in chronological order (earliest first).",
+            "items": [
+              {
+                "id": "c",
+                "text": "Dandi March"
+              },
+              {
+                "id": "a",
+                "text": "Partition of Bengal"
+              },
+              {
+                "id": "d",
+                "text": "Quit India Movement"
+              },
+              {
+                "id": "b",
+                "text": "Non-Cooperation Movement"
+              }
+            ],
+            "answer": {
+              "sequence": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            },
+            "hints": [
+              "The Partition of Bengal came under Lord Curzon.",
+              "The Quit India Movement was launched during the Second World War."
+            ],
+            "explanation": "Partition of Bengal (1905) → Non-Cooperation Movement (1920) → Dandi March (1930) → Quit India Movement (1942).",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "HIST-NM-007",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "national_movement.lucknow_pact",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "The Lucknow Pact of 1916 was an agreement between which two parties?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The British Government and the Indian princes"
+              },
+              {
+                "id": "B",
+                "text": "The Moderates and the Extremists of the Congress"
+              },
+              {
+                "id": "C",
+                "text": "The Congress and the Swaraj Party"
+              },
+              {
+                "id": "D",
+                "text": "The Indian National Congress and the All-India Muslim League"
+              }
+            ],
+            "answer": {
+              "correct": "D"
+            },
+            "hints": [
+              "It is remembered for a joint scheme of reforms and separate electorates.",
+              "Bal Gangadhar Tilak and Muhammad Ali Jinnah played key roles."
+            ],
+            "explanation": "In the Lucknow Pact (1916) the Indian National Congress and the All-India Muslim League agreed on joint demands, and Congress accepted separate electorates.",
+            "needs": [],
+            "trap": "Choosing the Moderates–Extremists reunion, which happened at the same 1916 Lucknow session but is not the Pact."
+          }
+        ]
+      }
+    },
+    "logic": {
+      "stages": {
+        "easy": [
+          {
+            "id": "LOGIC-E-005",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "series.squares",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "Find the next number: 1, 4, 9, 16, 25, ___",
+            "answer": {
+              "value": 36,
+              "tolerance": 0,
+              "unit": ""
+            },
+            "hints": [
+              "Each number is a perfect square."
+            ],
+            "explanation": "These are 1², 2², 3², 4², 5², so the next is 6² = 36.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-E-006",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "odd_one_out.category",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which is the odd one out?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Apple"
+              },
+              {
+                "id": "B",
+                "text": "Mango"
+              },
+              {
+                "id": "C",
+                "text": "Carrot"
+              },
+              {
+                "id": "D",
+                "text": "Banana"
+              }
+            ],
+            "answer": {
+              "correct": "C"
+            },
+            "hints": [],
+            "explanation": "Apple, mango and banana are fruits; carrot is a root vegetable.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "LOGIC-H-005",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "work_rate.machines",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "If 5 machines make 5 widgets in 5 minutes, how many minutes would 100 machines take to make 100 widgets?",
+            "answer": {
+              "value": 5,
+              "tolerance": 0,
+              "unit": "minutes"
+            },
+            "hints": [
+              "Work out how long ONE machine takes to make ONE widget.",
+              "Each machine makes 1 widget in 5 minutes, and all machines work at the same time."
+            ],
+            "explanation": "Each machine makes 1 widget in 5 minutes. 100 machines working together make 100 widgets in the same 5 minutes.",
+            "needs": [],
+            "trap": "Answering 100 by scaling every number in the same way."
+          },
+          {
+            "id": "LOGIC-H-006",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "calendar.day_shift",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Today is Monday. What day of the week will it be 45 days from today?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Wednesday"
+              },
+              {
+                "id": "B",
+                "text": "Thursday"
+              },
+              {
+                "id": "C",
+                "text": "Friday"
+              },
+              {
+                "id": "D",
+                "text": "Saturday"
+              }
+            ],
+            "answer": {
+              "correct": "B"
+            },
+            "hints": [
+              "Days repeat every 7. Find the remainder of 45 ÷ 7."
+            ],
+            "explanation": "45 = 6 × 7 + 3, so move 3 days ahead of Monday: Thursday.",
+            "needs": [
+              "paper"
+            ]
+          }
+        ],
+        "hell": [
+          {
+            "id": "LOGIC-HL-005",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "combinatorics.handshakes",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "At a meeting, each of 10 people shakes hands exactly once with every other person. How many handshakes take place?",
+            "answer": {
+              "value": 45,
+              "tolerance": 0,
+              "unit": "handshakes"
+            },
+            "hints": [
+              "Each handshake involves a pair of people.",
+              "Count the pairs: ¹⁰C₂ = 10 × 9 ÷ 2."
+            ],
+            "explanation": "¹⁰C₂ = 45. (Each person shakes 9 hands, and 10 × 9 = 90 counts every handshake twice.)",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 90 and counting every handshake twice."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "LOGIC-NM-006",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "counting.squares_grid",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many squares of ALL sizes are there on a standard 8 × 8 chessboard?",
+            "answer": {
+              "value": 204,
+              "tolerance": 0,
+              "unit": "squares"
+            },
+            "hints": [
+              "Count 1 × 1 squares, then 2 × 2, then 3 × 3, and so on.",
+              "There are (9 − k)² squares of size k × k.",
+              "Add 8² + 7² + 6² + … + 1²."
+            ],
+            "explanation": "8² + 7² + … + 1² = 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204.",
+            "needs": [
+              "paper"
+            ],
+            "trap": "Answering 64 and counting only the 1 × 1 squares."
+          }
+        ]
+      }
+    }
+  }
+}
