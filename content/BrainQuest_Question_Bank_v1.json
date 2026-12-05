@@ -1,0 +1,3228 @@
+{
+  "format": "brainquest.questionbank",
+  "schemaVersion": 1,
+  "bankVersion": "1.0.0",
+  "generatedFor": "BrainQuest PRD v3.2",
+  "date": "2026-12-05",
+  "notes": "Starter bank: 4 verified questions per stage per Kingdom (144 total). Text uses plain Unicode (x², H₂O, √, ∫) and contains no HTML. Options are shuffled at runtime; answers reference option ids, not positions.",
+  "hintPolicy": {
+    "hintsByDifficulty": {
+      "simple": "0–1",
+      "moderate": "1–2",
+      "confusing": "2–3",
+      "hard": "3–5 (maximum 5)"
+    },
+    "freeHints": 2,
+    "paidHintCostPercentOfChallengePoints": {
+      "hint3": 10,
+      "hint4": 20,
+      "hint5": 40
+    },
+    "costRule": "cost = floor(challengeMaxPoints × percent ÷ 100); deducted only if the answer is then correct; the score never goes below 0"
+  },
+  "formats": {
+    "MCQ": "options[] + answer.correct = option id",
+    "MULTI": "options[] + answer.correct = [option ids]; partial credit rules in PRD §4A.4",
+    "NUMERIC": "answer.value (+tolerance, unit shown next to the field)",
+    "INTEGER": "answer.value, exact non-negative integer",
+    "DECIMAL2": "answer.value, accepted within ±tolerance",
+    "FRACTION": "answer.value 'a/b', must be in simplest form",
+    "TEXT": "answer.accepted[] compared after trimming, lower-casing and collapsing spaces",
+    "ORDER": "items[] shown shuffled; answer.sequence = ids in the correct order",
+    "MATCH": "left[] and right[]; answer.pairs = {leftId: rightId}",
+    "STATEMENTS": "statements[] + options[]; answer.correct = option id",
+    "ASSERTION_REASON": "statements I and II + 4 standard options",
+    "TEXT_COMPLETION": "blanks[] each with options; answer.correct = {blankId: word}",
+    "MATRIX_MATCH": "list1[], list2[] + coded options[]; answer.correct = option id"
+  },
+  "kingdoms": {
+    "math": {
+      "name": "Axiom Citadel (Mathematics)",
+      "prepNotice": {
+        "default": "Keep a notebook and pen ready for rough work. No calculator: every question can be solved by hand. You can also use the in-game Rough Sheet.",
+        "nightmare": "Exam conditions: keep a notebook and pen ready. No calculator and no formula sheet. Some questions need several steps of working."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "MATH-E-001",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "fractions.compare",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "A bridge crystal needs 3/4 of an energy cell. Which of these fractions is GREATER than 3/4?",
+            "options": [
+              { "id": "A", "text": "2/3" },
+              { "id": "B", "text": "5/8" },
+              { "id": "C", "text": "4/5" },
+              { "id": "D", "text": "7/10" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Change each fraction into a decimal and compare it with 3/4 = 0.75."
+            ],
+            "explanation": "As decimals: 2/3 ≈ 0.667, 5/8 = 0.625, 4/5 = 0.80, 7/10 = 0.70. Only 4/5 = 0.80 is greater than 0.75.",
+            "needs": []
+          },
+          {
+            "id": "MATH-E-002",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 3,
+            "topic": "multiplication.mental",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A vault has 36 rows with 25 gold bricks in each row. How many bricks are there in total?",
+            "answer": { "value": 900, "tolerance": 0, "unit": "bricks" },
+            "hints": [],
+            "explanation": "36 × 25 = 9 × (4 × 25) = 9 × 100 = 900 bricks.",
+            "needs": []
+          },
+          {
+            "id": "MATH-E-003",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 5,
+            "topic": "percentage.basic",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "The Percentage Tower has 240 steps. You have climbed 15% of them. How many steps have you climbed?",
+            "answer": { "value": 36, "tolerance": 0, "unit": "steps" },
+            "hints": [
+              "Find 10% of 240 first.",
+              "15% = 10% + 5%, and 5% is half of 10%."
+            ],
+            "explanation": "10% of 240 = 24 and 5% = 12, so 15% = 24 + 12 = 36 steps.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "MATH-E-004",
+            "kingdom": "math",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "fractions.add",
+            "tier": 2,
+            "format": "FRACTION",
+            "difficulty": "moderate",
+            "prompt": "Add the fractions and give your answer in simplest form: 2/3 + 1/4",
+            "answer": { "value": "11/12", "mustSimplify": true },
+            "hints": [
+              "Find the LCM of the denominators 3 and 4.",
+              "Rewrite both fractions with denominator 12."
+            ],
+            "explanation": "LCM(3, 4) = 12. 2/3 = 8/12 and 1/4 = 3/12, so 8/12 + 3/12 = 11/12.",
+            "needs": ["paper"]
+          }
+        ],
+        "hard": [
+          {
+            "id": "MATH-H-001",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "ratio.change",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "Two reactors produce power in the ratio 3 : 5. When 12 MW is added to each, the ratio becomes 5 : 7. What was the original output of the smaller reactor (in MW)?",
+            "answer": { "value": 18, "tolerance": 0, "unit": "MW" },
+            "hints": [
+              "Let the original outputs be 3x and 5x.",
+              "After adding 12 to each: (3x + 12) / (5x + 12) = 5/7.",
+              "Cross-multiply: 7(3x + 12) = 5(5x + 12), then solve for x."
+            ],
+            "explanation": "7(3x + 12) = 5(5x + 12) → 21x + 84 = 25x + 60 → 4x = 24 → x = 6. Smaller reactor = 3 × 6 = 18 MW.",
+            "needs": ["paper"],
+            "trap": "Answering x = 6 instead of 3x = 18."
+          },
+          {
+            "id": "MATH-H-002",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 9,
+            "topic": "algebra.linear",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Solve for x: 3x − 7 = 2x + 5",
+            "answer": { "value": 12, "tolerance": 0, "unit": "" },
+            "hints": [
+              "Collect the x terms on one side and the numbers on the other."
+            ],
+            "explanation": "3x − 2x = 5 + 7, so x = 12. Check: 3(12) − 7 = 29 and 2(12) + 5 = 29. ✓",
+            "needs": ["paper"]
+          },
+          {
+            "id": "MATH-H-003",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "geometry.heron",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "A triangular temple floor has sides 13 m, 14 m and 15 m. What is its area in square metres?",
+            "answer": { "value": 84, "tolerance": 0, "unit": "m²" },
+            "hints": [
+              "When all three sides are known, use Heron's formula: Area = √[s(s − a)(s − b)(s − c)].",
+              "The semi-perimeter s = (13 + 14 + 15) ÷ 2.",
+              "s = 21, so Area = √(21 × 8 × 7 × 6)."
+            ],
+            "explanation": "s = 21. Area = √(21 × 8 × 7 × 6) = √7056 = 84 m².",
+            "needs": ["paper"]
+          },
+          {
+            "id": "MATH-H-004",
+            "kingdom": "math",
+            "stage": "hard",
+            "chapter": 1,
+            "topic": "numbers.hcf",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "What is the HCF (highest common factor) of 84 and 126?",
+            "options": [
+              { "id": "A", "text": "14" },
+              { "id": "B", "text": "21" },
+              { "id": "C", "text": "42" },
+              { "id": "D", "text": "63" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Write each number as a product of prime factors."
+            ],
+            "explanation": "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7. Common part = 2 × 3 × 7 = 42.",
+            "needs": ["paper"]
+          }
+        ],
+        "hell": [
+          {
+            "id": "MATH-HL-001",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "sequences.gp_sum",
+            "tier": 7,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A geometric progression has first term 5 and common ratio 2. What is the sum of its first 6 terms?",
+            "answer": { "value": 315, "tolerance": 0, "unit": "" },
+            "hints": [
+              "Use Sₙ = a(rⁿ − 1)/(r − 1).",
+              "Here a = 5, r = 2 and n = 6, so 2⁶ = 64."
+            ],
+            "explanation": "S₆ = 5(2⁶ − 1)/(2 − 1) = 5 × 63 = 315.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "MATH-HL-002",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "pnc.repeated_letters",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "confusing",
+            "prompt": "How many distinct arrangements can be made from all the letters of the word LEVEL?",
+            "answer": { "value": 30, "tolerance": 0, "unit": "arrangements" },
+            "hints": [
+              "Count how many times each letter repeats.",
+              "L appears twice and E appears twice.",
+              "Divide 5! by the factorial of each repeat count."
+            ],
+            "explanation": "5! / (2! × 2!) = 120 / 4 = 30.",
+            "needs": ["paper"],
+            "trap": "Using 5! = 120 and forgetting the repeated letters."
+          },
+          {
+            "id": "MATH-HL-003",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "limits.trig",
+            "tier": 7,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "Evaluate the limit as x → 0 of (1 − cos 4x) / x².",
+            "answer": { "value": 8, "tolerance": 0, "unit": "" },
+            "hints": [
+              "Substituting x = 0 gives 0/0, so rewrite the numerator.",
+              "Use the identity 1 − cos θ = 2 sin²(θ/2).",
+              "So 1 − cos 4x = 2 sin²(2x).",
+              "Write the expression as 2 × [sin(2x)/x]² and use sin(t)/t → 1.",
+              "sin(2x)/x = 2 × [sin(2x)/(2x)] → 2."
+            ],
+            "explanation": "1 − cos 4x = 2 sin²2x, so the expression = 2[sin 2x / x]² → 2 × 2² = 8.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "MATH-HL-004",
+            "kingdom": "math",
+            "stage": "hell",
+            "chapter": 2,
+            "topic": "quadratics.symmetric",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "If α and β are the roots of x² − 5x + 6 = 0, what is the value of α² + β²?",
+            "options": [
+              { "id": "A", "text": "11" },
+              { "id": "B", "text": "13" },
+              { "id": "C", "text": "25" },
+              { "id": "D", "text": "36" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Use α + β and αβ from the coefficients.",
+              "α² + β² = (α + β)² − 2αβ."
+            ],
+            "explanation": "α + β = 5 and αβ = 6, so α² + β² = 25 − 12 = 13. (Check: roots 2 and 3 give 4 + 9 = 13.)",
+            "needs": ["paper"]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "MATH-NM-001",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "definite_integrals.king_property",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "Let I = ∫₀^π (x sin x) / (1 + cos²x) dx. Find the value of 100·I/π².",
+            "answer": { "value": 25, "tolerance": 0, "unit": "" },
+            "hints": [
+              "Try the property ∫₀^a f(x) dx = ∫₀^a f(a − x) dx with a = π.",
+              "Replacing x by π − x keeps sin x and cos²x the same.",
+              "Adding the two forms gives 2I = π ∫₀^π sin x / (1 + cos²x) dx.",
+              "Substitute u = cos x, so du = −sin x dx and the limits become 1 to −1.",
+              "∫₋₁¹ du / (1 + u²) = π/2."
+            ],
+            "explanation": "2I = π × (π/2), so I = π²/4. Therefore 100·I/π² = 25.",
+            "needs": ["paper"],
+            "trap": "Trying integration by parts on x sin x, which leads nowhere."
+          },
+          {
+            "id": "MATH-NM-002",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 5,
+            "topic": "matrices.adjoint",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "A is a 3 × 3 matrix with det(A) = 2. Find det(adj(adj A)).",
+            "answer": { "value": 16, "tolerance": 0, "unit": "" },
+            "hints": [
+              "For an n × n matrix, det(adj A) = (det A)^(n − 1).",
+              "Apply the rule twice, or use adj(adj A) = (det A)^(n − 2) · A.",
+              "For n = 3, adj(adj A) = 2A, and det(kA) = kⁿ det A."
+            ],
+            "explanation": "adj(adj A) = 2A, so det(2A) = 2³ × 2 = 16. Equivalently (det A)^((n−1)²) = 2⁴ = 16.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "MATH-NM-003",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 2,
+            "topic": "complex.roots",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many complex numbers z satisfy z⁵ = z̄ (the conjugate of z)?",
+            "answer": { "value": 7, "tolerance": 0, "unit": "solutions" },
+            "hints": [
+              "Take the modulus of both sides.",
+              "|z|⁵ = |z| means |z| = 0 or |z| = 1.",
+              "If |z| = 1 then z̄ = 1/z.",
+              "Then z⁵ = 1/z, so z⁶ = 1."
+            ],
+            "explanation": "z = 0 is one solution. For |z| = 1, z⁶ = 1 gives 6 roots. Total = 7.",
+            "needs": ["paper"],
+            "trap": "Forgetting the solution z = 0."
+          },
+          {
+            "id": "MATH-NM-004",
+            "kingdom": "math",
+            "stage": "nightmare",
+            "chapter": 10,
+            "topic": "probability.divisibility",
+            "tier": 9,
+            "format": "FRACTION",
+            "difficulty": "hard",
+            "prompt": "A 4-digit code is formed using 4 DISTINCT digits from {1, 2, 3, 4, 5, 6}. What is the probability that the number is divisible by 4? (Give a simplified fraction.)",
+            "answer": { "value": "4/15", "mustSimplify": true },
+            "hints": [
+              "Count all possible codes first: 6 × 5 × 4 × 3.",
+              "A number is divisible by 4 if its last two digits form a number divisible by 4.",
+              "List the valid endings with distinct digits from the set: 12, 16, 24, ...",
+              "There are 8 valid endings, and each leaves 4 × 3 ways for the first two digits."
+            ],
+            "explanation": "Total = 360. Valid endings: 12, 16, 24, 32, 36, 52, 56, 64 (8 endings) × 12 = 96. P = 96/360 = 4/15.",
+            "needs": ["paper"]
+          }
+        ]
+      }
+    },
+    "phys": {
+      "name": "Kinetic Foundry (Physics)",
+      "prepNotice": {
+        "default": "Keep a notebook, a pen and a basic calculator ready (the in-game calculator also works). Write down the given values and their units before you start.",
+        "nightmare": "JEE Advanced conditions: notebook and pen only, no calculator. The numbers are designed for hand calculation. Take g = 10 m/s² unless told otherwise."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "PHYS-E-001",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "kinematics.speed",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A hover-cart travels 180 metres in 15 seconds at constant speed. What is its speed in m/s?",
+            "answer": { "value": 12, "tolerance": 0, "unit": "m/s" },
+            "hints": ["Speed = distance ÷ time."],
+            "explanation": "180 ÷ 15 = 12 m/s.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "PHYS-E-002",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "units.force",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the SI unit of force?",
+            "options": [
+              { "id": "A", "text": "Joule" },
+              { "id": "B", "text": "Watt" },
+              { "id": "C", "text": "Newton" },
+              { "id": "D", "text": "Pascal" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [],
+            "explanation": "Force is measured in newtons (N). Joule is energy, watt is power and pascal is pressure.",
+            "needs": []
+          },
+          {
+            "id": "PHYS-E-003",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "newton.second_law",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "A 5 kg cart accelerates at 2 m/s². What net force acts on it (in newtons)?",
+            "answer": { "value": 10, "tolerance": 0, "unit": "N" },
+            "hints": ["Newton's second law connects force, mass and acceleration."],
+            "explanation": "F = m × a = 5 × 2 = 10 N.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "PHYS-E-004",
+            "kingdom": "phys",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "optics.mirrors",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which type of mirror is used as the rear-view mirror in cars?",
+            "options": [
+              { "id": "A", "text": "Plane mirror" },
+              { "id": "B", "text": "Concave mirror" },
+              { "id": "C", "text": "Convex mirror" },
+              { "id": "D", "text": "Cylindrical mirror" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["The driver needs to see a wide area behind the car."],
+            "explanation": "A convex mirror always forms an upright, smaller image and gives a wider field of view.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "PHYS-H-001",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "energy.work_energy",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A 4 kg block accelerates from rest to 10 m/s on a frictionless track. How much net work (in joules) was done on it?",
+            "answer": { "value": 200, "tolerance": 0, "unit": "J" },
+            "hints": [
+              "Net work equals the change in kinetic energy.",
+              "KE = ½mv²; the starting KE is 0."
+            ],
+            "explanation": "W = ½ × 4 × 10² = 200 J.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "PHYS-H-002",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 8,
+            "topic": "circuits.parallel",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "Three 6 Ω resistors are connected in parallel. What is their equivalent resistance (in ohms)?",
+            "answer": { "value": 2, "tolerance": 0, "unit": "Ω" },
+            "hints": [
+              "In parallel, the reciprocals add: 1/R = 1/R₁ + 1/R₂ + 1/R₃.",
+              "1/R = 1/6 + 1/6 + 1/6."
+            ],
+            "explanation": "1/R = 3/6 = 1/2, so R = 2 Ω. Parallel resistance is always smaller than the smallest single resistor.",
+            "needs": ["paper"],
+            "trap": "Adding them like series resistors (18 Ω)."
+          },
+          {
+            "id": "PHYS-H-003",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 1,
+            "topic": "kinematics.suvat",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "A car starts from rest and reaches 20 m/s in 5 s with uniform acceleration. How far (in metres) does it travel in that time?",
+            "answer": { "value": 50, "tolerance": 0, "unit": "m" },
+            "hints": [
+              "Find the acceleration first: a = (v − u)/t.",
+              "Then use s = ut + ½at² with u = 0.",
+              "Shortcut: distance = average speed × time."
+            ],
+            "explanation": "a = 20/5 = 4 m/s². s = ½ × 4 × 5² = 50 m. (Average speed 10 m/s × 5 s = 50 m.)",
+            "needs": ["paper"]
+          },
+          {
+            "id": "PHYS-H-004",
+            "kingdom": "phys",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "waves.speed",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A sound wave has frequency 50 Hz and wavelength 6.8 m. What is its speed in m/s?",
+            "answer": { "value": 340, "tolerance": 0, "unit": "m/s" },
+            "hints": ["Wave speed = frequency × wavelength."],
+            "explanation": "v = 50 × 6.8 = 340 m/s.",
+            "needs": ["paper"]
+          }
+        ],
+        "hell": [
+          {
+            "id": "PHYS-HL-001",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 9,
+            "topic": "circuits.power",
+            "tier": 7,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "Resistors of 6 Ω and 12 Ω are connected in parallel across a 12 V battery. What total power (in watts) is dissipated?",
+            "answer": { "value": 36, "tolerance": 0, "unit": "W" },
+            "hints": [
+              "Find the equivalent resistance of the parallel pair.",
+              "R = (6 × 12)/(6 + 12) = 4 Ω.",
+              "Use P = V²/R."
+            ],
+            "explanation": "R = 4 Ω, so P = 144/4 = 36 W. (Check: 12²/6 + 12²/12 = 24 + 12 = 36 W.)",
+            "needs": ["paper"]
+          },
+          {
+            "id": "PHYS-HL-002",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "kinematics.projectile",
+            "tier": 7,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A projectile is launched at 40 m/s at 30° above the horizontal (g = 10 m/s², no air resistance). What is its maximum height in metres?",
+            "answer": { "value": 20, "tolerance": 0, "unit": "m" },
+            "hints": [
+              "Only the vertical component matters for height: u_y = u sin 30°.",
+              "At maximum height the vertical velocity is 0, so H = u_y² / 2g."
+            ],
+            "explanation": "u_y = 40 × ½ = 20 m/s. H = 20² / (2 × 10) = 20 m.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "PHYS-HL-003",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "gravitation.weightlessness",
+            "tier": 7,
+            "format": "ASSERTION_REASON",
+            "difficulty": "confusing",
+            "prompt": "Read both statements and choose the correct option.",
+            "statements": [
+              { "id": "I", "text": "An astronaut inside a spacecraft orbiting Earth feels weightless." },
+              { "id": "II", "text": "The gravitational force on the astronaut in orbit is zero." }
+            ],
+            "options": [
+              { "id": "A", "text": "Both statements are true, and Statement II correctly explains Statement I" },
+              { "id": "B", "text": "Both statements are true, but Statement II does not explain Statement I" },
+              { "id": "C", "text": "Statement I is true, but Statement II is false" },
+              { "id": "D", "text": "Statement I is false, but Statement II is true" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Gravity at a height of a few hundred km is still about 90% of its surface value.",
+              "Weightlessness happens because the astronaut and the spacecraft fall freely together."
+            ],
+            "explanation": "Statement I is true: the astronaut feels weightless because astronaut and craft are in free fall together. Statement II is false: gravity is what keeps them in orbit.",
+            "needs": []
+          },
+          {
+            "id": "PHYS-HL-004",
+            "kingdom": "phys",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "momentum.inelastic",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "moderate",
+            "prompt": "A 2 kg body moving at 3 m/s collides with a 1 kg body at rest, and they stick together. What is their common speed (in m/s)?",
+            "answer": { "value": 2, "tolerance": 0, "unit": "m/s" },
+            "hints": [
+              "Momentum is conserved in every collision.",
+              "Total mass after the collision is 3 kg."
+            ],
+            "explanation": "2 × 3 = (2 + 1) × v, so v = 2 m/s.",
+            "needs": ["paper"]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "PHYS-NM-001",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 2,
+            "topic": "rotation.rolling",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "A uniform solid sphere rolls without slipping from rest down an incline through a vertical height of 7 m (g = 10 m/s²). Find its speed at the bottom (in m/s).",
+            "answer": { "value": 10, "tolerance": 0, "unit": "m/s" },
+            "hints": [
+              "Use energy conservation, but include rotational kinetic energy.",
+              "For a solid sphere, I = (2/5)mr².",
+              "Rolling without slipping means ω = v/r.",
+              "So mgh = ½mv² + ½(2/5 mr²)(v/r)² = (7/10)mv²."
+            ],
+            "explanation": "v² = 10gh/7 = 10 × 10 × 7 / 7 = 100, so v = 10 m/s.",
+            "needs": ["paper"],
+            "trap": "Using v = √(2gh) and ignoring rotation."
+          },
+          {
+            "id": "PHYS-NM-002",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 2,
+            "topic": "rotation.rod_pivot",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "A uniform rod 0.3 m long is pivoted at one end and released from rest in a horizontal position. Find its angular speed (in rad/s) when it becomes vertical (g = 10 m/s²).",
+            "answer": { "value": 10, "tolerance": 0, "unit": "rad/s" },
+            "hints": [
+              "Energy lost by the centre of mass becomes rotational kinetic energy.",
+              "The centre of mass falls by L/2.",
+              "Moment of inertia about one end: I = mL²/3."
+            ],
+            "explanation": "mg(L/2) = ½(mL²/3)ω², so ω² = 3g/L = 30/0.3 = 100 and ω = 10 rad/s.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "PHYS-NM-003",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 6,
+            "topic": "capacitors.energy_loss",
+            "tier": 9,
+            "format": "DECIMAL2",
+            "difficulty": "hard",
+            "prompt": "A 2 µF capacitor charged to 100 V is connected to an identical uncharged 2 µF capacitor. How much energy (in mJ) is lost as heat and radiation?",
+            "answer": { "value": 5.0, "tolerance": 0.01, "unit": "mJ" },
+            "hints": [
+              "Find the initial energy with U = ½CV².",
+              "Charge is conserved: the total charge spreads equally over both capacitors.",
+              "The common voltage becomes 50 V.",
+              "Final energy = 2 × ½ × C × 50²."
+            ],
+            "explanation": "Initial U = ½ × 2×10⁻⁶ × 100² = 10 mJ. Final U = 2 × ½ × 2×10⁻⁶ × 50² = 5 mJ. Energy lost = 5.00 mJ.",
+            "needs": ["paper"],
+            "trap": "Assuming energy is conserved like charge."
+          },
+          {
+            "id": "PHYS-NM-004",
+            "kingdom": "phys",
+            "stage": "nightmare",
+            "chapter": 5,
+            "topic": "shm.properties",
+            "tier": 8,
+            "format": "MULTI",
+            "difficulty": "hard",
+            "prompt": "A particle performs simple harmonic motion x = A sin ωt. Which statements are correct? (Select ALL that apply.)",
+            "options": [
+              { "id": "A", "text": "Its speed is maximum at the mean position" },
+              { "id": "B", "text": "Its acceleration has maximum magnitude at the extreme positions" },
+              { "id": "C", "text": "Its total mechanical energy is proportional to A²" },
+              { "id": "D", "text": "Its time period depends on the amplitude A" }
+            ],
+            "answer": { "correct": ["A", "B", "C"] },
+            "hints": [
+              "At the mean position all the energy is kinetic.",
+              "Acceleration in SHM is a = −ω²x.",
+              "Total energy E = ½mω²A²."
+            ],
+            "explanation": "A ✓ (all energy is kinetic at x = 0). B ✓ (|a| = ω²|x| is largest at x = ±A). C ✓ (E = ½mω²A²). D ✗: T = 2π/ω does not depend on amplitude.",
+            "needs": [],
+            "trap": "Thinking a bigger swing takes longer (true only for large-angle pendulums, not ideal SHM)."
+          }
+        ]
+      }
+    },
+    "chem": {
+      "name": "Alchemical Reactor (Chemistry)",
+      "prepNotice": {
+        "default": "Keep a notebook, a pen and a basic calculator ready. Atomic masses are given in each question when needed.",
+        "nightmare": "JEE Advanced conditions: notebook and pen only, no calculator. Draw structures and electron arrangements on paper."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "CHEM-E-001",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "atom.atomic_number",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which particle decides the atomic number and identity of an element?",
+            "options": [
+              { "id": "A", "text": "Neutron" },
+              { "id": "B", "text": "Proton" },
+              { "id": "C", "text": "Electron" },
+              { "id": "D", "text": "Positron" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "The number of protons in the nucleus is the atomic number (Z) and decides which element it is.",
+            "needs": []
+          },
+          {
+            "id": "CHEM-E-002",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "formulae.common",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the chemical formula of common table salt?",
+            "options": [
+              { "id": "A", "text": "NaCl" },
+              { "id": "B", "text": "KCl" },
+              { "id": "C", "text": "NaHCO₃" },
+              { "id": "D", "text": "CaCO₃" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [],
+            "explanation": "Table salt is sodium chloride, NaCl. NaHCO₃ is baking soda and CaCO₃ is limestone.",
+            "needs": []
+          },
+          {
+            "id": "CHEM-E-003",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 6,
+            "topic": "acids_bases.ph",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "What is the pH of pure water at 25 °C?",
+            "options": [
+              { "id": "A", "text": "0" },
+              { "id": "B", "text": "5" },
+              { "id": "C", "text": "7" },
+              { "id": "D", "text": "14" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["Pure water is neither acidic nor basic."],
+            "explanation": "Pure water is neutral, and neutral pH at 25 °C is 7.",
+            "needs": []
+          },
+          {
+            "id": "CHEM-E-004",
+            "kingdom": "chem",
+            "stage": "easy",
+            "chapter": 5,
+            "topic": "mole.molar_mass",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Find the molar mass of water, H₂O, in g/mol. (H = 1, O = 16)",
+            "answer": { "value": 18, "tolerance": 0, "unit": "g/mol" },
+            "hints": ["Add up the masses of every atom in the formula."],
+            "explanation": "2 × 1 + 16 = 18 g/mol.",
+            "needs": ["paper"]
+          }
+        ],
+        "hard": [
+          {
+            "id": "CHEM-H-001",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "stoichiometry.mass",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "In 2H₂ + O₂ → 2H₂O, how many grams of water (18 g/mol) form when 8 g of H₂ (2 g/mol) reacts with excess oxygen?",
+            "answer": { "value": 72, "tolerance": 0, "unit": "g" },
+            "hints": [
+              "Convert grams of H₂ to moles first.",
+              "8 g ÷ 2 g/mol = 4 mol H₂.",
+              "From the equation, 2 mol H₂ gives 2 mol H₂O."
+            ],
+            "explanation": "4 mol H₂ → 4 mol H₂O → 4 × 18 = 72 g.",
+            "needs": ["paper", "calculator"]
+          },
+          {
+            "id": "CHEM-H-002",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "mole.moles_from_mass",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "How many moles are present in 44 g of carbon dioxide (C = 12, O = 16)?",
+            "answer": { "value": 1, "tolerance": 0, "unit": "mol" },
+            "hints": ["Find the molar mass of CO₂ first."],
+            "explanation": "Molar mass = 12 + 2 × 16 = 44 g/mol. Moles = 44 ÷ 44 = 1 mol.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CHEM-H-003",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "periodic.noble_gases",
+            "tier": 3,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which of these is a noble gas?",
+            "options": [
+              { "id": "A", "text": "Nitrogen" },
+              { "id": "B", "text": "Argon" },
+              { "id": "C", "text": "Chlorine" },
+              { "id": "D", "text": "Oxygen" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "Argon is in Group 18 (the noble gases). The others are reactive non-metals.",
+            "needs": []
+          },
+          {
+            "id": "CHEM-H-004",
+            "kingdom": "chem",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "equations.balancing",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "Balance with the smallest whole numbers: __Al + __O₂ → __Al₂O₃. What is the coefficient of O₂?",
+            "answer": { "value": 3, "tolerance": 0, "unit": "" },
+            "hints": [
+              "Balance oxygen first: O₂ has 2 atoms and Al₂O₃ has 3.",
+              "The LCM of 2 and 3 is 6, so aim for 6 oxygen atoms on each side.",
+              "That needs 2 Al₂O₃, which means 4 Al."
+            ],
+            "explanation": "4Al + 3O₂ → 2Al₂O₃. Coefficient of O₂ = 3.",
+            "needs": ["paper"]
+          }
+        ],
+        "hell": [
+          {
+            "id": "CHEM-HL-001",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "solutions.molarity",
+            "tier": 6,
+            "format": "DECIMAL2",
+            "difficulty": "moderate",
+            "prompt": "11.7 g of NaCl (molar mass 58.5 g/mol) is dissolved in water to make 500 mL of solution. What is its molarity (mol/L)?",
+            "answer": { "value": 0.4, "tolerance": 0.01, "unit": "M" },
+            "hints": [
+              "Molarity = moles of solute ÷ litres of solution.",
+              "Convert 500 mL to litres."
+            ],
+            "explanation": "Moles = 11.7 ÷ 58.5 = 0.2 mol. Volume = 0.5 L. M = 0.2 ÷ 0.5 = 0.40 M.",
+            "needs": ["paper", "calculator"]
+          },
+          {
+            "id": "CHEM-HL-002",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "kinetics.first_order",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "moderate",
+            "prompt": "A first-order reaction has a half-life of 10 minutes. How long (in minutes) does it take to reach 75% completion?",
+            "answer": { "value": 20, "tolerance": 0, "unit": "min" },
+            "hints": [
+              "75% complete means 25% of the reactant is left.",
+              "How many halvings take you from 100% to 25%?"
+            ],
+            "explanation": "100% → 50% → 25% is 2 half-lives = 2 × 10 = 20 min.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CHEM-HL-003",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 5,
+            "topic": "equilibrium.buffer",
+            "tier": 7,
+            "format": "DECIMAL2",
+            "difficulty": "confusing",
+            "prompt": "A buffer contains 0.20 M acetic acid (pKa = 4.76) and 0.20 M sodium acetate. What is its pH?",
+            "answer": { "value": 4.76, "tolerance": 0.01, "unit": "" },
+            "hints": [
+              "Use the Henderson–Hasselbalch equation: pH = pKa + log([A⁻]/[HA]).",
+              "What is log(1)?"
+            ],
+            "explanation": "[A⁻]/[HA] = 0.20/0.20 = 1 and log 1 = 0, so pH = pKa = 4.76.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CHEM-HL-004",
+            "kingdom": "chem",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "bonding.hybridisation",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "What is the hybridisation of the carbon atom in CO₂?",
+            "options": [
+              { "id": "A", "text": "sp" },
+              { "id": "B", "text": "sp²" },
+              { "id": "C", "text": "sp³" },
+              { "id": "D", "text": "sp³d" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "Count the regions of electron density (σ bonds + lone pairs) around carbon.",
+              "Carbon forms two double bonds and has no lone pairs, so there are 2 regions."
+            ],
+            "explanation": "Two σ-bond regions → sp hybridisation → linear molecule (180°).",
+            "needs": [],
+            "trap": "Counting all 4 bonds and choosing sp³; π bonds do not count toward hybridisation."
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CHEM-NM-001",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "coordination.cft",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many unpaired electrons are present in the complex ion [CoF₆]³⁻?",
+            "answer": { "value": 4, "tolerance": 0, "unit": "electrons" },
+            "hints": [
+              "Find the oxidation state of Co: x + 6(−1) = −3.",
+              "Co³⁺ has a 3d⁶ configuration.",
+              "F⁻ is a weak-field ligand, so the complex is high-spin.",
+              "Fill t₂g and e_g one electron at a time before pairing."
+            ],
+            "explanation": "Co³⁺ = d⁶, high-spin: t₂g⁴ e_g² → 4 unpaired electrons (μ = √24 ≈ 4.90 BM).",
+            "needs": ["paper"],
+            "trap": "Treating it as low-spin (0 unpaired), which is true for [Co(NH₃)₆]³⁺, not the fluoride complex."
+          },
+          {
+            "id": "CHEM-NM-002",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "stereochemistry.meso",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "How many stereoisomers exist for 2,3-dibromobutane?",
+            "answer": { "value": 3, "tolerance": 0, "unit": "stereoisomers" },
+            "hints": [
+              "Count the stereocentres; the maximum is 2ⁿ.",
+              "C2 and C3 are both stereocentres, so the maximum is 4.",
+              "Check whether one of the forms has an internal mirror plane.",
+              "The (2R,3S) form is identical to (2S,3R): it is meso."
+            ],
+            "explanation": "The (R,R)/(S,S) enantiomer pair + 1 meso compound = 3 stereoisomers.",
+            "needs": ["paper"],
+            "trap": "Answering 4 by blindly using 2ⁿ."
+          },
+          {
+            "id": "CHEM-NM-003",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 3,
+            "topic": "vsepr.shapes",
+            "tier": 8,
+            "format": "MATRIX_MATCH",
+            "difficulty": "hard",
+            "prompt": "Match each molecule in List-I with its shape in List-II and choose the correct code.",
+            "list1": [
+              { "id": "P", "text": "SF₆" },
+              { "id": "Q", "text": "NH₃" },
+              { "id": "R", "text": "BF₃" },
+              { "id": "S", "text": "XeF₄" }
+            ],
+            "list2": [
+              { "id": "1", "text": "Trigonal planar" },
+              { "id": "2", "text": "Octahedral" },
+              { "id": "3", "text": "Square planar" },
+              { "id": "4", "text": "Trigonal pyramidal" }
+            ],
+            "options": [
+              { "id": "A", "text": "P-2, Q-4, R-1, S-3" },
+              { "id": "B", "text": "P-2, Q-1, R-4, S-3" },
+              { "id": "C", "text": "P-3, Q-4, R-1, S-2" },
+              { "id": "D", "text": "P-2, Q-4, R-3, S-1" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "Count bond pairs and lone pairs on the central atom.",
+              "NH₃ has 3 bond pairs and 1 lone pair, while BF₃ has 3 bond pairs and 0 lone pairs.",
+              "XeF₄ has 4 bond pairs and 2 lone pairs, placed opposite each other."
+            ],
+            "explanation": "SF₆: 6 bp → octahedral. NH₃: 3 bp + 1 lp → trigonal pyramidal. BF₃: 3 bp → trigonal planar. XeF₄: 4 bp + 2 lp → square planar.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CHEM-NM-004",
+            "kingdom": "chem",
+            "stage": "nightmare",
+            "chapter": 6,
+            "topic": "redox.permanganate",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "In acidic medium, how many moles of Fe²⁺ are oxidised to Fe³⁺ by 1 mole of MnO₄⁻?",
+            "answer": { "value": 5, "tolerance": 0, "unit": "mol" },
+            "hints": [
+              "Find the change in Mn's oxidation state: +7 in MnO₄⁻ to +2 in Mn²⁺.",
+              "Each Fe²⁺ → Fe³⁺ loses exactly one electron.",
+              "Electrons gained must equal electrons lost."
+            ],
+            "explanation": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Mn gains 5 e⁻, so 5 mol Fe²⁺ react.",
+            "needs": ["paper"]
+          }
+        ]
+      }
+    },
+    "bio": {
+      "name": "Bio-Nexus (Biology)",
+      "prepNotice": {
+        "default": "Keep a notebook handy for Punnett squares and diagrams. No calculator needed.",
+        "nightmare": "Keep a notebook ready for genetics crosses and pathways. A basic calculator is allowed only for population-genetics questions."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "BIO-E-001",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "cell.organelles",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which organelle modifies, sorts and packages proteins for secretion?",
+            "options": [
+              { "id": "A", "text": "Ribosome" },
+              { "id": "B", "text": "Golgi apparatus" },
+              { "id": "C", "text": "Lysosome" },
+              { "id": "D", "text": "Smooth ER" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "The Golgi apparatus is the cell's packaging and shipping centre.",
+            "needs": []
+          },
+          {
+            "id": "BIO-E-002",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "cell.mitochondria",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which organelle is called the 'powerhouse of the cell'?",
+            "options": [
+              { "id": "A", "text": "Nucleus" },
+              { "id": "B", "text": "Mitochondrion" },
+              { "id": "C", "text": "Chloroplast" },
+              { "id": "D", "text": "Vacuole" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "Mitochondria release energy (ATP) from food through cellular respiration.",
+            "needs": []
+          },
+          {
+            "id": "BIO-E-003",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "plants.photosynthesis",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which gas do plants take in from the air for photosynthesis?",
+            "options": [
+              { "id": "A", "text": "Oxygen" },
+              { "id": "B", "text": "Nitrogen" },
+              { "id": "C", "text": "Carbon dioxide" },
+              { "id": "D", "text": "Hydrogen" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [],
+            "explanation": "Plants use carbon dioxide and water, with sunlight, to make glucose and release oxygen.",
+            "needs": []
+          },
+          {
+            "id": "BIO-E-004",
+            "kingdom": "bio",
+            "stage": "easy",
+            "chapter": 3,
+            "topic": "human.organs",
+            "tier": 2,
+            "format": "MATCH",
+            "difficulty": "moderate",
+            "prompt": "Match each organ with its main job.",
+            "left": [
+              { "id": "L1", "text": "Heart" },
+              { "id": "L2", "text": "Lungs" },
+              { "id": "L3", "text": "Kidneys" },
+              { "id": "L4", "text": "Stomach" }
+            ],
+            "right": [
+              { "id": "R1", "text": "Filter waste from the blood" },
+              { "id": "R2", "text": "Pump blood around the body" },
+              { "id": "R3", "text": "Break down food with acid and enzymes" },
+              { "id": "R4", "text": "Exchange oxygen and carbon dioxide" }
+            ],
+            "answer": { "pairs": { "L1": "R2", "L2": "R4", "L3": "R1", "L4": "R3" } },
+            "hints": ["Think about which organ makes urine."],
+            "explanation": "Heart → pumps blood; Lungs → gas exchange; Kidneys → filter blood and make urine; Stomach → digests food.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "BIO-H-001",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "molecular.transcription",
+            "tier": 5,
+            "format": "TEXT",
+            "difficulty": "confusing",
+            "prompt": "The DNA template strand reads 3′-TACGGA-5′. Write the mRNA strand made from it (5′ to 3′, letters only).",
+            "answer": {
+              "accepted": ["AUGCCU", "5'-AUGCCU-3'", "5′-AUGCCU-3′"],
+              "display": "AUGCCU"
+            },
+            "hints": [
+              "mRNA is complementary to the template strand.",
+              "RNA uses U (uracil) instead of T.",
+              "Pair: T→A, A→U, C→G, G→C."
+            ],
+            "explanation": "3′-TACGGA-5′ pairs to 5′-AUGCCU-3′ (which also begins with the start codon AUG).",
+            "needs": [],
+            "trap": "Writing T instead of U."
+          },
+          {
+            "id": "BIO-H-002",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "genetics.chromosomes",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "How many chromosomes are present in a normal human egg or sperm cell?",
+            "options": [
+              { "id": "A", "text": "23" },
+              { "id": "B", "text": "46" },
+              { "id": "C", "text": "22" },
+              { "id": "D", "text": "44" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": ["Gametes are haploid: they carry half the body-cell number."],
+            "explanation": "Body cells have 46 chromosomes (diploid); gametes have 23 (haploid).",
+            "needs": []
+          },
+          {
+            "id": "BIO-H-003",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "genetics.monohybrid",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Two heterozygous tall pea plants (Tt × Tt) are crossed. What is the expected phenotypic ratio of tall to dwarf offspring?",
+            "options": [
+              { "id": "A", "text": "1 : 1" },
+              { "id": "B", "text": "1 : 2 : 1" },
+              { "id": "C", "text": "3 : 1" },
+              { "id": "D", "text": "9 : 3 : 3 : 1" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Draw a 2 × 2 Punnett square.",
+              "The genotypes come out as TT : Tt : tt = 1 : 2 : 1.",
+              "TT and Tt both look tall."
+            ],
+            "explanation": "1 TT + 2 Tt are tall and 1 tt is dwarf, so tall : dwarf = 3 : 1.",
+            "needs": ["paper"],
+            "trap": "Choosing 1 : 2 : 1, which is the GENOTYPE ratio."
+          },
+          {
+            "id": "BIO-H-004",
+            "kingdom": "bio",
+            "stage": "hard",
+            "chapter": 1,
+            "topic": "cell.mitosis",
+            "tier": 4,
+            "format": "ORDER",
+            "difficulty": "moderate",
+            "prompt": "Arrange the stages of mitosis in the correct order.",
+            "items": [
+              { "id": "a", "text": "Anaphase" },
+              { "id": "b", "text": "Prophase" },
+              { "id": "c", "text": "Telophase" },
+              { "id": "d", "text": "Metaphase" }
+            ],
+            "answer": { "sequence": ["b", "d", "a", "c"] },
+            "hints": ["Remember PMAT."],
+            "explanation": "Prophase → Metaphase → Anaphase → Telophase (PMAT).",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "BIO-HL-001",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "genetics.dihybrid",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "In the cross TtPp × TtPp, what fraction of the offspring are homozygous recessive for BOTH traits (ttpp)?",
+            "options": [
+              { "id": "A", "text": "1/4" },
+              { "id": "B", "text": "3/16" },
+              { "id": "C", "text": "1/16" },
+              { "id": "D", "text": "9/16" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Treat each gene separately (independent assortment).",
+              "P(tt) = 1/4 and P(pp) = 1/4; multiply them."
+            ],
+            "explanation": "(1/4) × (1/4) = 1/16.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "BIO-HL-002",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "molecular.chargaff",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "A double-stranded DNA sample contains 20% adenine. What percentage of it is cytosine?",
+            "answer": { "value": 30, "tolerance": 0, "unit": "%" },
+            "hints": ["Chargaff's rule: A = T and G = C."],
+            "explanation": "A = T = 20%, so G + C = 60% and C = 30%.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "BIO-HL-003",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "plants.light_reactions",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Where do the light-dependent reactions of photosynthesis take place?",
+            "options": [
+              { "id": "A", "text": "Stroma" },
+              { "id": "B", "text": "Thylakoid membranes" },
+              { "id": "C", "text": "Outer chloroplast membrane" },
+              { "id": "D", "text": "Cytoplasm" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Light-dependent reactions need chlorophyll and the electron transport chain.",
+              "The Calvin cycle (dark reactions) is the one that happens in the stroma."
+            ],
+            "explanation": "Light reactions happen on the thylakoid membranes, where photosystems I and II sit.",
+            "needs": [],
+            "trap": "Choosing stroma, the site of the Calvin cycle."
+          },
+          {
+            "id": "BIO-HL-004",
+            "kingdom": "bio",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "human.circulation",
+            "tier": 7,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "Consider the following statements:",
+            "statements": [
+              { "id": "1", "text": "Mature red blood cells of mammals do not have a nucleus." },
+              { "id": "2", "text": "Arteries always carry oxygenated blood." }
+            ],
+            "options": [
+              { "id": "A", "text": "1 only" },
+              { "id": "B", "text": "2 only" },
+              { "id": "C", "text": "Both 1 and 2" },
+              { "id": "D", "text": "Neither 1 nor 2" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "Think about the blood vessel that goes from the heart to the lungs.",
+              "The pulmonary artery carries blood that still needs oxygen."
+            ],
+            "explanation": "Statement 1 is correct. Statement 2 is wrong: the pulmonary artery carries deoxygenated blood to the lungs.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "BIO-NM-001",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "population.hardy_weinberg",
+            "tier": 9,
+            "format": "NUMERIC",
+            "difficulty": "hard",
+            "prompt": "In a population in Hardy–Weinberg equilibrium, 9% of individuals show a recessive trait (q² = 0.09). What percentage are heterozygous carriers?",
+            "answer": { "value": 42, "tolerance": 0, "unit": "%" },
+            "hints": [
+              "Find q from q² = 0.09.",
+              "Then p = 1 − q.",
+              "Carriers = 2pq."
+            ],
+            "explanation": "q = 0.3, p = 0.7, so 2pq = 2 × 0.7 × 0.3 = 0.42 = 42%.",
+            "needs": ["paper", "calculator"]
+          },
+          {
+            "id": "BIO-NM-002",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 3,
+            "topic": "genetics.linkage_mapping",
+            "tier": 8,
+            "format": "NUMERIC",
+            "difficulty": "hard",
+            "prompt": "Genes A and B are 10 map units apart. An AB/ab individual is test-crossed with ab/ab. What percentage of offspring are Ab/ab?",
+            "answer": { "value": 5, "tolerance": 0, "unit": "%" },
+            "hints": [
+              "1 map unit = 1% recombination.",
+              "The recombinant classes are Ab and aB.",
+              "Recombinants are split equally between the two classes."
+            ],
+            "explanation": "10% recombinants ÷ 2 = 5% Ab/ab.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "BIO-NM-003",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "molecular.mutations",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "A point mutation changes an mRNA codon from UAC (tyrosine) to UAG. What type of mutation is this?",
+            "options": [
+              { "id": "A", "text": "Silent" },
+              { "id": "B", "text": "Missense" },
+              { "id": "C", "text": "Nonsense" },
+              { "id": "D", "text": "Frameshift" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Check the genetic code: what does UAG code for?",
+              "UAG is one of the three stop codons (UAA, UAG, UGA)."
+            ],
+            "explanation": "UAG is a stop codon, so the protein is cut short: a nonsense mutation.",
+            "needs": []
+          },
+          {
+            "id": "BIO-NM-004",
+            "kingdom": "bio",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "gene_regulation.lac_operon",
+            "tier": 9,
+            "format": "MULTI",
+            "difficulty": "confusing",
+            "prompt": "Which statements about the lac operon of E. coli are correct? (Select ALL that apply.)",
+            "options": [
+              { "id": "A", "text": "It is induced by allolactose" },
+              { "id": "B", "text": "The repressor protein is coded by the lacI gene" },
+              { "id": "C", "text": "It is a repressible operon, like the trp operon" },
+              { "id": "D", "text": "lacZ codes for β-galactosidase" }
+            ],
+            "answer": { "correct": ["A", "B", "D"] },
+            "hints": [
+              "Ask: is the operon normally OFF and switched ON by lactose, or the reverse?",
+              "The lac operon is inducible; the trp operon is repressible."
+            ],
+            "explanation": "A ✓ allolactose is the inducer. B ✓ lacI makes the repressor. C ✗ lac is inducible, not repressible. D ✓ lacZ → β-galactosidase.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "eng": {
+      "name": "Lexicon Spire (English)",
+      "prepNotice": {
+        "default": "No calculator needed. Read every sentence carefully; a notebook helps for para-jumbles.",
+        "nightmare": "Read slowly and note key words such as 'yet', 'despite' and 'because'. They decide the answer."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "ENG-E-001",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "grammar.agreement",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Choose the correct verb: 'Each of the explorers ___ carrying a compass.'",
+            "options": [
+              { "id": "A", "text": "are" },
+              { "id": "B", "text": "were" },
+              { "id": "C", "text": "is" },
+              { "id": "D", "text": "have been" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["The subject is 'Each', not 'explorers'."],
+            "explanation": "'Each' is singular, so it takes the singular verb 'is'.",
+            "needs": []
+          },
+          {
+            "id": "ENG-E-002",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "nouns.plurals",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the plural of 'child'?",
+            "options": [
+              { "id": "A", "text": "childs" },
+              { "id": "B", "text": "childes" },
+              { "id": "C", "text": "children" },
+              { "id": "D", "text": "childrens" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [],
+            "explanation": "'Child' has an irregular plural: 'children'.",
+            "needs": []
+          },
+          {
+            "id": "ENG-E-003",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "tenses.simple_present",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Choose the correct word: 'She ___ to school every day.'",
+            "options": [
+              { "id": "A", "text": "go" },
+              { "id": "B", "text": "goes" },
+              { "id": "C", "text": "going" },
+              { "id": "D", "text": "gone" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "Habits use the simple present; with he/she/it we add -s or -es: 'goes'.",
+            "needs": []
+          },
+          {
+            "id": "ENG-E-004",
+            "kingdom": "eng",
+            "stage": "easy",
+            "chapter": 5,
+            "topic": "vocabulary.synonyms",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which word is closest in meaning to 'rapid'?",
+            "options": [
+              { "id": "A", "text": "slow" },
+              { "id": "B", "text": "quick" },
+              { "id": "C", "text": "heavy" },
+              { "id": "D", "text": "quiet" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "'Rapid' means fast, so its synonym is 'quick'.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "ENG-H-001",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "grammar.neither_nor",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Find the incorrect word: 'Neither the chief engineers nor the lead architect were aware of the flaw.'",
+            "options": [
+              { "id": "A", "text": "Neither" },
+              { "id": "B", "text": "nor" },
+              { "id": "C", "text": "were" },
+              { "id": "D", "text": "aware" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "With 'neither … nor', the verb agrees with the subject nearest to it.",
+              "The nearest subject is 'the lead architect', which is singular."
+            ],
+            "explanation": "The verb must agree with 'the lead architect', so 'were' should be 'was'.",
+            "needs": []
+          },
+          {
+            "id": "ENG-H-002",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "vocabulary.antonyms",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which word is the opposite of 'benevolent'?",
+            "options": [
+              { "id": "A", "text": "kind" },
+              { "id": "B", "text": "generous" },
+              { "id": "C", "text": "malevolent" },
+              { "id": "D", "text": "friendly" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["'Bene-' means good; look for a prefix meaning bad."],
+            "explanation": "'Benevolent' means well-meaning; 'malevolent' means wishing harm.",
+            "needs": []
+          },
+          {
+            "id": "ENG-H-003",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "voice.passive",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Change into the passive voice: 'The chef cooked the meal.'",
+            "options": [
+              { "id": "A", "text": "The meal is cooked by the chef." },
+              { "id": "B", "text": "The meal was cooked by the chef." },
+              { "id": "C", "text": "The meal has been cooked by the chef." },
+              { "id": "D", "text": "The chef was cooked by the meal." }
+            ],
+            "answer": { "correct": "B" },
+            "hints": ["Keep the same tense: 'cooked' is simple past."],
+            "explanation": "Simple past passive = was/were + past participle: 'The meal was cooked by the chef.'",
+            "needs": []
+          },
+          {
+            "id": "ENG-H-004",
+            "kingdom": "eng",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "idioms.meaning",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "What does the idiom 'to bite the bullet' mean?",
+            "options": [
+              { "id": "A", "text": "To speak angrily" },
+              { "id": "B", "text": "To face something unpleasant with courage" },
+              { "id": "C", "text": "To eat very quickly" },
+              { "id": "D", "text": "To avoid a difficult task" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Imagine someone enduring pain without complaining.",
+              "It is about accepting something hard that cannot be avoided."
+            ],
+            "explanation": "'Bite the bullet' means to force yourself to do something unpleasant but necessary.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "ENG-HL-001",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "modifiers.dangling",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which sentence avoids a dangling modifier?",
+            "options": [
+              { "id": "A", "text": "Running down the corridor, the alarm blared loudly." },
+              { "id": "B", "text": "Running down the corridor, Maya heard the alarm blare loudly." }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Ask: who is doing the 'running'?",
+              "The person doing the action must come right after the comma."
+            ],
+            "explanation": "In B, 'Running down the corridor' correctly describes Maya. In A, it wrongly suggests the alarm was running.",
+            "needs": []
+          },
+          {
+            "id": "ENG-HL-002",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "text_completion.single",
+            "tier": 7,
+            "format": "TEXT_COMPLETION",
+            "difficulty": "confusing",
+            "prompt": "Despite the reviewer's (i) ___ praise, the novel sold poorly; few readers trusted such effusive acclaim.",
+            "blanks": [
+              { "id": "b1", "options": ["lavish", "tepid", "grudging", "sparse"] }
+            ],
+            "answer": { "correct": { "b1": "lavish" } },
+            "hints": [
+              "'Effusive' means overflowing and excessive.",
+              "The blank must agree with 'effusive acclaim'."
+            ],
+            "explanation": "Only 'lavish' (very generous) matches 'effusive acclaim'. 'Tepid', 'grudging' and 'sparse' all suggest weak praise.",
+            "needs": []
+          },
+          {
+            "id": "ENG-HL-003",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 4,
+            "topic": "parajumbles.logic",
+            "tier": 7,
+            "format": "ORDER",
+            "difficulty": "hard",
+            "prompt": "Arrange the sentences to form a logical paragraph.",
+            "items": [
+              { "id": "P", "text": "Yet within a decade, cheap sensors had made such monitoring routine." },
+              { "id": "Q", "text": "Early weather stations were expensive and widely scattered." },
+              { "id": "R", "text": "As a result, forecasts for remote regions were often little more than guesses." },
+              { "id": "S", "text": "Today, even small villages can receive reliable local forecasts." }
+            ],
+            "answer": { "sequence": ["Q", "R", "P", "S"] },
+            "hints": [
+              "Find the opening sentence: it introduces the topic without referring back.",
+              "'As a result' must follow a cause.",
+              "'Yet' signals a change from the earlier problem.",
+              "'Today' naturally comes last."
+            ],
+            "explanation": "Q (problem) → R (its result) → P ('Yet' – the change) → S (today's outcome).",
+            "needs": []
+          },
+          {
+            "id": "ENG-HL-004",
+            "kingdom": "eng",
+            "stage": "hell",
+            "chapter": 2,
+            "topic": "spelling.commonly_misspelt",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which spelling is correct?",
+            "options": [
+              { "id": "A", "text": "Acommodate" },
+              { "id": "B", "text": "Accomodate" },
+              { "id": "C", "text": "Accommodate" },
+              { "id": "D", "text": "Acomodate" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["It has double 'c' AND double 'm'."],
+            "explanation": "'Accommodate' has two c's and two m's.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "ENG-NM-001",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "vocabulary.context",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "hard",
+            "prompt": "Choose the best word: 'Rather than offering a clear policy, the minister's ___ remarks only deepened the committee's confusion.'",
+            "options": [
+              { "id": "A", "text": "lucid" },
+              { "id": "B", "text": "equivocal" },
+              { "id": "C", "text": "trenchant" },
+              { "id": "D", "text": "candid" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "The remarks caused confusion, so they were NOT clear.",
+              "'Lucid' and 'candid' both mean clear or frank.",
+              "'Trenchant' means sharp and incisive."
+            ],
+            "explanation": "'Equivocal' means deliberately vague or open to more than one meaning, which explains the confusion.",
+            "needs": []
+          },
+          {
+            "id": "ENG-NM-002",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "text_completion.double",
+            "tier": 9,
+            "format": "TEXT_COMPLETION",
+            "difficulty": "hard",
+            "prompt": "The scientist's early theories were dismissed as (i) ___, yet later evidence proved them remarkably (ii) ___.",
+            "blanks": [
+              { "id": "b1", "options": ["fanciful", "rigorous", "mundane"] },
+              { "id": "b2", "options": ["prescient", "obsolete", "derivative"] }
+            ],
+            "answer": { "correct": { "b1": "fanciful", "b2": "prescient" } },
+            "hints": [
+              "'Dismissed' tells you blank (i) is negative.",
+              "'Yet' signals a reversal, so blank (ii) is positive.",
+              "Look for a word meaning 'able to see the future'."
+            ],
+            "explanation": "(i) 'fanciful' = imaginative but unrealistic (why they were dismissed). (ii) 'prescient' = showing foresight (the reversal).",
+            "needs": []
+          },
+          {
+            "id": "ENG-NM-003",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "inference.implied",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "'The committee praised the proposal's ambition, then spent the next hour listing everything that would need to go right for the plan to work.' What does this most strongly suggest?",
+            "options": [
+              { "id": "A", "text": "The committee fully supported the plan" },
+              { "id": "B", "text": "The committee doubted the plan's feasibility" },
+              { "id": "C", "text": "The committee found the plan unambitious" },
+              { "id": "D", "text": "The committee had not read the proposal" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Notice what was praised: only the ambition, not the plan itself.",
+              "Listing every condition for success signals worry about risk."
+            ],
+            "explanation": "Praising only the ambition while listing many conditions for success implies doubt about whether it can work.",
+            "needs": []
+          },
+          {
+            "id": "ENG-NM-004",
+            "kingdom": "eng",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "vocabulary.advanced",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which word is closest in meaning to 'obsequious'?",
+            "options": [
+              { "id": "A", "text": "servile" },
+              { "id": "B", "text": "arrogant" },
+              { "id": "C", "text": "ambiguous" },
+              { "id": "D", "text": "generous" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "It describes someone who tries too hard to please people in power.",
+              "Think of a flatterer who always says 'Yes, sir!'"
+            ],
+            "explanation": "'Obsequious' means excessively eager to please or obey: servile.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "geo": {
+      "name": "Atlas Observatory (GK & Geography)",
+      "prepNotice": {
+        "default": "No calculator needed. Trust your knowledge; hints are there if you get stuck.",
+        "nightmare": "UPSC-style: read every statement carefully. One wrong word makes a statement false."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "GEO-E-001",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "earth.latitudes",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which imaginary line at 0° latitude divides the Earth into Northern and Southern Hemispheres?",
+            "options": [
+              { "id": "A", "text": "Prime Meridian" },
+              { "id": "B", "text": "Equator" },
+              { "id": "C", "text": "Tropic of Cancer" },
+              { "id": "D", "text": "International Date Line" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "The Equator is at 0° latitude. The Prime Meridian is 0° longitude.",
+            "needs": []
+          },
+          {
+            "id": "GEO-E-002",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "oceans.largest",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which is the largest ocean on Earth?",
+            "options": [
+              { "id": "A", "text": "Atlantic" },
+              { "id": "B", "text": "Indian" },
+              { "id": "C", "text": "Arctic" },
+              { "id": "D", "text": "Pacific" }
+            ],
+            "answer": { "correct": "D" },
+            "hints": [],
+            "explanation": "The Pacific Ocean is the largest and deepest ocean.",
+            "needs": []
+          },
+          {
+            "id": "GEO-E-003",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "capitals.asia",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the capital of Japan?",
+            "options": [
+              { "id": "A", "text": "Kyoto" },
+              { "id": "B", "text": "Osaka" },
+              { "id": "C", "text": "Tokyo" },
+              { "id": "D", "text": "Seoul" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [],
+            "explanation": "Tokyo is Japan's capital. Seoul is the capital of South Korea.",
+            "needs": []
+          },
+          {
+            "id": "GEO-E-004",
+            "kingdom": "geo",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "continents.count",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "How many continents are there on Earth (by the commonly taught model)?",
+            "answer": { "value": 7, "tolerance": 0, "unit": "continents" },
+            "hints": [],
+            "explanation": "Asia, Africa, North America, South America, Antarctica, Europe and Australia (Oceania) = 7.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "GEO-H-001",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "rivers.west_flowing",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which Indian river flows WEST through a rift valley between the Vindhya and Satpura ranges into the Arabian Sea?",
+            "options": [
+              { "id": "A", "text": "Godavari" },
+              { "id": "B", "text": "Mahanadi" },
+              { "id": "C", "text": "Narmada" },
+              { "id": "D", "text": "Krishna" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Most big peninsular rivers flow east into the Bay of Bengal.",
+              "Look for the river that flows the opposite way, into the Gulf of Khambhat."
+            ],
+            "explanation": "The Narmada flows west through a rift valley into the Arabian Sea. Godavari, Mahanadi and Krishna flow east.",
+            "needs": []
+          },
+          {
+            "id": "GEO-H-002",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "india.tropic_of_cancer",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "Through how many Indian states does the Tropic of Cancer pass?",
+            "answer": { "value": 8, "tolerance": 0, "unit": "states" },
+            "hints": [
+              "Start in the west with Gujarat and move east.",
+              "Don't forget the two North-Eastern states: Tripura and Mizoram."
+            ],
+            "explanation": "Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram = 8.",
+            "needs": []
+          },
+          {
+            "id": "GEO-H-003",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "india.rivers_longest",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which is the longest river flowing within India?",
+            "options": [
+              { "id": "A", "text": "Godavari" },
+              { "id": "B", "text": "Ganga" },
+              { "id": "C", "text": "Brahmaputra" },
+              { "id": "D", "text": "Yamuna" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": ["The Brahmaputra is long overall, but most of it flows through Tibet and Bangladesh."],
+            "explanation": "The Ganga (about 2,525 km) is India's longest river. Godavari is the longest river of peninsular India.",
+            "needs": []
+          },
+          {
+            "id": "GEO-H-004",
+            "kingdom": "geo",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "institutions.un",
+            "tier": 3,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Where is the headquarters of the United Nations?",
+            "options": [
+              { "id": "A", "text": "Geneva" },
+              { "id": "B", "text": "New York" },
+              { "id": "C", "text": "Paris" },
+              { "id": "D", "text": "The Hague" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "UN headquarters is in New York. Geneva and The Hague host other UN bodies.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "GEO-HL-001",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "straits.asia",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which strait separates the Malay Peninsula from Sumatra and links the Andaman Sea with the South China Sea?",
+            "options": [
+              { "id": "A", "text": "Sunda Strait" },
+              { "id": "B", "text": "Strait of Malacca" },
+              { "id": "C", "text": "Bering Strait" },
+              { "id": "D", "text": "Strait of Hormuz" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "The Sunda Strait lies between Sumatra and Java, not the Malay Peninsula.",
+              "This strait is named after a historic Malaysian port city."
+            ],
+            "explanation": "The Strait of Malacca lies between Peninsular Malaysia and Sumatra and is a major shipping route.",
+            "needs": []
+          },
+          {
+            "id": "GEO-HL-002",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "india.coastline",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which Indian state has the longest coastline?",
+            "options": [
+              { "id": "A", "text": "Tamil Nadu" },
+              { "id": "B", "text": "Andhra Pradesh" },
+              { "id": "C", "text": "Gujarat" },
+              { "id": "D", "text": "Maharashtra" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["Think of the state with the Gulf of Kutch and the Gulf of Khambhat."],
+            "explanation": "Gujarat has the longest coastline of any Indian state (about 1,600 km).",
+            "needs": []
+          },
+          {
+            "id": "GEO-HL-003",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "environment.atmosphere",
+            "tier": 7,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "Consider the following statements:",
+            "statements": [
+              { "id": "1", "text": "Most of the atmosphere's ozone is found in the stratosphere." },
+              { "id": "2", "text": "The Kyoto Protocol was signed mainly to phase out ozone-depleting substances." }
+            ],
+            "options": [
+              { "id": "A", "text": "1 only" },
+              { "id": "B", "text": "2 only" },
+              { "id": "C", "text": "Both 1 and 2" },
+              { "id": "D", "text": "Neither 1 nor 2" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "Two famous protocols are often confused: Montreal and Kyoto.",
+              "One deals with ozone and the other with greenhouse gases."
+            ],
+            "explanation": "1 is correct (the ozone layer is in the stratosphere). 2 is wrong: Kyoto deals with greenhouse gases; the Montreal Protocol deals with ozone-depleting substances.",
+            "needs": []
+          },
+          {
+            "id": "GEO-HL-004",
+            "kingdom": "geo",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "atmosphere.composition",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which gas makes up the largest share of Earth's atmosphere?",
+            "options": [
+              { "id": "A", "text": "Oxygen" },
+              { "id": "B", "text": "Carbon dioxide" },
+              { "id": "C", "text": "Nitrogen" },
+              { "id": "D", "text": "Argon" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["It is about 78% of dry air."],
+            "explanation": "Nitrogen ≈ 78%, oxygen ≈ 21%, argon ≈ 0.9%, CO₂ ≈ 0.04%.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "GEO-NM-001",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 9,
+            "topic": "south_america.capitals",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Identify the landlocked South American country that has two capitals (Sucre and La Paz) and shares Lake Titicaca with Peru.",
+            "options": [
+              { "id": "A", "text": "Paraguay" },
+              { "id": "B", "text": "Bolivia" },
+              { "id": "C", "text": "Ecuador" },
+              { "id": "D", "text": "Uruguay" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Only two South American countries are landlocked.",
+              "Lake Titicaca lies on the Peru border."
+            ],
+            "explanation": "Bolivia: Sucre is the constitutional capital and La Paz is the seat of government. It shares Lake Titicaca with Peru.",
+            "needs": []
+          },
+          {
+            "id": "GEO-NM-002",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "polity.president_election",
+            "tier": 9,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "With reference to the election of the President of India, consider the following statements:",
+            "statements": [
+              { "id": "1", "text": "Elected members of the State Legislative Assemblies are part of the electoral college." },
+              { "id": "2", "text": "Nominated members of the Rajya Sabha vote in the presidential election." }
+            ],
+            "options": [
+              { "id": "A", "text": "1 only" },
+              { "id": "B", "text": "2 only" },
+              { "id": "C", "text": "Both 1 and 2" },
+              { "id": "D", "text": "Neither 1 nor 2" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "Read Article 54 carefully: it uses the word 'elected' each time.",
+              "Nominated members of either House do not vote for President."
+            ],
+            "explanation": "1 is correct: elected MLAs (and elected members of both Houses of Parliament) form the electoral college. 2 is wrong: nominated members do not vote.",
+            "needs": []
+          },
+          {
+            "id": "GEO-NM-003",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "polity.fundamental_rights",
+            "tier": 8,
+            "format": "INTEGER",
+            "difficulty": "confusing",
+            "prompt": "Which Article of the Indian Constitution abolishes 'untouchability' and forbids its practice in any form?",
+            "answer": { "value": 17, "tolerance": 0, "unit": "" },
+            "hints": [
+              "It is in Part III (Fundamental Rights), under the Right to Equality.",
+              "The Right to Equality covers Articles 14 to 18."
+            ],
+            "explanation": "Article 17 abolishes untouchability and makes its practice punishable by law.",
+            "needs": []
+          },
+          {
+            "id": "GEO-NM-004",
+            "kingdom": "geo",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "polity.basic_structure",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "In which case did the Supreme Court lay down the 'basic structure' doctrine of the Indian Constitution?",
+            "options": [
+              { "id": "A", "text": "Golaknath v. State of Punjab" },
+              { "id": "B", "text": "Kesavananda Bharati v. State of Kerala" },
+              { "id": "C", "text": "Minerva Mills v. Union of India" },
+              { "id": "D", "text": "Maneka Gandhi v. Union of India" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "The judgment came in 1973 and was delivered by a 13-judge bench.",
+              "Golaknath (1967) came earlier and said Parliament could not amend Fundamental Rights."
+            ],
+            "explanation": "Kesavananda Bharati (1973) held that Parliament can amend the Constitution but cannot alter its basic structure. Minerva Mills (1980) later reaffirmed it.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "cyber": {
+      "name": "Cyber-Vault (Computers & Cybersecurity)",
+      "prepNotice": {
+        "default": "Keep a notebook ready for binary, hex and subnet working. No calculator: practise doing conversions by hand.",
+        "nightmare": "Keep a notebook ready to trace algorithms, trees and modular arithmetic step by step. No calculator."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "CYBER-E-001",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "protocols.https",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which protocol encrypts web traffic between a browser and a website using TLS?",
+            "options": [
+              { "id": "A", "text": "HTTP" },
+              { "id": "B", "text": "FTP" },
+              { "id": "C", "text": "HTTPS" },
+              { "id": "D", "text": "Telnet" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [],
+            "explanation": "HTTPS is HTTP inside TLS encryption, protecting data from eavesdropping.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-E-002",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "data.units",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "How many bits are there in one byte?",
+            "answer": { "value": 8, "tolerance": 0, "unit": "bits" },
+            "hints": [],
+            "explanation": "1 byte = 8 bits.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-E-003",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 8,
+            "topic": "security.passwords",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which of these is the strongest password?",
+            "options": [
+              { "id": "A", "text": "password123" },
+              { "id": "B", "text": "Ankit2005" },
+              { "id": "C", "text": "T7#qL!9vR2@m" },
+              { "id": "D", "text": "qwerty" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Strong passwords are long and mix letter cases, numbers and symbols, with no names or dictionary words."
+            ],
+            "explanation": "'T7#qL!9vR2@m' is long, random and mixes upper/lower case, digits and symbols. The others are easy to guess.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-E-004",
+            "kingdom": "cyber",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "hardware.cpu",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What does CPU stand for?",
+            "options": [
+              { "id": "A", "text": "Central Processing Unit" },
+              { "id": "B", "text": "Computer Personal Unit" },
+              { "id": "C", "text": "Central Program Utility" },
+              { "id": "D", "text": "Control Processing Unit" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [],
+            "explanation": "CPU = Central Processing Unit, the 'brain' that executes instructions.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "CYBER-H-001",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "number_systems.bin_to_hex",
+            "tier": 5,
+            "format": "TEXT",
+            "difficulty": "confusing",
+            "prompt": "Convert the binary byte 10110110 into hexadecimal.",
+            "answer": {
+              "accepted": ["B6", "0xB6", "b6"],
+              "display": "B6"
+            },
+            "hints": [
+              "Split the byte into two 4-bit groups (nibbles).",
+              "1011 = 11 and 0110 = 6.",
+              "In hex, 11 is written as a letter."
+            ],
+            "explanation": "1011 → 11 → B and 0110 → 6, so the answer is B6.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CYBER-H-002",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "number_systems.dec_to_bin",
+            "tier": 4,
+            "format": "TEXT",
+            "difficulty": "moderate",
+            "prompt": "Convert the decimal number 45 into binary.",
+            "answer": {
+              "accepted": ["101101"],
+              "display": "101101"
+            },
+            "hints": [
+              "Write 45 as a sum of powers of 2: 32, 16, 8, 4, 2, 1.",
+              "45 = 32 + 8 + 4 + 1."
+            ],
+            "explanation": "45 = 32 + 8 + 4 + 1 → 1·32 + 0·16 + 1·8 + 1·4 + 0·2 + 1·1 = 101101.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CYBER-H-003",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "ports.well_known",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "What is the default TCP port number for HTTPS?",
+            "answer": { "value": 443, "tolerance": 0, "unit": "" },
+            "hints": ["HTTP uses port 80; HTTPS uses a different well-known port."],
+            "explanation": "HTTPS uses port 443 by default.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-H-004",
+            "kingdom": "cyber",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "data_structures.stack",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which data structure follows the LIFO (Last In, First Out) principle?",
+            "options": [
+              { "id": "A", "text": "Queue" },
+              { "id": "B", "text": "Stack" },
+              { "id": "C", "text": "Array" },
+              { "id": "D", "text": "Linked list" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "A stack is LIFO: the last item pushed is the first popped. A queue is FIFO.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "CYBER-HL-001",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 9,
+            "topic": "websec.sql_injection",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "A login query is built like: \"SELECT * FROM users WHERE user='\" + input + \"'\". Which defence removes this SQL injection flaw at its root?",
+            "options": [
+              { "id": "A", "text": "Hiding error messages" },
+              { "id": "B", "text": "Parameterised queries (prepared statements)" },
+              { "id": "C", "text": "Using HTTPS" },
+              { "id": "D", "text": "Making passwords longer" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "The problem is that user input is mixed directly into the SQL code.",
+              "The fix must keep the query structure separate from the data."
+            ],
+            "explanation": "Prepared statements send the SQL structure and the user data separately, so input can never change the query's logic. The other options do not fix the injection.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-HL-002",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "algorithms.recurrences",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Solve the recurrence T(n) = 2T(n/2) + n.",
+            "options": [
+              { "id": "A", "text": "Θ(n)" },
+              { "id": "B", "text": "Θ(n log n)" },
+              { "id": "C", "text": "Θ(n²)" },
+              { "id": "D", "text": "Θ(log n)" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Use the Master theorem with a = 2, b = 2 and f(n) = n.",
+              "Compare f(n) with n^(log_b a) = n¹."
+            ],
+            "explanation": "f(n) = Θ(n^(log₂2)) = Θ(n), which is Master theorem case 2 → Θ(n log n). This is merge sort's recurrence.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-HL-003",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "networks.subnetting",
+            "tier": 6,
+            "format": "INTEGER",
+            "difficulty": "confusing",
+            "prompt": "How many usable host addresses are there in a /26 IPv4 subnet?",
+            "answer": { "value": 62, "tolerance": 0, "unit": "hosts" },
+            "hints": [
+              "Host bits = 32 − 26.",
+              "Two addresses (network and broadcast) cannot be given to hosts."
+            ],
+            "explanation": "6 host bits → 2⁶ = 64 addresses − 2 = 62 usable hosts.",
+            "needs": ["paper"],
+            "trap": "Answering 64 by forgetting the network and broadcast addresses."
+          },
+          {
+            "id": "CYBER-HL-004",
+            "kingdom": "cyber",
+            "stage": "hell",
+            "chapter": 3,
+            "topic": "algorithms.search",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+            "options": [
+              { "id": "A", "text": "O(1)" },
+              { "id": "B", "text": "O(log n)" },
+              { "id": "C", "text": "O(n)" },
+              { "id": "D", "text": "O(n log n)" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "Each step halves the search space, so it takes about log₂ n steps: O(log n).",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "CYBER-NM-001",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 1,
+            "topic": "data_structures.avl",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "What is the MINIMUM number of nodes in an AVL tree of height 5? (A single node has height 0.)",
+            "answer": { "value": 20, "tolerance": 0, "unit": "nodes" },
+            "hints": [
+              "The sparsest AVL tree of height h has subtrees of heights h−1 and h−2.",
+              "So N(h) = N(h−1) + N(h−2) + 1.",
+              "Base cases: N(0) = 1 and N(1) = 2."
+            ],
+            "explanation": "N(2) = 4, N(3) = 7, N(4) = 12, N(5) = 12 + 7 + 1 = 20.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CYBER-NM-002",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 10,
+            "topic": "access_control.least_privilege",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "An attacker steals a read-only analytics service token in a system that uses RBAC and the principle of least privilege. Why can't they DROP production tables?",
+            "options": [
+              { "id": "A", "text": "The database is encrypted" },
+              { "id": "B", "text": "The token's role has no write or schema-change (DDL) permissions" },
+              { "id": "C", "text": "The firewall blocks SQL" },
+              { "id": "D", "text": "Tokens expire immediately" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Least privilege gives each account only the permissions its job needs.",
+              "An analytics service only needs to read data."
+            ],
+            "explanation": "The role tied to the token only allows SELECT, so destructive actions like DROP are denied. This limits the damage from a compromised account.",
+            "needs": []
+          },
+          {
+            "id": "CYBER-NM-003",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "cryptography.rsa",
+            "tier": 9,
+            "format": "INTEGER",
+            "difficulty": "hard",
+            "prompt": "In a toy RSA example, p = 3, q = 11 and the public exponent e = 3. Find the private exponent d.",
+            "answer": { "value": 7, "tolerance": 0, "unit": "" },
+            "hints": [
+              "Compute n = p × q and φ(n) = (p − 1)(q − 1).",
+              "φ(n) = 2 × 10 = 20.",
+              "d is the inverse of e mod φ(n): find d with 3d ≡ 1 (mod 20)."
+            ],
+            "explanation": "n = 33, φ = 20. 3 × 7 = 21 ≡ 1 (mod 20), so d = 7.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "CYBER-NM-004",
+            "kingdom": "cyber",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "cryptography.hash_properties",
+            "tier": 8,
+            "format": "MULTI",
+            "difficulty": "confusing",
+            "prompt": "Which are required properties of a cryptographic hash function? (Select ALL that apply.)",
+            "options": [
+              { "id": "A", "text": "Pre-image resistance (hard to find an input from its hash)" },
+              { "id": "B", "text": "Collision resistance (hard to find two inputs with the same hash)" },
+              { "id": "C", "text": "It can be reversed with a secret key" },
+              { "id": "D", "text": "It produces a fixed-length output" }
+            ],
+            "answer": { "correct": ["A", "B", "D"] },
+            "hints": [
+              "Hashing is one-way, while encryption is two-way.",
+              "Ask which option describes encryption rather than hashing."
+            ],
+            "explanation": "A ✓, B ✓ and D ✓ are core hash properties. C ✗: reversing with a key describes encryption; hashes cannot be reversed.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "hist": {
+      "name": "Temporal Rift (History)",
+      "prepNotice": {
+        "default": "No calculator needed. A notebook helps for arranging events on a timeline.",
+        "nightmare": "Note dates and names as you read. Statement questions often hide a single wrong detail."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "HIST-E-001",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "harappan.sites",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which Indus Valley site is famous for its planned grid streets and the 'Great Bath'?",
+            "options": [
+              { "id": "A", "text": "Lothal" },
+              { "id": "B", "text": "Mohenjo-daro" },
+              { "id": "C", "text": "Kalibangan" },
+              { "id": "D", "text": "Dholavira" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "Mohenjo-daro had grid streets, advanced drains and the Great Bath. Lothal is known for its dockyard.",
+            "needs": []
+          },
+          {
+            "id": "HIST-E-002",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "modern_india.leaders",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Who was the first Prime Minister of independent India?",
+            "options": [
+              { "id": "A", "text": "Sardar Vallabhbhai Patel" },
+              { "id": "B", "text": "Jawaharlal Nehru" },
+              { "id": "C", "text": "Dr. Rajendra Prasad" },
+              { "id": "D", "text": "Mahatma Gandhi" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [],
+            "explanation": "Jawaharlal Nehru was the first Prime Minister. Dr. Rajendra Prasad was the first President.",
+            "needs": []
+          },
+          {
+            "id": "HIST-E-003",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 4,
+            "topic": "mughals.monuments",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "Which Mughal emperor built the Taj Mahal?",
+            "options": [
+              { "id": "A", "text": "Akbar" },
+              { "id": "B", "text": "Babur" },
+              { "id": "C", "text": "Shah Jahan" },
+              { "id": "D", "text": "Aurangzeb" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [],
+            "explanation": "Shah Jahan built the Taj Mahal in memory of his wife Mumtaz Mahal.",
+            "needs": []
+          },
+          {
+            "id": "HIST-E-004",
+            "kingdom": "hist",
+            "stage": "easy",
+            "chapter": 7,
+            "topic": "modern_india.independence",
+            "tier": 1,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "In which year did India become independent?",
+            "answer": { "value": 1947, "tolerance": 0, "unit": "" },
+            "hints": [],
+            "explanation": "India became independent on 15 August 1947.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "HIST-H-001",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "national_movement.chronology",
+            "tier": 5,
+            "format": "ORDER",
+            "difficulty": "confusing",
+            "prompt": "Arrange these events in chronological order (earliest first).",
+            "items": [
+              { "id": "1", "text": "Quit India Movement" },
+              { "id": "2", "text": "Dandi Salt March" },
+              { "id": "3", "text": "Non-Cooperation Movement" }
+            ],
+            "answer": { "sequence": ["3", "2", "1"] },
+            "hints": [
+              "One began in 1920, one in 1930 and one in 1942.",
+              "Quit India was launched during World War II."
+            ],
+            "explanation": "Non-Cooperation (1920) → Dandi March (1930) → Quit India (1942).",
+            "needs": []
+          },
+          {
+            "id": "HIST-H-002",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 6,
+            "topic": "colonial.battles",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "In which year was the Battle of Plassey fought?",
+            "answer": { "value": 1757, "tolerance": 0, "unit": "" },
+            "hints": [
+              "It was fought between Robert Clive and Siraj-ud-Daulah, a few years before the Battle of Buxar (1764)."
+            ],
+            "explanation": "The Battle of Plassey was fought in 1757 and began British political control in Bengal.",
+            "needs": []
+          },
+          {
+            "id": "HIST-H-003",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 2,
+            "topic": "ancient.mauryas",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Who founded the Maurya Empire?",
+            "options": [
+              { "id": "A", "text": "Ashoka" },
+              { "id": "B", "text": "Bindusara" },
+              { "id": "C", "text": "Chandragupta Maurya" },
+              { "id": "D", "text": "Samudragupta" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["His advisor was Chanakya (Kautilya)."],
+            "explanation": "Chandragupta Maurya founded the empire around 321 BCE with Chanakya's guidance. Ashoka was his grandson.",
+            "needs": []
+          },
+          {
+            "id": "HIST-H-004",
+            "kingdom": "hist",
+            "stage": "hard",
+            "chapter": 7,
+            "topic": "national_movement.jallianwala",
+            "tier": 4,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "In which year did the Jallianwala Bagh massacre take place in Amritsar?",
+            "answer": { "value": 1919, "tolerance": 0, "unit": "" },
+            "hints": ["It happened in the same year as protests against the Rowlatt Act."],
+            "explanation": "The massacre took place on 13 April 1919.",
+            "needs": []
+          }
+        ],
+        "hell": [
+          {
+            "id": "HIST-HL-001",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 10,
+            "topic": "world.westphalia",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Which 1648 set of treaties ended the Thirty Years' War and established the modern principle of state sovereignty?",
+            "options": [
+              { "id": "A", "text": "Treaty of Versailles" },
+              { "id": "B", "text": "Peace of Westphalia" },
+              { "id": "C", "text": "Congress of Vienna" },
+              { "id": "D", "text": "Treaty of Utrecht" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Versailles (1919) and Vienna (1815) belong to much later centuries.",
+              "These treaties were signed in Osnabrück and Münster."
+            ],
+            "explanation": "The Peace of Westphalia (1648) ended the Thirty Years' War and laid the basis of modern state sovereignty.",
+            "needs": []
+          },
+          {
+            "id": "HIST-HL-002",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "colonial.doctrine_of_lapse",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "The Doctrine of Lapse is most closely associated with which Governor-General?",
+            "options": [
+              { "id": "A", "text": "Lord Wellesley" },
+              { "id": "B", "text": "Lord Dalhousie" },
+              { "id": "C", "text": "Lord Cornwallis" },
+              { "id": "D", "text": "Lord Curzon" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "It was used to annex Satara (1848) and Jhansi (1853).",
+              "Wellesley is linked with a different policy: the Subsidiary Alliance."
+            ],
+            "explanation": "Lord Dalhousie (1848–56) used the Doctrine of Lapse to annex states whose rulers had no natural heir.",
+            "needs": []
+          },
+          {
+            "id": "HIST-HL-003",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "reform.arya_samaj",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Who founded the Arya Samaj in 1875?",
+            "options": [
+              { "id": "A", "text": "Raja Ram Mohan Roy" },
+              { "id": "B", "text": "Swami Vivekananda" },
+              { "id": "C", "text": "Swami Dayanand Saraswati" },
+              { "id": "D", "text": "Ishwar Chandra Vidyasagar" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["He gave the call 'Go back to the Vedas'."],
+            "explanation": "Swami Dayanand Saraswati founded the Arya Samaj in 1875. Raja Ram Mohan Roy founded the Brahmo Samaj.",
+            "needs": []
+          },
+          {
+            "id": "HIST-HL-004",
+            "kingdom": "hist",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "colonial.land_revenue",
+            "tier": 6,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "The Permanent Settlement of Bengal (1793) was introduced by which Governor-General?",
+            "options": [
+              { "id": "A", "text": "Lord Cornwallis" },
+              { "id": "B", "text": "Warren Hastings" },
+              { "id": "C", "text": "Lord Dalhousie" },
+              { "id": "D", "text": "Lord Bentinck" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": ["The same Governor-General is known for the Cornwallis Code."],
+            "explanation": "Lord Cornwallis introduced the Permanent (Zamindari) Settlement in 1793.",
+            "needs": []
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "HIST-NM-001",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "national_movement.rowlatt",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Why did the 1919 Rowlatt Act cause nationwide protests in India?",
+            "options": [
+              { "id": "A", "text": "It raised land taxes" },
+              { "id": "B", "text": "It allowed detention without trial and restricted judicial review" },
+              { "id": "C", "text": "It banned the Congress party" },
+              { "id": "D", "text": "It partitioned Bengal" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "The act was called 'no appeal, no vakil, no daleel'.",
+              "It continued wartime emergency powers in peacetime."
+            ],
+            "explanation": "The Rowlatt Act allowed people to be imprisoned without trial, leading to Gandhi's Rowlatt Satyagraha.",
+            "needs": []
+          },
+          {
+            "id": "HIST-NM-002",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "national_movement.inc",
+            "tier": 8,
+            "format": "STATEMENTS",
+            "difficulty": "confusing",
+            "prompt": "Consider the following statements about the Indian National Congress:",
+            "statements": [
+              { "id": "1", "text": "It was founded in 1885." },
+              { "id": "2", "text": "Its first session was held in Calcutta." }
+            ],
+            "options": [
+              { "id": "A", "text": "1 only" },
+              { "id": "B", "text": "2 only" },
+              { "id": "C", "text": "Both 1 and 2" },
+              { "id": "D", "text": "Neither 1 nor 2" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "The first session was presided over by W.C. Bonnerjee.",
+              "It was held at Gokuldas Tejpal Sanskrit College in a western city."
+            ],
+            "explanation": "1 is correct (December 1885). 2 is wrong: the first session was held in Bombay, not Calcutta.",
+            "needs": []
+          },
+          {
+            "id": "HIST-NM-003",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 6,
+            "topic": "constitutional.acts",
+            "tier": 9,
+            "format": "ORDER",
+            "difficulty": "hard",
+            "prompt": "Arrange these British-era constitutional acts in chronological order.",
+            "items": [
+              { "id": "a", "text": "Charter Act" },
+              { "id": "b", "text": "Regulating Act" },
+              { "id": "c", "text": "Government of India Act (transfer of power to the Crown)" },
+              { "id": "d", "text": "Pitt's India Act" }
+            ],
+            "answer": { "sequence": ["b", "d", "a", "c"] },
+            "hints": [
+              "The first act came in 1773, during Warren Hastings' time.",
+              "Pitt's India Act followed 11 years later.",
+              "The act transferring power to the Crown came right after the Revolt of 1857."
+            ],
+            "explanation": "Regulating Act (1773) → Pitt's India Act (1784) → Charter Act (1833) → Government of India Act (1858).",
+            "needs": []
+          },
+          {
+            "id": "HIST-NM-004",
+            "kingdom": "hist",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "reform.ambedkar",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Who wrote 'Annihilation of Caste' (1936)?",
+            "options": [
+              { "id": "A", "text": "Jyotirao Phule" },
+              { "id": "B", "text": "B. R. Ambedkar" },
+              { "id": "C", "text": "Periyar E. V. Ramasamy" },
+              { "id": "D", "text": "Narayana Guru" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "It was written as a speech that was never delivered, because the organisers withdrew their invitation.",
+              "The author later chaired the Drafting Committee of the Constitution."
+            ],
+            "explanation": "Dr B. R. Ambedkar wrote 'Annihilation of Caste' in 1936.",
+            "needs": []
+          }
+        ]
+      }
+    },
+    "logic": {
+      "name": "Paradox Labyrinth (Logic & Reasoning)",
+      "prepNotice": {
+        "default": "Keep a notebook and pen ready to draw diagrams, grids and Venn diagrams. No calculator needed.",
+        "nightmare": "Draw everything: grids, case tables and diagrams. Test every case before you answer."
+      },
+      "stages": {
+        "easy": [
+          {
+            "id": "LOGIC-E-001",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "series.geometric",
+            "tier": 2,
+            "format": "NUMERIC",
+            "difficulty": "simple",
+            "prompt": "Find the next number: 3, 6, 12, 24, 48, ___",
+            "answer": { "value": 96, "tolerance": 0, "unit": "" },
+            "hints": ["Look at how each number relates to the one before it."],
+            "explanation": "Each term doubles: 48 × 2 = 96.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-E-002",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 1,
+            "topic": "series.letters",
+            "tier": 2,
+            "format": "TEXT",
+            "difficulty": "simple",
+            "prompt": "Find the next letter: A, C, E, G, ___",
+            "answer": { "accepted": ["I"], "display": "I" },
+            "hints": ["Count the letters that are skipped."],
+            "explanation": "Skip one letter each time: G → (H) → I.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-E-003",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 5,
+            "topic": "deduction.basic",
+            "tier": 1,
+            "format": "MCQ",
+            "difficulty": "simple",
+            "prompt": "All cats are animals. Tom is a cat. Which conclusion is correct?",
+            "options": [
+              { "id": "A", "text": "Tom is an animal" },
+              { "id": "B", "text": "All animals are cats" },
+              { "id": "C", "text": "Tom is not an animal" },
+              { "id": "D", "text": "Cannot be decided" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [],
+            "explanation": "If every cat is an animal and Tom is a cat, Tom must be an animal.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-E-004",
+            "kingdom": "logic",
+            "stage": "easy",
+            "chapter": 2,
+            "topic": "odd_one_out.primes",
+            "tier": 2,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "Which number is the odd one out: 2, 3, 5, 9, 11?",
+            "options": [
+              { "id": "A", "text": "2" },
+              { "id": "B", "text": "3" },
+              { "id": "C", "text": "9" },
+              { "id": "D", "text": "11" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": ["Think about which numbers have exactly two factors."],
+            "explanation": "2, 3, 5 and 11 are prime; 9 = 3 × 3 is not.",
+            "needs": []
+          }
+        ],
+        "hard": [
+          {
+            "id": "LOGIC-H-001",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 5,
+            "topic": "syllogisms.some",
+            "tier": 5,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "All Cyber Guardians are Analysts. Some Analysts are Cryptographers. Does it follow that all Cyber Guardians are Cryptographers?",
+            "options": [
+              { "id": "A", "text": "Yes" },
+              { "id": "B", "text": "No" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Draw a Venn diagram.",
+              "'Some Analysts' might not include any Cyber Guardians at all."
+            ],
+            "explanation": "The Cryptographer circle may overlap Analysts without touching the Cyber Guardian circle, so the conclusion does not follow.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-H-002",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "blood_relations.basic",
+            "tier": 4,
+            "format": "MCQ",
+            "difficulty": "moderate",
+            "prompt": "A is B's brother. C is A's mother. How is C related to B?",
+            "options": [
+              { "id": "A", "text": "Aunt" },
+              { "id": "B", "text": "Mother" },
+              { "id": "C", "text": "Sister" },
+              { "id": "D", "text": "Grandmother" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": ["A and B are siblings, so they share the same parents."],
+            "explanation": "C is A's mother, and A and B are siblings, so C is B's mother.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-H-003",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 3,
+            "topic": "coding_decoding.shift",
+            "tier": 4,
+            "format": "TEXT",
+            "difficulty": "moderate",
+            "prompt": "In a code, CAT is written as DBU. How is DOG written in the same code?",
+            "answer": { "accepted": ["EPH"], "display": "EPH" },
+            "hints": ["Compare each letter of CAT with DBU."],
+            "explanation": "Each letter moves one step forward: D→E, O→P, G→H, giving EPH.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-H-004",
+            "kingdom": "logic",
+            "stage": "hard",
+            "chapter": 4,
+            "topic": "directions.distance",
+            "tier": 5,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "A scout walks 3 km north, then 4 km east. How far (in km) is the scout from the starting point in a straight line?",
+            "answer": { "value": 5, "tolerance": 0, "unit": "km" },
+            "hints": [
+              "The path makes a right angle.",
+              "Use Pythagoras: distance² = 3² + 4²."
+            ],
+            "explanation": "√(3² + 4²) = √25 = 5 km.",
+            "needs": ["paper"]
+          }
+        ],
+        "hell": [
+          {
+            "id": "LOGIC-HL-001",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 8,
+            "topic": "clocks.angle",
+            "tier": 7,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "What is the smaller angle (in degrees) between the hour and minute hands of a clock at 3:40?",
+            "answer": { "value": 130, "tolerance": 0, "unit": "°" },
+            "hints": [
+              "The minute hand moves 6° per minute.",
+              "The hour hand moves 30° per hour PLUS 0.5° per minute.",
+              "Hour hand = 3 × 30 + 40 × 0.5 = 110°."
+            ],
+            "explanation": "Minute hand = 240°, hour hand = 110°, difference = 130°.",
+            "needs": ["paper"],
+            "trap": "Forgetting that the hour hand also moves during the 40 minutes (giving 150°)."
+          },
+          {
+            "id": "LOGIC-HL-002",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 7,
+            "topic": "truth_liar.two_guards",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Two guards stand at a gate. One ALWAYS tells the truth and the other ALWAYS lies, but you don't know which is which. Guard X says: 'Y is a liar.' Guard Y says: 'We are both truth-tellers.' Who is the truth-teller?",
+            "options": [
+              { "id": "A", "text": "X" },
+              { "id": "B", "text": "Y" },
+              { "id": "C", "text": "Both" },
+              { "id": "D", "text": "Cannot be decided" }
+            ],
+            "answer": { "correct": "A" },
+            "hints": [
+              "Can Y's statement ever be true, given that one guard always lies?",
+              "If Y's statement is false, Y must be the liar."
+            ],
+            "explanation": "'We are both truth-tellers' cannot be true because one guard lies, so Y is lying. That makes X the truth-teller, and X's claim that Y is a liar is consistent.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-HL-003",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 1,
+            "topic": "series.quadratic",
+            "tier": 6,
+            "format": "NUMERIC",
+            "difficulty": "moderate",
+            "prompt": "Find the next number: 2, 6, 12, 20, 30, ___",
+            "answer": { "value": 42, "tolerance": 0, "unit": "" },
+            "hints": [
+              "Look at the differences between terms: 4, 6, 8, 10, …",
+              "Another view: 1×2, 2×3, 3×4, …"
+            ],
+            "explanation": "The differences grow by 2 (next difference 12), so 30 + 12 = 42. Equivalently n(n + 1) with n = 6.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "LOGIC-HL-004",
+            "kingdom": "logic",
+            "stage": "hell",
+            "chapter": 6,
+            "topic": "seating.linear",
+            "tier": 7,
+            "format": "MCQ",
+            "difficulty": "hard",
+            "prompt": "Five servers P, Q, R, S, T stand in a row (positions 1–5, left to right). P is not at either end. Q is immediately to the right of R. S is somewhere to the left of R. T is at the far right. P is not next to T. Which server is in the middle (position 3)?",
+            "options": [
+              { "id": "A", "text": "P" },
+              { "id": "B", "text": "Q" },
+              { "id": "C", "text": "R" },
+              { "id": "D", "text": "S" }
+            ],
+            "answer": { "correct": "C" },
+            "hints": [
+              "Place T at position 5 first.",
+              "R and Q must sit together as 'R Q'.",
+              "S must be left of R, so R cannot be at position 1.",
+              "Try R Q at positions 2–3 and at positions 3–4, then check P's rules."
+            ],
+            "explanation": "If R Q are at 2–3, S is at 1 and P at 4, but P would be next to T. ✗ So R Q are at 3–4, S is at 1 and P at 2: S, P, R, Q, T. The middle is R.",
+            "needs": ["paper"]
+          }
+        ],
+        "nightmare": [
+          {
+            "id": "LOGIC-NM-001",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 4,
+            "topic": "knights_knaves.three",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "hard",
+            "prompt": "On an island, knights always tell the truth and knaves always lie. A says: 'B is a knave.' B says: 'A and C are the same type.' What is C?",
+            "options": [
+              { "id": "A", "text": "Knight" },
+              { "id": "B", "text": "Knave" },
+              { "id": "C", "text": "Cannot be determined" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "Consider both cases: A is a knight, or A is a knave.",
+              "Case 1: if A is a knight, B is a knave, so B's statement is false.",
+              "Case 2: if A is a knave, B is a knight, so B's statement is true."
+            ],
+            "explanation": "Case 1: B lies, so A and C differ → C is a knave. Case 2: B tells the truth, so A and C match → C is a knave. Either way, C is a knave.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "LOGIC-NM-002",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 6,
+            "topic": "data_sufficiency.sign",
+            "tier": 8,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "Is x > 0?  (1) x² = 9   (2) x³ = 27",
+            "options": [
+              { "id": "A", "text": "Statement (1) alone is sufficient, but (2) alone is not" },
+              { "id": "B", "text": "Statement (2) alone is sufficient, but (1) alone is not" },
+              { "id": "C", "text": "Both statements together are sufficient, but neither alone is" },
+              { "id": "D", "text": "Each statement alone is sufficient" },
+              { "id": "E", "text": "Statements (1) and (2) together are not sufficient" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "From (1), x could be 3 or −3.",
+              "From (2), the cube root is unique."
+            ],
+            "explanation": "(1) gives x = ±3, so it is not sufficient. (2) gives x = 3 only, which answers 'Yes'. So (2) alone is sufficient.",
+            "needs": []
+          },
+          {
+            "id": "LOGIC-NM-003",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 8,
+            "topic": "cubes.painted",
+            "tier": 8,
+            "format": "NUMERIC",
+            "difficulty": "confusing",
+            "prompt": "A cube painted on all faces is cut into 27 identical small cubes. How many small cubes have EXACTLY two painted faces?",
+            "answer": { "value": 12, "tolerance": 0, "unit": "cubes" },
+            "hints": [
+              "A 3 × 3 × 3 cube: think about where the small cubes sit.",
+              "Corner cubes have 3 painted faces and centre-of-face cubes have 1.",
+              "Cubes with 2 painted faces lie in the middle of each edge."
+            ],
+            "explanation": "Each of the 12 edges has (3 − 2) = 1 middle cube, so 12 cubes have exactly two painted faces.",
+            "needs": ["paper"]
+          },
+          {
+            "id": "LOGIC-NM-004",
+            "kingdom": "logic",
+            "stage": "nightmare",
+            "chapter": 7,
+            "topic": "critical_reasoning.weaken",
+            "tier": 9,
+            "format": "MCQ",
+            "difficulty": "confusing",
+            "prompt": "After a city installed brighter streetlights, burglaries fell by 30% the next year. The mayor says the lights caused the drop. Which option MOST weakens this claim?",
+            "options": [
+              { "id": "A", "text": "Residents say they feel safer at night" },
+              { "id": "B", "text": "In the same year, the city doubled its night-time police patrols" },
+              { "id": "C", "text": "Brighter lights cost more electricity" },
+              { "id": "D", "text": "Burglaries also happen in daylight" }
+            ],
+            "answer": { "correct": "B" },
+            "hints": [
+              "To weaken a cause-and-effect claim, look for another cause.",
+              "Which option offers a different reason burglaries could have fallen?"
+            ],
+            "explanation": "Doubled patrols are an alternative explanation for the drop, which weakens the claim that the lights caused it.",
+            "needs": []
+          }
+        ]
+      }
+    }
+  }
+}

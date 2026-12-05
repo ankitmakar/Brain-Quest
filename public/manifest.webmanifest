@@ -1,0 +1,20 @@
+{
+  "name": "BrainQuest — The Knowledge Adventure",
+  "short_name": "BrainQuest",
+  "description": "Offline, zero-data educational action-RPG across nine subject Kingdoms.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14111F",
+  "theme_color": "#14111F",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "/icons/crest.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

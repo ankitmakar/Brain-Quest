@@ -1,0 +1,52 @@
+{
+  "name": "brainquest",
+  "version": "3.2.0",
+  "private": true,
+  "description": "BrainQuest: The Knowledge Adventure — Offline, zero-data educational action-RPG PWA",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && npm run content:build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --check \"src/**/*.{ts,tsx,css}\" \"content/**/*.ts\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "content:validate": "npx tsx scripts/validate-content.ts",
+    "content:fuzz": "npx tsx scripts/fuzz-generators.ts",
+    "content:build": "npx tsx scripts/build-content.ts",
+    "security:scan-origins": "npx tsx scripts/scan-origins.ts"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "5.2.6",
+    "@fontsource/bricolage-grotesque": "5.2.6",
+    "@fontsource/jetbrains-mono": "5.2.6",
+    "idb": "8.0.2",
+    "phaser": "3.88.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.22.0",
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/react": "16.2.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.1.0",
+    "@types/react-dom": "19.1.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "eslint": "9.39.5",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "jsdom": "26.0.0",
+    "prettier": "3.5.3",
+    "rollup": "npm:@rollup/wasm-node@4.70.0",
+    "tsx": "4.19.3",
+    "typescript": "5.8.2",
+    "typescript-eslint": "8.74.0",
+    "vite": "6.4.6",
+    "vite-plugin-pwa": "0.21.1",
+    "vitest": "4.1.11"
+  }
+}
