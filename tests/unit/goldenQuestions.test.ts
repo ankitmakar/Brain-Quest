@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { gradeChallenge } from '../../src/engine/checker';
 import { CONFIG } from '../../src/engine/config';
+import { EXPANSION_ITEMS } from '../../src/engine/expansionBank';
 import { getAllCuratedItems } from '../../src/engine/selector';
 import { STARTER_BANK_ITEMS } from '../../src/engine/starterBank';
 import type { PlayerInput, QuestionItem } from '../../src/engine/types';
@@ -66,6 +67,17 @@ function makeWrongInput(item: QuestionItem): PlayerInput {
 describe('AT-25 & AT-31: Golden Question Bank (144 Starter + Supplemental)', () => {
   it('Loads exactly 144 starter bank questions', () => {
     expect(STARTER_BANK_ITEMS.length).toBe(144);
+  });
+
+  it('Loads the expansion pack with at least one question per Kingdom and Stage', () => {
+    expect(EXPANSION_ITEMS.length).toBe(54);
+    const cells = new Set(EXPANSION_ITEMS.map((q) => `${q.kingdom}:${q.stage}`));
+    expect(cells.size).toBe(36);
+  });
+
+  it('Has no duplicate question IDs across all curated sources', () => {
+    const ids = getAllCuratedItems().map((q) => q.id);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 
   it('Grades every curated question key as correct and distractor as incorrect', () => {

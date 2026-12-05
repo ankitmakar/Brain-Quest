@@ -162,9 +162,14 @@ function convertRawQuestion(raw: RawQuestion): QuestionItem {
   return item;
 }
 
-export function loadStarterBank(): QuestionItem[] {
+export interface RawBank {
+  kingdoms: unknown;
+}
+
+/** Converts any bank file in the `brainquest.questionbank` schema into engine items. */
+export function loadBank(bank: RawBank): QuestionItem[] {
   const items: QuestionItem[] = [];
-  const kingdomsObj = rawBank.kingdoms as Record<
+  const kingdomsObj = bank.kingdoms as Record<
     string,
     { stages: Record<string, RawQuestion[]> }
   >;
@@ -178,6 +183,10 @@ export function loadStarterBank(): QuestionItem[] {
   }
 
   return items;
+}
+
+export function loadStarterBank(): QuestionItem[] {
+  return loadBank(rawBank);
 }
 
 export const STARTER_BANK_ITEMS: readonly QuestionItem[] = loadStarterBank();

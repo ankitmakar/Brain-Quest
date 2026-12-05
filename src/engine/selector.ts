@@ -1,5 +1,6 @@
 import { CONFIG } from './config';
 import { GENERATOR_REGISTRY } from './generators';
+import { EXPANSION_ITEMS } from './expansionBank';
 import { createRng } from './rng';
 import { parseLevelKey } from './scoring';
 import { STARTER_BANK_ITEMS } from './starterBank';
@@ -16,7 +17,7 @@ import type {
 } from './types';
 
 export function getAllCuratedItems(): QuestionItem[] {
-  return [...STARTER_BANK_ITEMS, ...SUPPLEMENTAL_ITEMS];
+  return [...STARTER_BANK_ITEMS, ...SUPPLEMENTAL_ITEMS, ...EXPANSION_ITEMS];
 }
 
 export function getStageTierBand(stage: Stage, level: number): [number, number] {

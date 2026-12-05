@@ -1,4 +1,5 @@
 import { CONFIG } from '../src/engine/config';
+import { EXPANSION_ITEMS } from '../src/engine/expansionBank';
 import { getAllCuratedItems } from '../src/engine/selector';
 import { STARTER_BANK_ITEMS } from '../src/engine/starterBank';
 
@@ -67,7 +68,7 @@ function validateAll(): void {
   }
 
   console.log(
-    `[content:validate] OK — ${starterCount} starter items + ${all.length - starterCount} supplemental items verified.`,
+    `[content:validate] OK — ${starterCount} starter + ${EXPANSION_ITEMS.length} expansion + ${all.length - starterCount - EXPANSION_ITEMS.length} supplemental items verified (${all.length} total).`,
   );
 }
 
